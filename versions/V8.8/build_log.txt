@@ -1,0 +1,21 @@
+Ferrari SF-25 Sound Edition V8.8 Preview
+Base_SHA256=16E469147BF6552AE929FE4CED6D3B5D34615FDEE81213403E85609BCC7DEF1A
+Package=SF25_Experience_audiofix_v8_8_preview.kspkg
+Bytes=619661611
+SHA256=04853E6EE8C3E74712A51388A603A74FA9B0EC95B658E3F7A20C16DA96D0CCA4
+Bank_SHA256=FB4F20F0B722E05FD28BB6D3F91A59092AC2C42F14F4262A5DF4654FDC362258
+Transmission_drivetrain_speed_minimum=60;maximum=360;initialValue=150
+Transmission_Master_Curve=0:-80,110:-80,150:0,300:0,330:-3,360:-9,390:-18,410:-30
+Transmission_Master_Points=8;Fade_and_Decay_Preserved=true
+Gearbox_EventMixerGroup_Volume_dB=-80;Changed=false
+Source_Metadata_Changed=1;Path=ParameterPreset\{51f1fed2-bdf6-4367-8b5d-5b8d5d3b18eb}.xml
+Compiled_Metadata_Changed=1;Path=ParameterPreset\{51f1fed2-bdf6-4367-8b5d-5b8d5d3b18eb}.xml
+Source_Assets=688;Hash_Mismatches=0
+Decoded_PCM=687;Hash_Mismatches=0
+Roundtrip=516;Added=0;Removed=0;SHA256_Mismatch=0
+BankOnlyPack_Exit=0
+FMOD_Decompile_Exit=0
+Installed=false
+Runtime_Auditioned=false
+
+Runtime_Range_Clamp=360;Curve_Points_Above_360=390,410;Runtime_Tail_Level_At_Cap_dB=-9

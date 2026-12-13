@@ -1,0 +1,9 @@
+﻿{
+ "version":"V7.6","base_version":"V7.5",
+ "changes":[
+  {"area":"engine_ext","details":"兩條 RPM high-layer pitch curve -7 semitones；50 條 cone-angle curve +1.67 semitones 補償；8 個點夾至編譯器下限 -24 semitones。音訊素材未變。"},
+  {"area":"gearbox","details":"加入 drivetrain_speed 0..55 的兩個 ParameterCondition、專用 ParameterProxy 與 Spatialiser；兩組 MultiSound 各四個聲音，Shuffle、25% 權重、+3 dB parent gain。"},
+  {"area":"transmission","details":"MixerInput volume 由 0 dB 改為 -0.3 dB。"}
+ ],
+ "verification":"516 檔案 roundtrip PASS；check-car 32 errors / 5 warnings，與 V7.5 診斷一致；未安裝、未進行遊戲內聆聽。"
+}

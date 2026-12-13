@@ -1,0 +1,64 @@
+{
+  "result": "PASS",
+  "compiled_bank": {
+    "e1114a56-0671-439c-8db1-255def67f71b": {
+      "play_mode": 2,
+      "max_playback_count": 1,
+      "weights": [
+        25.0,
+        25.0,
+        25.0,
+        25.0
+      ],
+      "parent_volume_db": 3.0,
+      "instrument_bytes": 202
+    },
+    "2eb71a9c-a5e7-4c60-ac44-39b2ddb5d4d3": {
+      "play_mode": 2,
+      "max_playback_count": 1,
+      "weights": [
+        25.0,
+        25.0,
+        25.0,
+        25.0
+      ],
+      "parent_volume_db": 3.0,
+      "instrument_bytes": 202
+    }
+  },
+  "compiled_metadata": {
+    "conditions": 2,
+    "parameter_proxy": "7c321dfc-332a-4b85-8e86-da5ad78d249b",
+    "spatialiser": "ac381696-5486-4755-984e-51c919b1dc6d",
+    "spatialiser_properties": {
+      "stereoPosition": "0",
+      "surroundPanDirection": "0",
+      "surroundPanExtent": "360",
+      "surroundPanRotation": "0",
+      "userLFELevel": "-3",
+      "stereoSeparation": "60",
+      "stereoAxis": "0",
+      "minimumDistance": "5",
+      "maximumDistance": "30",
+      "soundSize": "2",
+      "minimumExtent": "40",
+      "stereoToSurroundUserPanMode": "1",
+      "distanceRolloffType": "3",
+      "extentMode": "1",
+      "LFEUpmixEnabled": "true",
+      "overrideRange": "false"
+    },
+    "multisounds": {
+      "2eb71a9c-a5e7-4c60-ac44-39b2ddb5d4d3": {
+        "condition": "c3963a63-62d0-4146-8153-86a3a1e90eac",
+        "sound_entries": 4,
+        "parent_volume_db": 3.0
+      },
+      "e1114a56-0671-439c-8db1-255def67f71b": {
+        "condition": "e32e34da-425f-42a1-955a-dd71541c0054",
+        "sound_entries": 4,
+        "parent_volume_db": 3.0
+      }
+    }
+  }
+}

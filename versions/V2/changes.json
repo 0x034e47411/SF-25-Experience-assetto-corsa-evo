@@ -1,0 +1,19 @@
+﻿{
+    "version":  "V2",
+    "date":  "2026-12-10",
+    "base_version":  "V1",
+    "change":  "Restore the known-good master_bank.strings.bank from the pre-V1 installed package.",
+    "restored_strings_bank_bytes":  4534,
+    "restored_events":  [
+                            "event:/evo_cars/us_ferrari_sf_25/engine_int",
+                            "event:/evo_cars/us_ferrari_sf_25/engine_ext",
+                            "event:/evo_cars/us_ferrari_sf_25/turbo",
+                            "event:/evo_cars/us_ferrari_sf_25/backfire",
+                            "event:/evo_cars/us_ferrari_sf_25/transmission",
+                            "event:/evo_cars/us_ferrari_sf_25/gearbox"
+                        ],
+    "other_payload_files_intentionally_changed":  false,
+    "validation":  "ACECONV check-car no longer reports missing audio slots or strings-bank errors; 32 pre-existing errors and 5 warnings remain, matching the pre-V1 backup.",
+    "runtime_tested":  false,
+    "record_source":  "Generated for archive from contemporaneous V2 README; no original V2 changes JSON was found."
+}

@@ -1,0 +1,80 @@
+﻿{
+    "version":  "V7.4",
+    "base_version":  "V7.3",
+    "base_preview_sha256":  "E0D13AF92D2BB70DC5C0F392A6AC6D1DA1E977B345BBDE550C211B4AA64589BC",
+    "built_at_local":  "2026-12-12T10:44:02.485+08:00",
+    "aceconv_bank_vorbis":  "0.8",
+    "INT":  {
+                "compiled_diff_reference":  "V6.6 compiled bank",
+                "sample_range_rpm":  "0..15000",
+                "sample_interval_rpm":  100,
+                "sampled_points":  151,
+                "failures":  0,
+                "max_abs_step_db":  0.5,
+                "step_limit_db":  0.5,
+                "new_automation_points":  9,
+                "total_curve_points":  65,
+                "unchanged_4200_5500_point_tuples":  53,
+                "non_automation_object_changes":  0,
+                "compiled_result":  "PASS"
+            },
+    "EXT":  {
+                "master_volume_v7_3_db":  -2,
+                "master_volume_v7_4_db":  3,
+                "net_gain_db":  5,
+                "other_compiled_objects_unchanged":  true,
+                "result":  "PASS"
+            },
+    "preserved":  {
+                      "other_compiled_event_xml":  4,
+                      "engine_ext_pcm":  51,
+                      "turbo_pcm":  1,
+                      "backfire_pcm":  1,
+                      "pcm_total":  53,
+                      "strings_bank_sha256":  "23AA91E2DDB9838769E3E718281C0BB9D0A7C3DFAA3B71D536564247AB0269CC",
+                      "payload_file_count":  516,
+                      "payload_changed_files":  [
+                                                    "content\\cars\\us_ferrari_sf_25\\sfx\\master_bank.bank"
+                                                ]
+                  },
+    "check_car":  {
+                      "v7_3_errors":  32,
+                      "v7_3_warnings":  5,
+                      "v7_4_errors":  32,
+                      "v7_4_warnings":  5,
+                      "diagnostic_differences":  0,
+                      "result":  "PASS"
+                  },
+    "roundtrip":  {
+                      "files":  516,
+                      "missing":  0,
+                      "extra":  0,
+                      "sha256_mismatches":  0,
+                      "result":  "PASS"
+                  },
+    "project_copy":  {
+                         "original_files_compared":  2073,
+                         "expected_differences":  [
+                                                      "check-car_diff.txt",
+                                                      "event_scope_hashes.csv",
+                                                      "fmodbank_build.log",
+                                                      "pack.log",
+                                                      "payload_file_hashes.csv",
+                                                      "roundtrip_report.json",
+                                                      "unpack.log",
+                                                      "metadata\\Event\\{bb0e4d6d-b7f8-4cd6-bbe9-eb6ffe455c28}.xml",
+                                                      "metadata\\Event\\{fcb4f89f-996d-4946-b2b9-a81b26367090}.xml",
+                                                      "_bank\\master_bank_template.bank",
+                                                      "_package_payload\\content\\cars\\us_ferrari_sf_25\\sfx\\master_bank.bank"
+                                                  ],
+                         "unexpected_differences":  0
+                     },
+    "package":  {
+                    "path":  "D:\\Codex\\2026-12-10\\new-chat-10\\work\\SF25_Experience_audiofix_v7_4_preview.kspkg",
+                    "bytes":  619661419,
+                    "sha256":  "C07A613BDFBECE5C5DDB739F99F5634F1FC3A434D6FEFA8781534195D6F329B6",
+                    "master_bank_sha256":  "DFFFD3E3FAD3E44A9FF1535EBAA4DD0736C8EA3AA839A33EB1111624B15A6D1C",
+                    "strings_bank_sha256":  "23AA91E2DDB9838769E3E718281C0BB9D0A7C3DFAA3B71D536564247AB0269CC"
+                },
+    "installed":  false
+}

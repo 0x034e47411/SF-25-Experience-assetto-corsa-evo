@@ -1,0 +1,99 @@
+﻿{
+    "version":  "V7.5",
+    "base_version":  "V7.4",
+    "base_project":  "D:\\Codex\\2026-12-10\\new-chat-10\\work\\sf25_audiofix_v7_4_project",
+    "base_preview_sha256":  "C07A613BDFBECE5C5DDB739F99F5634F1FC3A434D6FEFA8781534195D6F329B6",
+    "built_at_local":  "2026-12-12T11:19:24.643+08:00",
+    "build_tool":  "C:\\Users\\zhuan\\AppData\\Local\\ACECM\\data\\bundle\\tools\\aceconv.exe",
+    "aceconv_bank_vorbis":  "0.8",
+    "Transmission":  {
+                         "drivetrain_speed_minimum":  "60 -\u003e 110",
+                         "drivetrain_speed_maximum":  "360 -\u003e 410",
+                         "initial_value":  150,
+                         "existing_drivetrain_speed_curves":  311,
+                         "curve_coordinates_unchanged":  true,
+                         "MixerInput_volume_db":  0,
+                         "EventMixerMaster_fade":  {
+                                                       "start_speed":  110,
+                                                       "start_db":  -80,
+                                                       "zero_speed":  125,
+                                                       "zero_db":  0,
+                                                       "interpolation":  "linear"
+                                                   },
+                         "source_result":  "PASS",
+                         "compiled_result":  "PASS"
+                     },
+    "Gearbox":  {
+                    "removed_parameter":  "Lgrl",
+                    "removed_parameter_proxy":  "{724f4cc8-f43d-431d-88c9-722a825c162d}",
+                    "removed_parameter_conditions":  [
+                                                         "{8e6310c1-e5ac-41b9-afc1-5f32aa738c67}",
+                                                         "{9ea3f186-517d-49f5-a67b-07c660a7d32e}"
+                                                     ],
+                    "multisounds":  2,
+                    "sounds_per_multisound":  4,
+                    "shuffle_play_mode":  2,
+                    "max_playback_count":  1,
+                    "weights_per_multisound":  [
+                                                   25,
+                                                   25,
+                                                   25,
+                                                   25
+                                               ],
+                    "parent_volume_db":  3,
+                    "binary_instrument_bytes":  162,
+                    "source_result":  "PASS",
+                    "compiled_result":  "PASS"
+                },
+    "preserved":  {
+                      "source_metadata_changed":  [
+                                                      "Event\\{93f0f0bf-1513-4407-b3e7-a25cd4d9e41a}.xml",
+                                                      "Event\\{f1a4c148-e104-496d-ab2a-3fd4101b3372}.xml",
+                                                      "ParameterPreset\\{51f1fed2-bdf6-4367-8b5d-5b8d5d3b18eb}.xml"
+                                                  ],
+                      "source_audio_assets_unchanged":  true,
+                      "compiled_metadata_changed":  [
+                                                        "Event\\{93f0f0bf-1513-4407-b3e7-a25cd4d9e41a}.xml",
+                                                        "Event\\{f1a4c148-e104-496d-ab2a-3fd4101b3372}.xml",
+                                                        "ParameterPreset\\{51f1fed2-bdf6-4367-8b5d-5b8d5d3b18eb}.xml"
+                                                    ],
+                      "decoded_pcm_files":  687,
+                      "decoded_pcm_sha256_all_identical":  true,
+                      "payload_files":  516,
+                      "only_payload_file_changed":  "content/cars/us_ferrari_sf_25/sfx/master_bank.bank",
+                      "strings_bank_sha256":  "23AA91E2DDB9838769E3E718281C0BB9D0A7C3DFAA3B71D536564247AB0269CC",
+                      "strings_bank_matches_v7_4":  true
+                  },
+    "check_car":  {
+                      "baseline_errors":  32,
+                      "baseline_warnings":  5,
+                      "v7_5_errors":  32,
+                      "v7_5_warnings":  5,
+                      "diagnostic_differences":  0,
+                      "baseline_exit_code":  2,
+                      "preview_exit_code":  2,
+                      "result":  "PASS"
+                  },
+    "roundtrip":  {
+                      "payload_files":  516,
+                      "roundtrip_files":  516,
+                      "missing":  0,
+                      "extra":  0,
+                      "sha256_mismatches":  0,
+                      "result":  "PASS"
+                  },
+    "package":  {
+                    "path":  "D:\\Codex\\2026-12-10\\new-chat-10\\work\\SF25_Experience_audiofix_v7_5_preview.kspkg",
+                    "bytes":  619661227,
+                    "sha256":  "11820911A7FACEBCC07E45EC5510F56ABC5B846B9BD2A795AF95F21C52A78D65",
+                    "master_bank_sha256":  "7C032D1ED9E0E703CDDE33F61A2DC30489731F668543B63784DB6D47C6C80FDB",
+                    "strings_bank_sha256":  "23AA91E2DDB9838769E3E718281C0BB9D0A7C3DFAA3B71D536564247AB0269CC"
+                },
+    "source_v7_4":  {
+                        "files":  2084,
+                        "unchanged_failures":  0,
+                        "timestamps_manually_modified":  false
+                    },
+    "installed":  false,
+    "in_game_tested":  false
+}

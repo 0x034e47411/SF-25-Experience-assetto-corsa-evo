@@ -1,0 +1,25 @@
+﻿# OS/editor noise
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.dmp
+*.cache
+__pycache__/
+*.py[cod]
+
+# Large release packages are uploaded as GitHub Release assets.
+*.kspkg
+
+# Internal notes and original-language supporting reports are excluded from the public landing site.
+/work_notes/
+/.release_en/
+versions/**/*.md
+!versions/**/README.md
+!versions/**/CHANGELOG.md

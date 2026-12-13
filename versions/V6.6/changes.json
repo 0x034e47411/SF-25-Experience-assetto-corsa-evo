@@ -1,0 +1,230 @@
+{
+    "version":  "V6.6",
+    "date":  "2026-12-11",
+    "base_version":  "V6.5",
+    "package":  {
+                    "filename":  "SF25_Experience_audiofix_v6_6_preview_rebuilt.kspkg",
+                    "bytes":  619599531,
+                    "sha256":  "B262BA110CC8E4DE3F0CDB55E19451B69911387E75C0790ACF6EB34E066C68D8",
+                    "payload_files":  516,
+                    "installed":  false,
+                    "runtime_auditioned":  false,
+                    "source_build_file":  "work\\SF25_Experience_audiofix_v6_6_nohorn_strings_test.kspkg",
+                    "source_payload":  "work\\sf25_audiofix_v6_6_nohorn_strings_test_payload",
+                    "canonical_project_payload_identical":  true
+                },
+    "superseded_input_preview":  {
+                                     "filename":  "SF25_Experience_audiofix_v6_6_preview.kspkg",
+                                     "bytes":  619599381,
+                                     "sha256":  "99C404D0259FCF790CA26D8EA502B9307B7A1D556D0B082648FEC9E5710FF352",
+                                     "check_car_errors":  38,
+                                     "check_car_warnings":  5,
+                                     "new_audio_slot_errors":  6,
+                                     "reason":  "Generated strings bank used bank:/master_bank_template and event:/ without the SF-25 event root; all six SF-25 audio slots failed string-bank lookup. Preserved as a superseded candidate."
+                                 },
+    "transmission":  {
+                         "event_guid":  "{f1a4c148-e104-496d-ab2a-3fd4101b3372}",
+                         "parameter_preset_guid":  "{51f1fed2-bdf6-4367-8b5d-5b8d5d3b18eb}",
+                         "drivetrain_speed":  {
+                                                  "minimum_before":  0,
+                                                  "maximum_before":  300,
+                                                  "minimum_after":  60,
+                                                  "maximum_after":  360,
+                                                  "initial_value":  150
+                                              },
+                         "mixer_input":  {
+                                             "object_guid":  "{a274aa75-9c10-4674-9a36-767c27d86239}",
+                                             "volume_db_before":  1,
+                                             "volume_db_after":  -1,
+                                             "change_db":  -2
+                                         },
+                         "event_mixer_master_db":  0,
+                         "event_xml_object_diff":  "Only MixerInput object volume property changed."
+                     },
+    "engine_int":  {
+                       "event_guid":  "{fcb4f89f-996d-4946-b2b9-a81b26367090}",
+                       "changed_property":  "volume automation",
+                       "curve_ids":  [
+                                         "{c9a62b9f-d062-4ac8-90ae-26aa23912c33}",
+                                         "{ab7df862-ee63-488c-bec4-7771a7d69c32}"
+                                     ],
+                       "points_before":  [
+                                             {
+                                                 "position_rpm":  0,
+                                                 "value_db":  0
+                                             },
+                                             {
+                                                 "position_rpm":  4000,
+                                                 "value_db":  0
+                                             },
+                                             {
+                                                 "position_rpm":  4600,
+                                                 "value_db":  -80
+                                             },
+                                             {
+                                                 "position_rpm":  15000,
+                                                 "value_db":  -80
+                                             }
+                                         ],
+                       "points_after":  [
+                                            {
+                                                "position_rpm":  0,
+                                                "value_db":  0
+                                            },
+                                            {
+                                                "position_rpm":  4000,
+                                                "value_db":  0
+                                            },
+                                            {
+                                                "position_rpm":  4075,
+                                                "value_db":  -0.16849995
+                                            },
+                                            {
+                                                "position_rpm":  4150,
+                                                "value_db":  -0.6877003
+                                            },
+                                            {
+                                                "position_rpm":  4225,
+                                                "value_db":  -1.6030998
+                                            },
+                                            {
+                                                "position_rpm":  4300,
+                                                "value_db":  -3.0102997
+                                            },
+                                            {
+                                                "position_rpm":  4375,
+                                                "value_db":  -5.1052
+                                            },
+                                            {
+                                                "position_rpm":  4450,
+                                                "value_db":  -8.3432
+                                            },
+                                            {
+                                                "position_rpm":  4525,
+                                                "value_db":  -14.1953
+                                            },
+                                            {
+                                                "position_rpm":  4600,
+                                                "value_db":  -80
+                                            },
+                                            {
+                                                "position_rpm":  15000,
+                                                "value_db":  -80
+                                            }
+                                        ],
+                       "curve_objects_changed":  2,
+                       "automation_points_added":  14
+                   },
+    "horn_removal":  {
+                         "removed_event_guid":  "{b40d4727-838a-473e-8bc1-a16341f7ee44}",
+                         "removed_asset_guid":  "{5f737e92-baa8-4c32-bfee-f0e5502dc0f4}",
+                         "removed_audio_file_guid":  "{69f6c3de-750b-4466-9ce7-1274af3489af}",
+                         "removed_group_guid":  "{ab0c7baf-54e6-4169-b474-82069f862206}",
+                         "removed_parameter_preset_guid":  "{d5593a7d-aa89-4fa9-be10-524bbfd290cb}",
+                         "removed_sample":  "assets/master_bank/evo_cars_us_ferrari_sf_25_horn/zzzzzzzzzzzzzzz.wav",
+                         "active_metadata_or_asset_references_remaining":  false,
+                         "packaged_strings_bank_contains_horn_literal":  false,
+                         "strings_bank_cleanup":  {
+                                                      "bytes":  4534,
+                                                      "source_sha256":  "C667F5186A976E1ACD182639B6D233CAAE52096D40BD61E61688B91EC26A8417",
+                                                      "final_sha256":  "23AA91E2DDB9838769E3E718281C0BB9D0A7C3DFAA3B71D536564247AB0269CC",
+                                                      "equal_length_replacements":  [
+                                                                                        {
+                                                                                            "offset_hex":  "0xC32",
+                                                                                            "from":  "horns",
+                                                                                            "to":  "zzzzz"
+                                                                                        },
+                                                                                        {
+                                                                                            "offset_hex":  "0xCA8",
+                                                                                            "from":  "horn",
+                                                                                            "to":  "zzzz"
+                                                                                        },
+                                                                                        {
+                                                                                            "offset_hex":  "0xE6E",
+                                                                                            "from":  "horn_sound",
+                                                                                            "to":  "zzzzzzzzzz"
+                                                                                        }
+                                                                                    ],
+                                                      "note":  "Three now-unreferenced Horn strings were replaced in place without changing file length or any offset. The resulting package passed the same check-car diagnostics as V6.5."
+                                                  }
+                     },
+    "unchanged_events":  [
+                             {
+                                 "name":  "Turbo",
+                                 "guid":  "{bb5ce742-b4ee-41bf-b46e-32ec99f74d92}",
+                                 "sha256":  "1BCB366614D574E535C3ADBCC38F2E941E127F247AA45C2E4736C42ED8E6532D"
+                             },
+                             {
+                                 "name":  "Backfire",
+                                 "guid":  "{6b65983c-fc2f-4bfa-ad3f-cec8e7125c0c}",
+                                 "sha256":  "F437EFC24373DDFA8D7E8B29669D33DD1B3982C73818285FEE6113EED0E31D6A"
+                             },
+                             {
+                                 "name":  "Gearbox",
+                                 "guid":  "{93f0f0bf-1513-4407-b3e7-a25cd4d9e41a}",
+                                 "sha256":  "FB77978781B9DE2DAE1CF7FE50D877757F888FD8ABF57FD1A25884C508683EA3"
+                             }
+                         ],
+    "build_artifacts":  {
+                            "master_bank_bank":  {
+                                                     "bytes":  66192608,
+                                                     "sha256":  "89D8B27F89D6BDF1CBEB130AA86B4C71D9E58A07E4F3E2267E09128AE520355A"
+                                                 },
+                            "master_bank_strings_bank":  {
+                                                             "bytes":  4534,
+                                                             "sha256":  "23AA91E2DDB9838769E3E718281C0BB9D0A7C3DFAA3B71D536564247AB0269CC"
+                                                         }
+                        },
+    "verification":  {
+                         "project_file_diff_vs_v6_5":  {
+                                                           "files_before":  2033,
+                                                           "files_after":  2027,
+                                                           "added":  0,
+                                                           "removed":  6,
+                                                           "changed":  5
+                                                       },
+                         "metadata_xml":  {
+                                              "files":  803,
+                                              "parse_errors":  0,
+                                              "objects":  145535,
+                                              "duplicate_ids":  0
+                                          },
+                         "package_payload_diff_vs_v6_5":  {
+                                                              "files_before":  516,
+                                                              "files_after":  516,
+                                                              "added":  0,
+                                                              "removed":  0,
+                                                              "changed":  2,
+                                                              "changed_files":  [
+                                                                                    "master_bank.bank",
+                                                                                    "master_bank.strings.bank"
+                                                                                ]
+                                                          },
+                         "package_roundtrip":  {
+                                                   "files":  516,
+                                                   "missing":  0,
+                                                   "extra":  0,
+                                                   "sha256_mismatches":  0
+                                               },
+                         "check_car":  {
+                                           "exit_code":  2,
+                                           "errors":  32,
+                                           "warnings":  5,
+                                           "diagnostics_identical_to_v6_5":  true,
+                                           "new_audio_slot_errors":  0
+                                       },
+                         "installed":  false,
+                         "runtime_auditioned":  false
+                     },
+    "alternate_rebuilt_candidate":  {
+                                        "filename":  "SF25_Experience_audiofix_v6_6_preview_rebuilt_alternate_9594AE71.kspkg",
+                                        "bytes":  619599531,
+                                        "sha256":  "9594AE715509A8E3A3B3B2FF5B55D19599602E126C58B103D138BFE5E2681197",
+                                        "check_car_errors":  32,
+                                        "check_car_warnings":  5,
+                                        "roundtrip_mismatches":  1,
+                                        "roundtrip_difference":  "content/cars/us_ferrari_sf_25/skins/design_monza_44/ext_skin_c.texturemips offset 0x42B152: canonical payload 0x86, unpacked package 0x8E",
+                                        "selected_as_primary":  false
+                                    },
+    "archive_relative_path":  "versions/V6.6/SF25_Experience_audiofix_v6_6_preview_rebuilt.kspkg"
+}

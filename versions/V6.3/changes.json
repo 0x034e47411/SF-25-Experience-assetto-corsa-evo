@@ -1,0 +1,55 @@
+﻿{
+  "version": "v6_3",
+  "date": "2026-12-11",
+  "base_version": "v6_2",
+  "car_id": "us_ferrari_sf_25",
+  "car_id_changed": false,
+  "display_name": {
+    "old": "Ferrari SF-25 Sound Edition",
+    "new": "SF25 Experience",
+    "protobuf_field_tag": "0x22",
+    "original_utf8_bytes": 27,
+    "new_utf8_bytes": 15
+  },
+  "audio_change": {
+    "event": "event:/evo_cars/us_ferrari_sf_25/transmission",
+    "parameter": "MixerInput.volume",
+    "old_db": -2.0012321,
+    "new_db": -0.0012321,
+    "delta_db": 2,
+    "only_target_parameter_changed": true
+  },
+  "livery_localization": {
+    "keys_prefix": "us_ferrari_sf_25_sf_25",
+    "files": ["uiresources/localization/en.cars.loc", "uiresources/localization/cn.cars.loc"],
+    "entries": ["Canada 44 Old Hamilton", "Canada 16 Leclerc", "Miami 44 Old Hamilton", "Miami 16 Leclerc", "Monza 44 Old Hamilton", "Monza 16 Leclerc"]
+  },
+  "bank_build": {
+    "tool": "ACECM aceconv 1.7.1 fmodbank",
+    "vorbis_quality": 0.8,
+    "bytes": 66194848,
+    "sha256": "6C25F4C9C7CC838C008CB0AEA766311DBA326214DE018A33397EA87DE1CCDF2C",
+    "strings_bank_bytes": 4534,
+    "strings_bank_sha256": "C667F5186A976E1ACD182639B6D233CAAE52096D40BD61E61688B91EC26A8417"
+  },
+  "package": {
+    "file": "SF25_Experience_audiofix_v6_3_preview.kspkg",
+    "bytes": 619601771,
+    "sha256": "DD2110C034C841D52184A6C23FF89377866276BEED1F7E8B6AAE78D1778607EA",
+    "payload_files": 516,
+    "installed_at_build": false
+  },
+  "verification": {
+    "payload_added": ["uiresources/localization/cn.cars.loc", "uiresources/localization/en.cars.loc"],
+    "payload_changed": ["content/cars/us_ferrari_sf_25/sfx/master_bank.bank", "content/cars/us_ferrari_sf_25/us_ferrari_sf_25.moddedcarcontent"],
+    "package_roundtrip_files": 516,
+    "missing": 0,
+    "extra": 0,
+    "sha256_mismatches": 0,
+    "check_car_errors": 32,
+    "check_car_warnings": 5,
+    "same_diagnostics_as_v6_2": true,
+    "installation_performed": false
+  },
+  "source_record_note": "Original source file preserved as changes_source_raw.json; this is a normalized archival record of its material fields."
+}

@@ -1,0 +1,119 @@
+﻿{
+    "version":  "V7.3",
+    "base_project":  "V7.2 only",
+    "base_project_path":  "D:\\Codex\\2026-12-10\\new-chat-10\\work\\sf25_audiofix_v7_2_project",
+    "base_preview_sha256":  "DC3696816928A4F7CF0F845C55E94B69C62164A09306EA8602A2984E4569EB18",
+    "built_at_local":  "2026-12-12T10:06:15.477+08:00",
+    "build_tool":  "C:\\Users\\zhuan\\AppData\\Local\\ACECM\\data\\bundle\\tools\\aceconv.exe",
+    "aceconv_bank_vorbis":  "0.8",
+    "INT":  {
+                "range_rpm":  "4200..5500",
+                "lower_flat_db":  -5,
+                "upper_flat_db":  0,
+                "shape":  "bounded-slope smoothstep: sin-squared derivative ramps over 20% at both ends, constant-slope center",
+                "control_point_spacing_rpm":  25,
+                "comparison":  "V7.3 minus V6.6 at every 100 RPM from 0 to 15000",
+                "monotonic_non_decreasing":  true,
+                "max_100rpm_difference_step_db":  0.48076924,
+                "step_limit_db":  0.5,
+                "failures":  0,
+                "result":  "PASS",
+                "compiled_bank_differential_gate":  {
+                                                        "comparison":  "V7.3 compiled bank minus V6.6 compiled bank",
+                                                        "full_range_rpm":  "0..15000",
+                                                        "full_range_result":  "FAIL",
+                                                        "full_range_failures":  2,
+                                                        "full_range_max_step_db":  2.5,
+                                                        "failure_points":  [
+                                                                               {
+                                                                                   "rpm":  200,
+                                                                                   "diff_db":  -2.5,
+                                                                                   "step_db":  -2.5
+                                                                               },
+                                                                               {
+                                                                                   "rpm":  300,
+                                                                                   "diff_db":  -5,
+                                                                                   "step_db":  -2.5
+                                                                               }
+                                                                           ],
+                                                        "active_range_rpm":  "300..15000",
+                                                        "active_range_result":  "PASS",
+                                                        "active_range_failures":  0,
+                                                        "active_range_max_step_db":  0.4807702,
+                                                        "cause":  "ACEconv compiled bank clamps source volume -85 dB nodes to -80 dB at the first two RPM anchors."
+                                                    }
+            },
+    "Transmission":  {
+                         "MixerInput_volume_db":  0,
+                         "only_requested_property_changed":  true,
+                         "compiled_bank_serialization":  {
+                                                             "project_xml_mixerinput_volume_db":  0,
+                                                             "compiled_bank_volume_property":  "omitted",
+                                                             "interpretation":  "Consistent with 0 dB being the default; V7.2 -0.5 dB is explicitly serialized."
+                                                         }
+                     },
+    "Gearbox":  {
+                    "parent_MultiSound_volume_db":  3,
+                    "parent_count":  2,
+                    "other_properties_unchanged":  true,
+                    "compiled_bank_binary_verification":  {
+                                                              "result":  "PASS",
+                                                              "parent_volume_db":  3,
+                                                              "parents":  2,
+                                                              "play_mode":  2,
+                                                              "max_playback_count":  1,
+                                                              "weights_per_parent":  [
+                                                                                         25,
+                                                                                         25,
+                                                                                         25,
+                                                                                         25
+                                                                                     ],
+                                                              "condition_payload_bytes":  202
+                                                          }
+                },
+    "untouched":  {
+                      "engine_ext":  true,
+                      "turbo":  true,
+                      "backfire":  true,
+                      "event_xml_and_source_assets_byte_identical_to_v7_2":  true,
+                      "compiled_bank_comparison_to_v7_2":  {
+                                                               "event_xml_files":  3,
+                                                               "decoded_pcm_wav_files":  53,
+                                                               "all_hashes_identical":  true
+                                                           }
+                  },
+    "payload":  {
+                    "files":  516,
+                    "only_changed_file_vs_v7_2":  "master_bank.bank",
+                    "strings_bank_identical_to_v7_2":  true
+                },
+    "check_car":  {
+                      "baseline_errors":  32,
+                      "baseline_warnings":  5,
+                      "v7_3_errors":  32,
+                      "v7_3_warnings":  5,
+                      "diagnostic_differences":  0,
+                      "baseline_exit_code":  2,
+                      "preview_exit_code":  2,
+                      "result":  "PASS"
+                  },
+    "roundtrip":  {
+                      "files":  516,
+                      "missing":  0,
+                      "extra":  0,
+                      "sha256_mismatches":  0,
+                      "result":  "PASS"
+                  },
+    "package":  {
+                    "path":  "D:\\Codex\\2026-12-10\\new-chat-10\\work\\SF25_Experience_audiofix_v7_3_preview.kspkg",
+                    "bytes":  619661291,
+                    "sha256":  "E0D13AF92D2BB70DC5C0F392A6AC6D1DA1E977B345BBDE550C211B4AA64589BC",
+                    "master_bank_sha256":  "059AF8421F10FE569DFC84B93C8E8BC869D7607EFD59D5C7FD5C3AF18CCD1DCE"
+                },
+    "source_v7_2":  {
+                        "files":  2064,
+                        "unchanged_failures":  0,
+                        "timestamps_manually_modified":  false
+                    },
+    "installed":  false
+}

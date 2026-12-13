@@ -1,0 +1,7 @@
+﻿{
+    "stock_gear_condition":  true,
+    "stock_proxy_mapping":  false,
+    "v8_proxy_mapping":  true,
+    "compiled_gate":  false,
+    "result":  "UNCONDITIONAL_FALLBACK"
+}

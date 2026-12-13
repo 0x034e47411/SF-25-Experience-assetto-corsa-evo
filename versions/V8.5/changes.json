@@ -1,0 +1,39 @@
+﻿{
+    "version":  "V8.5",
+    "base_version":  "V8.4",
+    "scope":  "僅 Transmission Event Master volume AutomationCurve",
+    "before":  [
+                   "70:-80",
+                   "110:-20",
+                   "150:0",
+                   "300:0",
+                   "330:-3",
+                   "360:-9",
+                   "390:-18",
+                   "410:-30"
+               ],
+    "after":  [
+                  "0:-80",
+                  "70:-20",
+                  "150:0",
+                  "300:0",
+                  "330:-3",
+                  "360:-9",
+                  "390:-18",
+                  "410:-30"
+              ],
+    "position_190_reference_level_db":  0,
+    "point_150_matches_position_190_level":  true,
+    "high_fade_preserved":  [
+                                "300:0",
+                                "330:-3",
+                                "360:-9",
+                                "390:-18",
+                                "410:-30"
+                            ],
+    "other_changes":  [
+
+                      ],
+    "installed":  false,
+    "runtime_auditioned":  false
+}

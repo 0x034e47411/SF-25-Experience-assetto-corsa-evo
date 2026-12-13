@@ -1,0 +1,4731 @@
+{
+  "version": "audiofix_v6_preview",
+  "source": "audiofix_v5_project",
+  "scope": [
+    "transmission drivetrain_speed remap and hard mute boundaries",
+    "transmission global event gain reduction",
+    "engine_ext external-view global input gain +1 dB"
+  ],
+  "transmission": {
+    "event_file": "D:\\Codex\\2026-12-10\\new-chat-10\\work\\sf25_audiofix_v6_project\\metadata\\Event\\{f1a4c148-e104-496d-ab2a-3fd4101b3372}.xml",
+    "parameter_preset_file": "D:\\Codex\\2026-12-10\\new-chat-10\\work\\sf25_audiofix_v6_project\\metadata\\ParameterPreset\\{51f1fed2-bdf6-4367-8b5d-5b8d5d3b18eb}.xml",
+    "game_parameter_id": "{16d083f2-76f7-4605-b2eb-52bdd8f44b31}",
+    "parameter_minimum_preserved": 0.0,
+    "parameter_maximum_old": 300.0,
+    "parameter_maximum_new": 360,
+    "parameter_initial_old": 150.0,
+    "parameter_initial_new": 191.428571,
+    "coordinate_transform": "new_speed = 65 + old_speed * (295 / 350)",
+    "original_curve_domain": [
+      0,
+      350
+    ],
+    "new_curve_domain": [
+      65,
+      360
+    ],
+    "automation_curves": 311,
+    "automation_points": 27625,
+    "curve_types": {
+      "volume": 161,
+      "pitch": 150
+    },
+    "volume_curves_forced_silent_at_both_boundaries": 161,
+    "volume_curves_initially_non_silent": 8,
+    "volume_curves_finally_non_silent": 14,
+    "volume_boundary_values_db": [
+      -80,
+      -80
+    ],
+    "event_mixer_master_gain_db_old": 2,
+    "event_mixer_master_gain_db_new": 0,
+    "global_reduction_db": -2
+  },
+  "engine_ext": {
+    "event_file": "D:\\Codex\\2026-12-10\\new-chat-10\\work\\sf25_audiofix_v6_project\\metadata\\Event\\{bb0e4d6d-b7f8-4cd6-bbe9-eb6ffe455c28}.xml",
+    "mixer_input_gain_db_old": 1.9987679,
+    "mixer_input_gain_db_new": 2.998768,
+    "global_increase_db": 1,
+    "existing_event_master_gain_db_preserved": -2
+  },
+  "preserved": [
+    "V5 external engine ThreeEQ distance EQ correction",
+    "V5 engine_ext RPM layer shaping",
+    "all audio samples/assets and existing gear_up/gear_dn/backfire routing",
+    "all non-target transmission automation values except volume boundary mute values"
+  ],
+  "runtime_tested": false,
+  "curve_audit": [
+    {
+      "curve_id": "{426552ec-a0d3-4eb4-ad68-ba48d3577a73}",
+      "property": "volume",
+      "points": 16,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{b6334efe-9d07-4373-920d-d97eba1d315f}",
+      "property": "volume",
+      "points": 12,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{36985d27-e9ec-4a0f-bd35-586f84efd32e}",
+      "property": "volume",
+      "points": 12,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{d80a1a7b-cb81-412d-bb50-2438526ce155}",
+      "property": "volume",
+      "points": 12,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{430b4ebd-670f-4eaf-b3c9-92e6d955c0c3}",
+      "property": "volume",
+      "points": 12,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{716299a9-3f23-479e-8350-3fb0f280c449}",
+      "property": "volume",
+      "points": 17,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{737ff7ba-15b3-4190-aaf5-3801bab4c0bf}",
+      "property": "volume",
+      "points": 16,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{750f54e3-8521-4fbf-8a9e-afa7afc52388}",
+      "property": "volume",
+      "points": 12,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{c3afc44a-309b-4f5f-acf3-79e0f05e50d2}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{8c611125-0bda-460e-82b0-e2674130f394}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 12.7794
+    },
+    {
+      "curve_id": "{9e26f739-ddc6-4ff0-8fe0-f99987ba1cf9}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{54684ce5-dee1-4873-bdd7-d11e88791b50}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 16.8973
+    },
+    {
+      "curve_id": "{2001af12-63b9-46fb-872b-b4daeccc39e1}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{3238c345-3c41-43fc-843c-89fb7d38d381}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 23.366402
+    },
+    {
+      "curve_id": "{ed6ebbed-c3df-4d60-af0e-59d58dc170e9}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{71c8cd8e-42e2-4065-ac67-429f321548a5}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 17.7957
+    },
+    {
+      "curve_id": "{e1f358ab-8508-41ae-b222-eaf2730e9103}",
+      "property": "volume",
+      "points": 2,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{71c4480a-9796-43bd-948f-05a9db051910}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{461a26d9-873b-46ea-aa09-cbc9957ffadc}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 6.5479
+    },
+    {
+      "curve_id": "{284d6700-74b0-4401-bf7e-d7cb23b461f9}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{6506c2b7-dc80-42d8-ac6c-85b2fd896f4a}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 17.799202
+    },
+    {
+      "curve_id": "{48899c4e-d313-413c-95cd-4f092d02e90a}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{e6be7d05-67f9-4ebc-9387-15add526619d}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 14.484698
+    },
+    {
+      "curve_id": "{c79ec581-a96a-4514-9af8-c79ae92af84b}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{7bb9814b-1ba8-4c77-b25e-8bbd12662cf5}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 24.0
+    },
+    {
+      "curve_id": "{d65065ef-070d-4d95-a52e-7d712a175ead}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{f704e661-9b7e-4b57-ad4e-4dd25f0ea46d}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 24.0
+    },
+    {
+      "curve_id": "{3b419932-939f-4629-a661-cef32d09a60a}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{ddbe5368-c4b9-4c76-aab4-e314b693a388}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 10.623001
+    },
+    {
+      "curve_id": "{8984f420-6e46-42c2-a5b0-8cbaab9da8bd}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{9e011191-1429-44aa-ad78-6eaf77d06054}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 21.4408
+    },
+    {
+      "curve_id": "{08a192ac-6388-453f-808a-752f69842669}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{cea72cdf-9404-4ac9-b765-591307011ba5}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 23.3698
+    },
+    {
+      "curve_id": "{d4991b5b-5770-45a1-99c0-7e92a0b8e956}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{38171b73-22b5-4f9e-aa22-6439330bc5bb}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 13.620598
+    },
+    {
+      "curve_id": "{6b21f138-71bd-45b9-a743-e9e59b19bad9}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{55fabb8a-39a4-4b1c-89b3-b0212f20ac69}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 16.056099
+    },
+    {
+      "curve_id": "{972f8359-689f-4369-ad55-1b2934e039a2}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{e0e77913-3dbe-46ca-b16b-d95339ceff6c}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 24.0
+    },
+    {
+      "curve_id": "{4711ff9d-5aa4-4bd5-b793-9cb3c1020d6f}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{7a0aff25-bda6-462e-b117-9d7515267d22}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 10.2916
+    },
+    {
+      "curve_id": "{07959c62-e6c1-4401-bc77-a0537a22333e}",
+      "property": "volume",
+      "points": 13,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{b6f10dcb-21e2-4dc1-bc9a-ca78bac6ee82}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 24.0
+    },
+    {
+      "curve_id": "{d4f8ae56-e46b-4403-84de-191a97aed3b2}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{848ad27b-45c8-42a0-a94e-1a73539149cf}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 9.4106
+    },
+    {
+      "curve_id": "{c524cec1-44ce-4b83-9947-c2bd444eab40}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{f188c8bf-ca15-4234-88f0-d05112ea5041}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 21.4823
+    },
+    {
+      "curve_id": "{0f270ee7-cfc9-4ced-83f5-d7c35fefe742}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{41d5b039-4861-44a9-91f1-6a020a0ff818}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 22.366398
+    },
+    {
+      "curve_id": "{d9f00dbf-97e6-452c-b857-d8a1c4aee64b}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{9421e10d-319c-4aab-adcb-c2beff9be97d}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 20.5528
+    },
+    {
+      "curve_id": "{70b4201d-eb99-46a3-a65a-03f970f5c27e}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{48ddd85e-6552-4fae-b57a-f22a5f88694f}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 24.0
+    },
+    {
+      "curve_id": "{5c2fe63f-072a-46a2-ae89-ced5a21d1c29}",
+      "property": "volume",
+      "points": 13,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{cfebb0db-3e25-4d0f-a267-8d8e519ec8f2}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 3.8456984
+    },
+    {
+      "curve_id": "{3ae95cad-0e3d-4d0a-ad03-3f3b134b29bc}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{a918c084-d84e-4788-9c8d-d4965e40171d}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 17.823402
+    },
+    {
+      "curve_id": "{098583f8-5dfe-41e3-9a6d-859797221f1f}",
+      "property": "volume",
+      "points": 13,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{2f07007e-356f-4ccc-852d-35ca9f587bee}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 2.3428001
+    },
+    {
+      "curve_id": "{4f5fc79a-96d7-43fb-a273-c493bb66ef2f}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{d9e1dfc4-709c-467c-92ef-4ce9f2f79177}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 7.3717003
+    },
+    {
+      "curve_id": "{4f904d31-b5c6-4cc8-ac70-9c685cb9bced}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{c47da88d-93f2-4192-90af-77eb02b985e8}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 15.468902
+    },
+    {
+      "curve_id": "{4d7db3fa-4b97-4d39-aaa6-cf46268b7f05}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{12b1fbe0-9185-463f-a41d-49b6c3a1dd6b}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 4.651002
+    },
+    {
+      "curve_id": "{e2c33fae-a9ba-4a23-81d8-b38af6eac916}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{e874b4c5-1581-4fdc-bbd8-be0a86f9725b}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 13.620598
+    },
+    {
+      "curve_id": "{9e5be990-44a0-4b10-8e7d-4a12847d365d}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{6f72c304-3d57-4e63-861d-42263352ed36}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 11.505798
+    },
+    {
+      "curve_id": "{b18d08fe-b09f-4a5b-9307-4356f958f49b}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{0e99a819-c51e-4683-ba75-5c5a467284ce}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 4.651002
+    },
+    {
+      "curve_id": "{dfe1665a-b871-472a-915c-8d5a2c71fd1c}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{4b372431-915b-4200-9074-193dbb45837f}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 10.671601
+    },
+    {
+      "curve_id": "{88ab0432-c097-4c6f-9e70-3a669c0dd1c3}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{472b2fde-bb29-4f48-8e9d-a633d715306e}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 17.823402
+    },
+    {
+      "curve_id": "{3ad92ed4-3b22-423b-add6-c50785af7fba}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{fc6af90f-2fe7-4dd4-8106-9dd191cf9bc5}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 4.6787996
+    },
+    {
+      "curve_id": "{bf632998-af09-4f98-bc08-6f9cc653bc4d}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{b145b582-bab6-486e-8d3c-d6797dd475e9}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 24.0
+    },
+    {
+      "curve_id": "{37f9b5ae-85f3-42f9-bc87-62f743cd72d1}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{4fa70bba-cdf3-489e-9aaa-1e7144f0946a}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 15.468902
+    },
+    {
+      "curve_id": "{bbd194b8-d55a-4f42-a35a-5452de75be05}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{fee87b99-03da-4590-8581-935cae8da2cc}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 16.056099
+    },
+    {
+      "curve_id": "{d7339e0b-ac79-4e48-a5b1-e1024e42a63c}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{dc2a71d9-93d0-4d1f-9709-64a522a3cfaa}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 9.0480995
+    },
+    {
+      "curve_id": "{c8acc820-c0ec-4192-9715-7f1a8b6aa8a7}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{63d0fa9e-aaaa-462e-969e-ced051cbcc54}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 6.5479
+    },
+    {
+      "curve_id": "{8c8f1d23-b43c-4ea7-8135-08b815c72fe9}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{74c1883f-c5c0-4571-adde-3a76d6428152}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 24.0
+    },
+    {
+      "curve_id": "{57be56ab-399e-47a5-a539-b26ca960639c}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{99b62d96-c403-4d17-893a-9b1a1c577573}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 16.9562
+    },
+    {
+      "curve_id": "{6685ca59-d0db-458b-b698-6c6e4438b5bc}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{49416bba-4902-4b7e-bdab-5deb0130fa26}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 5.6765985
+    },
+    {
+      "curve_id": "{136d6194-5fce-4be8-a639-4077eda230db}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{6955833e-9fbf-477c-8e4f-364961b3ca77}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 18.728298
+    },
+    {
+      "curve_id": "{d595c6c8-206c-40de-aba1-0f5e8286cf18}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{e32adb77-574f-4fbd-8f21-b248fd5a2a75}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 24.0
+    },
+    {
+      "curve_id": "{e1bb3742-11f3-4f31-90c0-8032a2d13717}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{3574bc08-a6b5-4bef-a6c2-30d3bc2e9605}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 20.556202
+    },
+    {
+      "curve_id": "{23f86e91-539b-4448-80c2-95fe20028bdc}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{447a38f9-ca52-4f4f-865e-0e85d6a01d93}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 15.254199
+    },
+    {
+      "curve_id": "{1c6b66e3-a0d3-48ef-8ae2-5575afa5209f}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{edacbb1b-7621-4a74-98b4-1cf2440a5c96}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 18.7491
+    },
+    {
+      "curve_id": "{da05c4b2-d503-4a79-a66d-8616935039db}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{5cff2079-e126-4054-a223-469cc0973070}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 13.309098
+    },
+    {
+      "curve_id": "{6f05db7e-76c0-439c-9a26-d9a602ebfe7b}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{9fb0bf82-1a84-492a-9710-4f53e0026c74}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 24.0
+    },
+    {
+      "curve_id": "{34df01ed-6ffa-445f-9225-eddf0ba0aeb9}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{a79874df-c07c-4972-a985-80d30ac86fdc}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 5.6765985
+    },
+    {
+      "curve_id": "{11eddfb4-9705-4d1e-a581-348d2f1ce3f1}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{3b3853a3-fdcb-45ef-ba36-ad540bd2e9da}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 24.0
+    },
+    {
+      "curve_id": "{af4bd4a5-263a-4a85-8578-fdf95ab45790}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{b7395e7e-0bb4-4be6-b856-0e870e3f3ff0}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 6.4819994
+    },
+    {
+      "curve_id": "{c6f02f2b-02a3-4805-9341-dc4fd4cf12f1}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{7ccbf2f0-afb5-4e21-8f02-e0cdaa6cf169}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 11.973999
+    },
+    {
+      "curve_id": "{2a0b341d-ffda-4070-abb5-320014c641f1}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{f64a24cf-6df2-431a-94f0-b0d9243a722b}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 8.562401
+    },
+    {
+      "curve_id": "{55799f4f-af68-4f82-937a-b09f06b1283f}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{17250e0b-dfe4-4ed5-a015-181cca015a8d}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 16.128899
+    },
+    {
+      "curve_id": "{65a3662d-7ceb-4b5e-9d31-ec644028ebbb}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{13218c82-d2a7-440e-8726-b15db7832972}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 11.200999
+    },
+    {
+      "curve_id": "{b91cdcb0-7a71-4f85-be9f-d0653cf8b1b4}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{daea967e-a81d-4bd6-8e49-eff96cbd2543}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 24.0
+    },
+    {
+      "curve_id": "{54613c74-1744-4dd9-bfd8-d32a663ce231}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{a9287e3a-f94d-478f-94ff-41c0c7d00abd}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 24.0
+    },
+    {
+      "curve_id": "{c84a9e82-1c65-449b-a680-189a1a368020}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{5863aa21-1cc4-4f0d-b757-25770fbbb912}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 11.505798
+    },
+    {
+      "curve_id": "{e8aaea4f-ff8f-4c4e-b9cf-f705363f57b0}",
+      "property": "volume",
+      "points": 13,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{c53d5bec-29b4-45b5-a3fd-034e60c167a7}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 3.8456984
+    },
+    {
+      "curve_id": "{0ef16320-e8ad-4846-9da3-3abff3fbca89}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{27787361-0df8-40c8-9d0a-4f9dbf5e5307}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 6.4819994
+    },
+    {
+      "curve_id": "{3ced7d5c-578e-48ea-a1bc-8edf49301929}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{71765d88-d730-4a5d-b227-9a8fa38855e4}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 24.0
+    },
+    {
+      "curve_id": "{7fafa467-2536-4ce1-acea-0f9d3019c5cb}",
+      "property": "volume",
+      "points": 13,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{5bcf9ccd-4816-4a45-b9cd-afec5d64a1dd}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 6.485401
+    },
+    {
+      "curve_id": "{da097323-da12-43ef-aede-5be6702784ab}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{c115b8fc-b074-429c-ad9b-0f24d7aa67ef}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 18.7421
+    },
+    {
+      "curve_id": "{4501e23a-4ab8-44a0-aa36-ca0eddffb5f0}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{6a607dc3-984f-45cb-aa44-edf6016b6dbf}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 9.814201
+    },
+    {
+      "curve_id": "{6c77441c-d4da-4c28-80d0-092084d8ebdc}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{c35d6aa4-f979-4d79-b5fb-5fb3ec896389}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 8.534698
+    },
+    {
+      "curve_id": "{91ff8a0f-34c8-4e72-89e4-ec89317ef4c1}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{b7e6e60d-838e-4c0d-9aa8-ad5dc0796e84}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 10.640399
+    },
+    {
+      "curve_id": "{3a94be3d-1242-423c-beff-115254c13940}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{d59a0730-c3ca-4b2f-b7c8-c9ed53639f0b}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 8.562401
+    },
+    {
+      "curve_id": "{27cbe33a-52e8-4616-aba8-949543f33331}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{7bad9a79-1738-4b95-8941-3a7eacf36407}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 12.776001
+    },
+    {
+      "curve_id": "{fdb60486-28d3-441e-a12d-5844c3650709}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{57290980-7e40-4690-983d-f99704b2e227}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 20.5528
+    },
+    {
+      "curve_id": "{0c5ed747-1e01-4a50-b5b8-003f3e7b100d}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{86f72cd5-81e2-44b4-9a10-e1892d8843da}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 7.7396994
+    },
+    {
+      "curve_id": "{3bc2c537-4633-4d89-a406-c2a95f1e54b6}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{a99629c4-8ff0-4108-8bc5-f5311e3bb703}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 8.541598
+    },
+    {
+      "curve_id": "{0102f302-8ec6-4e3b-b1af-546cde9d6325}",
+      "property": "volume",
+      "points": 13,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{734f5b88-9f3f-436b-851c-d6451c656fec}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 24.0
+    },
+    {
+      "curve_id": "{bd087191-4cd2-4a28-81c5-9c103ffe21f3}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{0e902af0-0f37-460f-a4ea-7695a61b168d}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 24.0
+    },
+    {
+      "curve_id": "{c9f57690-13d2-4be7-bb8d-29aa4119f70e}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{6bef3f2b-f47c-4fe6-8cb3-3586d67317af}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 14.529399
+    },
+    {
+      "curve_id": "{a97d0832-f9ea-4133-85dd-7c59d3199d37}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{10038ba8-7ac7-4c3e-8c18-0f8991c5979e}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 20.674202
+    },
+    {
+      "curve_id": "{6c043fe2-1023-4c79-97df-aa578ac3e27b}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{14c0975b-a67d-4e77-a037-095c95a82e04}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 11.9706
+    },
+    {
+      "curve_id": "{d637e441-be0f-406c-bc56-ae3078a6e4e5}",
+      "property": "volume",
+      "points": 13,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{a1250df0-5fef-405d-9a42-419c3ba18bfd}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 24.0
+    },
+    {
+      "curve_id": "{b8acb63e-7c68-4883-9564-c6fc473491b3}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{2f9673b2-8aaa-4772-b31b-a933a0fa5386}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 6.9632006
+    },
+    {
+      "curve_id": "{01996af2-03c4-404b-82e1-1f02772e8ead}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{8143590a-a42a-4338-aeba-c014f28209b6}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 12.776001
+    },
+    {
+      "curve_id": "{1d23e05d-1086-40f7-9ec0-2896c1dd602a}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{388ab82b-d71c-4251-98b9-06cf7eb7125a}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 16.056099
+    },
+    {
+      "curve_id": "{28aee2cd-bcb3-4a88-89eb-691d0917fdb5}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{3b3ad3cb-c02a-45b5-b959-007ee24460a6}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 24.0
+    },
+    {
+      "curve_id": "{7b82d621-d118-4bd0-9166-7f9250309323}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{5f14c8be-51bd-472b-9121-73faf98ce983}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 9.051601
+    },
+    {
+      "curve_id": "{143e8379-c2f2-4038-9a36-99c5ae966a6b}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{c9a2d1b3-8c6a-4496-a5cd-1e8d266a7693}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 7.7396994
+    },
+    {
+      "curve_id": "{ad57fa4b-5474-4e96-bcb9-6fd64a0a633a}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{28b2502c-895c-4d2a-9268-e54c0d55c640}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 24.0
+    },
+    {
+      "curve_id": "{f6228dbc-4d66-42ea-97d3-284b54bdc5e5}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{11b1dd89-c982-4166-a9ab-48089905ffec}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 14.484698
+    },
+    {
+      "curve_id": "{a50927bf-0ed2-4047-a6e8-c8c9a4adb338}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{1fd6db75-5ccb-4fa0-a07e-4f6dfcb8fcbb}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 4.9139986
+    },
+    {
+      "curve_id": "{2d214c67-56bf-4794-a4d0-9804163c8da7}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{5b761d8f-0b90-4e5a-b182-06cf389a17ec}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 18.7491
+    },
+    {
+      "curve_id": "{ed91723b-447b-4ffe-9561-174f92afc9f5}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{716014ca-8403-4b5b-b2ea-fec576eb9db2}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 17.799202
+    },
+    {
+      "curve_id": "{8a5b8de5-be3f-4635-b8af-f092bb1fb1aa}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{6d0fca5e-bfad-4bac-841d-e0b7ab331492}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 4.6787996
+    },
+    {
+      "curve_id": "{fb7b2d77-0c2f-40a7-943f-ce4067fdbcab}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{9ca12b30-c4fb-4a0d-b3e6-33e39e131461}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 12.373
+    },
+    {
+      "curve_id": "{bebbb79c-1a5b-43cc-bdc3-00ee8eaedf7c}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{e6e7fbde-ba65-48df-837a-4772716a703a}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 11.9706
+    },
+    {
+      "curve_id": "{d28219a4-c153-4378-b052-48f5a06014a4}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{c7254b16-1e67-4222-a677-fe162a2904d7}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 24.0
+    },
+    {
+      "curve_id": "{b19daf27-a9e4-4d23-ae09-170c80c851d2}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{53aab2c9-015a-4112-895e-19bef81c5d9b}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 8.534698
+    },
+    {
+      "curve_id": "{b08d3851-d9f4-428f-a464-083cfad5556b}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{ddb7d741-71e5-48c2-989b-561c74590c4f}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 24.0
+    },
+    {
+      "curve_id": "{57e94985-16a5-4420-94f6-9c4a1a2ce85d}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{795190ac-b00a-4297-9819-acbba19c0e4e}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 11.200999
+    },
+    {
+      "curve_id": "{318c69aa-1a95-4420-85d2-ad0ae584761a}",
+      "property": "volume",
+      "points": 13,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{7ef7fdf9-484d-439b-83d3-88c0fe17b826}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 24.0
+    },
+    {
+      "curve_id": "{e753f80e-e829-4b51-8676-b85f2b1b9ce7}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{b062c2c7-c94b-4982-a294-9ca6b1d2f0a1}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 16.900803
+    },
+    {
+      "curve_id": "{229d1d66-2436-42d3-b125-f32b195d4af6}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{6d2f6d6a-16c8-496f-be29-3bbba87f1c5e}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 22.366398
+    },
+    {
+      "curve_id": "{8245c2fb-a910-4766-be91-718a56ad1c2c}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{653eed17-6b60-4ab4-8cec-257e9b706d72}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 9.821099
+    },
+    {
+      "curve_id": "{311f0c86-4a9a-4a6a-b06d-3e2133e541b0}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{eace5c63-4d23-42f7-a265-1d6f81a2c721}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 16.9562
+    },
+    {
+      "curve_id": "{b13b0b33-0147-4bbf-b9d3-a2ce9a5b31bd}",
+      "property": "volume",
+      "points": 2,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{e888999e-533f-4d4a-9937-1548e479bc15}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{946ca8d4-c181-4d09-a1fe-6e4cb06f07ca}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 20.674202
+    },
+    {
+      "curve_id": "{bc8db923-8b0b-4d08-9348-6256be48b66f}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{32b5e3e1-c848-4f8a-9204-0b2d79d99d84}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 19.7317
+    },
+    {
+      "curve_id": "{8b22772d-c8f6-4b66-84cc-d5963a95e555}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{e69fcb8a-7315-4a43-9f88-c537c390d9f4}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 15.257698
+    },
+    {
+      "curve_id": "{1b414cd3-7e2d-49d0-ad46-a5fcfba3dbf7}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{7a328cde-d0de-447a-a957-0464c75ab3c5}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 3.8456984
+    },
+    {
+      "curve_id": "{563f3f6f-93cf-45a5-81f8-82b3eb9ff7c9}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{323d4fa0-b4ca-40ef-8870-e0783b2af992}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 16.900803
+    },
+    {
+      "curve_id": "{2bd928bc-a6c4-44cc-b518-85888c45dcdb}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{ac471bd4-3468-4249-a1f9-cbd484dbca78}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 23.393997
+    },
+    {
+      "curve_id": "{db854ade-367a-45e4-91e1-b89a2befcd23}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{436cc728-c447-4992-99cd-c52e5ffd1881}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 15.257698
+    },
+    {
+      "curve_id": "{1407956a-ba51-4a3d-8a71-fa6a70680ee8}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{9fb0d6f8-2363-4d14-9800-9544eb9475b1}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 19.7317
+    },
+    {
+      "curve_id": "{746f2f4a-4200-4300-9bef-d7ebf3592d5b}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{ebf6bfd3-494a-4847-a7e8-d190516757e4}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 22.3699
+    },
+    {
+      "curve_id": "{f53d9bcd-f79c-441c-bb1d-83216f254f5d}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{edc71b2d-69a3-4c04-ab7b-d67d571420c9}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 16.128899
+    },
+    {
+      "curve_id": "{a01ddc44-0c22-4a72-aeb8-1be7d56b4b57}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{df447ad2-b425-4eef-b600-7661027d37c9}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 3.8456984
+    },
+    {
+      "curve_id": "{4a7a410d-a930-4800-a9d0-292bf93ba233}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{ec5de6f6-32b5-4f7e-8956-77dd9f5b51c9}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 22.3699
+    },
+    {
+      "curve_id": "{09520100-2336-46e0-beab-5b0370046111}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{7a416772-c160-46ad-9d3c-2b3b2ebc97b2}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 10.671601
+    },
+    {
+      "curve_id": "{7ced111d-9bca-4cc5-9f91-1091c4a91460}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{e964cbef-b130-4822-a2ae-4583057f2011}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 6.9667025
+    },
+    {
+      "curve_id": "{d3d9dc75-1600-4d73-9f32-c7285db287f9}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{0391f28c-1985-4eec-808c-c6edc13fb6db}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 9.814201
+    },
+    {
+      "curve_id": "{2d925f0c-04ac-4f73-b259-afcdf1c883a9}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{c666102e-4e2e-4a6a-a2d3-7ba3954eb08e}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 21.4408
+    },
+    {
+      "curve_id": "{02cc027f-f44e-4b3b-b7fb-b307d7499b0f}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{dc56b90a-b1ab-46c0-80fa-cdeec3e08223}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 22.366398
+    },
+    {
+      "curve_id": "{d7dbb325-afaf-4e0f-8a00-4bda2fd8f490}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{f02b8c50-780a-4196-b34b-b26761c18bdc}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 13.620598
+    },
+    {
+      "curve_id": "{4df6c475-6375-4a12-8db8-14cb5e490d04}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{3b348b38-2209-41e6-b7c8-94074f6958f3}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 24.0
+    },
+    {
+      "curve_id": "{e577353a-f072-44de-bc1c-e62172cec3fd}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{fe590606-3a49-4f99-82d4-c573ff9649f9}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 24.0
+    },
+    {
+      "curve_id": "{3f3b62b3-e435-4de2-87c4-85dcdf814245}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{e4192358-7ec1-41aa-bf1a-44727efd174d}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 3.0761003
+    },
+    {
+      "curve_id": "{eba26575-527c-4967-8ce9-6e2797b0dcd6}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{c878c16b-ce59-4ea7-8209-2df667c6b74a}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 5.6801004
+    },
+    {
+      "curve_id": "{03dc318e-3329-4189-b196-73420ee2baaf}",
+      "property": "volume",
+      "points": 2,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{23efb4fd-7ad8-4aa8-b237-71f4f75c816e}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{ff8e0cff-962d-488e-b9ca-36ab02d821d2}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 23.393997
+    },
+    {
+      "curve_id": "{19cb5287-c24e-4598-9e7b-0116cff71f95}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{ccef67d3-cdbb-4e34-bff5-d809badd2449}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 6.9632006
+    },
+    {
+      "curve_id": "{c7857614-2cf9-47b4-ab7e-4ae3dc8b24f8}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{763b765c-6ece-4aa8-aefe-3c3f603cb32a}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 9.4106
+    },
+    {
+      "curve_id": "{e7060afb-8bc3-4d66-ace9-1e87db195d5b}",
+      "property": "volume",
+      "points": 13,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{461292b1-c594-4867-b9c5-d975e70a38fd}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 24.0
+    },
+    {
+      "curve_id": "{502a1c98-5990-4f73-9a7c-a3d2111fcf05}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{06f96644-c489-4fd2-90c8-9250e96fe60a}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 10.2916
+    },
+    {
+      "curve_id": "{1dc5ef8c-30ed-4dde-ade7-bc82c2b501e2}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{479246e3-28e7-4be9-acb0-3bb62f297727}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 12.373
+    },
+    {
+      "curve_id": "{54407a78-0787-461f-acab-89ee830e5625}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{55a3de3a-f4d0-4e74-b810-3b2d4ba595b1}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 21.4823
+    },
+    {
+      "curve_id": "{1583afab-0a96-49ef-b28d-9dd9d5212025}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{2157fc48-1564-40d9-8742-d3f566502bb6}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 10.623001
+    },
+    {
+      "curve_id": "{44e4fc58-b60f-499d-870d-7aef75581476}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{5305a16a-3594-4866-8d93-e7d3613735fa}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 21.4166
+    },
+    {
+      "curve_id": "{caefe97d-d567-431f-9371-523da7035449}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{5cfd3bed-8188-4b38-b0a0-2519f8f0a720}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 23.3698
+    },
+    {
+      "curve_id": "{b5cd2521-26a2-437a-8c63-b5bea6e408f2}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{11aba7cf-0a75-4556-bc3e-c25109a64b1e}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 7.7327986
+    },
+    {
+      "curve_id": "{b89089cf-dba5-4c3d-a97d-c9ba08f12fa7}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{8983d427-7dec-4276-b06c-0b0d6873b05b}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 14.529399
+    },
+    {
+      "curve_id": "{b1505567-7783-4002-ae8c-c92cc699ec8c}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{4f901399-d81b-4512-8c58-eda9341a80c8}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 13.309098
+    },
+    {
+      "curve_id": "{6d83788b-252c-49e4-b77b-b4a1e4f67d54}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{5cf79622-7b0e-4094-b74d-e582cab3b942}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 24.0
+    },
+    {
+      "curve_id": "{ed83f15f-76a2-40ba-b321-2fde71da1ff5}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{f6074e3f-f92a-4da0-becb-503d0fe665ee}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 24.0
+    },
+    {
+      "curve_id": "{23f5a998-10f5-4045-8148-d796878b29d5}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{a4426a3d-05ff-4292-be77-51f23fdfe463}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 18.7421
+    },
+    {
+      "curve_id": "{e8486ee9-9ce8-47ad-80f3-b0dc68ed26b1}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{dfade40d-cc08-4cda-9d85-cb1a3e3d6786}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 5.6801004
+    },
+    {
+      "curve_id": "{b8f892e9-c982-43da-a9d3-2d1477730b44}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{cf749b22-6a3d-4d2c-b90d-c8c4293783de}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 9.0480995
+    },
+    {
+      "curve_id": "{c1df5972-021d-4617-bdc2-c75867982e02}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{c51c8297-3482-4707-a7bd-b2ddf9eea6af}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 24.0
+    },
+    {
+      "curve_id": "{4d794fef-dbe2-4a3b-9fb4-65415df7dab2}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{2eb75b08-0464-4d61-8931-5b8baf7f98c9}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 7.7363005
+    },
+    {
+      "curve_id": "{ce81c69f-f689-4b85-8d8c-91129f533995}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{f43f3c35-269c-469f-a71d-53c341c23124}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 3.0761003
+    },
+    {
+      "curve_id": "{965933d4-8610-42d8-bda0-a7d6d5bc52a2}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{41ef7eeb-b3bc-411c-80e5-709b275e6db3}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 7.3717003
+    },
+    {
+      "curve_id": "{f6b89953-8890-4396-a4b7-505c410dcdd6}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{d8f5f32a-8816-4711-809f-bfca924f3046}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 7.7327986
+    },
+    {
+      "curve_id": "{880bcefd-6f85-41d6-9665-4c4f1f966774}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{5bce5eca-d708-420b-b9b4-a8c744e41642}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 4.9139986
+    },
+    {
+      "curve_id": "{b942a396-941f-48f6-8d0c-2fa576d4af22}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{231f9ead-5813-4d58-af86-7baa704c45b0}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 24.0
+    },
+    {
+      "curve_id": "{298173a4-8efd-413f-b40d-343afca72b2a}",
+      "property": "volume",
+      "points": 13,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{fe1dca41-d173-4277-8fd1-02e747e7a99e}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 2.3428001
+    },
+    {
+      "curve_id": "{80e6d5be-8799-4708-8272-3465cc67a0a0}",
+      "property": "volume",
+      "points": 22,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -80.0,
+      "last_value_db": -80.0
+    },
+    {
+      "curve_id": "{d36f2e81-8f5a-4383-9dbc-23d5adb7a79f}",
+      "property": "pitch",
+      "points": 162,
+      "old_bounds": [
+        0,
+        350
+      ],
+      "new_bounds": [
+        65,
+        360
+      ],
+      "first_value_db": -24.0,
+      "last_value_db": 24.0
+    }
+  ],
+  "preserved_active_package_content": {
+    "path": "content/cars/us_ferrari_sf_25/meshes/ferrari_sf25_interior.mesh",
+    "source": "current installed V5 package, unpacked and preserved verbatim",
+    "sha256": "a4052f81a40e36b611d8a9c830aac6cc49a4330f0ae86b8bffcc55b66135b80f",
+    "note": "The current installed package had this one mesh differing from the earlier V5 preview. The V6 payload preserves the installed copy; package comparison shows only master_bank.bank differs from the current installed package."
+  }
+}

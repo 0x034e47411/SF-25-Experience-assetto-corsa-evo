@@ -1,0 +1,27 @@
+﻿{
+    "version":  "V8.8",
+    "base_version":  "V8.7",
+    "scope":  "Transmission drivetrain_speed minimum/maximum only",
+    "preset_id":  "{51f1fed2-bdf6-4367-8b5d-5b8d5d3b18eb}",
+    "game_parameter_id":  "{16d083f2-76f7-4605-b2eb-52bdd8f44b31}",
+    "before":  [
+                   "minimum=110",
+                   "maximum=410",
+                   "initialValue=150"
+               ],
+    "after":  [
+                  "minimum=60",
+                  "maximum=360",
+                  "initialValue=150"
+              ],
+    "transmission_master_curve":  "0:-80,110:-80,150:0,300:0,330:-3,360:-9,390:-18,410:-30",
+    "fade_decay_preserved":  true,
+    "gearbox":  {
+                    "changed":  false,
+                    "event_preserved":  true,
+                    "volume_db":  -80
+                },
+    "installed":  false,
+    "runtime_auditioned":  false,
+    "runtime_limitations":  "FMOD clamps drivetrain_speed values above 360; retained 390/410 curve points are unreachable, with -9 dB at the 360 cap."
+}

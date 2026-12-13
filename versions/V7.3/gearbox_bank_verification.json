@@ -1,0 +1,29 @@
+﻿{
+  "result": "PASS",
+  "multisounds": {
+    "e1114a56-0671-439c-8db1-255def67f71b": {
+      "play_mode": 2,
+      "max_playback_count": 1,
+      "weights": [
+        25.0,
+        25.0,
+        25.0,
+        25.0
+      ],
+      "parent_volume_db": 3.0,
+      "instrument_bytes": 202
+    },
+    "2eb71a9c-a5e7-4c60-ac44-39b2ddb5d4d3": {
+      "play_mode": 2,
+      "max_playback_count": 1,
+      "weights": [
+        25.0,
+        25.0,
+        25.0,
+        25.0
+      ],
+      "parent_volume_db": 3.0,
+      "instrument_bytes": 202
+    }
+  }
+}

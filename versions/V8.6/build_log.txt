@@ -1,0 +1,21 @@
+Ferrari SF-25 Sound Edition V8.6 Preview
+Base=V8.5
+Base_SHA256=0BA2501E6D1C72BB764915E7E4DBA4CD4A17105DC12AF8FCA918851712A8A053
+Package=SF25_Experience_audiofix_v8_6_preview.kspkg
+Bytes=619661611
+SHA256=1E737E39B7F65CB96C405CB47503D35D81CCB443ACD897D98045B19DA5CD20D2
+Bank_SHA256=F6C1D52F5481ACB2C4C91DAE1BE1935AB3DB2F4DD7397AB7192DA76C40C5D504
+Gearbox_Event={93f0f0bf-1513-4407-b3e7-a25cd4d9e41a}
+EventMixerGroup={c1e797a9-e2c5-4b48-b550-9f1fc1563890}
+Group_Volume_dB=-6 -> -80
+Source_Metadata_Changed=1
+Compiled_Metadata_Changed=1
+Source_Assets=688; identical
+Decoded_PCM=687; SHA256_mismatch=0
+Package_Payload=516; changed_only=master_bank.bank
+Roundtrip=516; added=0; removed=0; SHA256_mismatch=0
+CheckCar_exit=2/2; errors=32; warnings=5; diagnostic_diff=0
+BankOnlyPack_exit=0
+IndependentDecompile_exit=0
+Installed=false
+Runtime_Auditioned=false

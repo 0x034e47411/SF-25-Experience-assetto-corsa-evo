@@ -1,0 +1,123 @@
+﻿{
+    "version":  "V7.4",
+    "archive_path":  "D:\\SF-25 Experience\\versions\\V7.4",
+    "package_sha256":  "C07A613BDFBECE5C5DDB739F99F5634F1FC3A434D6FEFA8781534195D6F329B6",
+    "files":  [
+                  {
+                      "file":  "bank_decompile.log",
+                      "bytes":  986,
+                      "sha256":  "C457A65F92BA117047A2861E12810806384E96B25F5CB2ABF32BBE065BA885F9"
+                  },
+                  {
+                      "file":  "bank_only_pack.log",
+                      "bytes":  142,
+                      "sha256":  "AE362C06FD3B45964CCB6857FA9FF2095A6FD61937FDC8B4020658FE6B483B00"
+                  },
+                  {
+                      "file":  "build_log.txt",
+                      "bytes":  780,
+                      "sha256":  "05150B950B8E7E89153BB907C2811532236AFD4DEE0331B8C19057180B03929C"
+                  },
+                  {
+                      "file":  "build_sf25_audiofix_v7_4.ps1",
+                      "bytes":  36465,
+                      "sha256":  "EDA7E85FD6F88DC2B14B4E4605F8D37FEDF0F94CAD4E66ED68148135A1FE7E6C"
+                  },
+                  {
+                      "file":  "check-car_baseline_v7_3.txt",
+                      "bytes":  8750,
+                      "sha256":  "A7380A5C4B402538D7B06E697C6AA7744F1FD05151718F919FB1CCB40BD76A19"
+                  },
+                  {
+                      "file":  "check-car_diff.txt",
+                      "bytes":  41,
+                      "sha256":  "607FFCAD5E25883D632E51F6F3505F0A73E9000000F8CADC7075893C5249F105"
+                  },
+                  {
+                      "file":  "check-car_v7_4.txt",
+                      "bytes":  8750,
+                      "sha256":  "5DE73E2E289FA9F6549FC5DCECE7384A57D42FD8802619676D843C3FE15832FA"
+                  },
+                  {
+                      "file":  "compiled_INT_diff_vs_V6.6_every100RPM.csv",
+                      "bytes":  7410,
+                      "sha256":  "E3551D29A135E62EED2038D93B3F8712CEE33CD1954A923E4AC139ED25F208AE"
+                  },
+                  {
+                      "file":  "compiled_INT_preservation.csv",
+                      "bytes":  2160,
+                      "sha256":  "8A32B3A3BDC53C8A92521024790351833B55F96D740C8DA52468DFA0C6B7C0F7"
+                  },
+                  {
+                      "file":  "compiled_untouched_event_xml.csv",
+                      "bytes":  509,
+                      "sha256":  "62B134A17040A4412F1711B2BB9C9654D095E87C0B3B9250404A7C3FC8B9F115"
+                  },
+                  {
+                      "file":  "compiled_untouched_pcm_hashes.csv",
+                      "bytes":  8146,
+                      "sha256":  "6949120AC12617BAED8E5EA499D835EFCA34BD8EEDB4447D6CAD0E4F2D259146"
+                  },
+                  {
+                      "file":  "event_scope_hashes.csv",
+                      "bytes":  1175,
+                      "sha256":  "8405F6DD035655ACED5B3709DB583DE147F66F8F8A69D0233363CC1FD731CBE2"
+                  },
+                  {
+                      "file":  "fmodbank_build.log",
+                      "bytes":  182,
+                      "sha256":  "6DB1A266283C0D9A0B45D26A94B413946EB95B6BF911D8725892303A9192F62A"
+                  },
+                  {
+                      "file":  "master_bank.bank",
+                      "bytes":  66254496,
+                      "sha256":  "DFFFD3E3FAD3E44A9FF1535EBAA4DD0736C8EA3AA839A33EB1111624B15A6D1C"
+                  },
+                  {
+                      "file":  "master_bank.strings.bank",
+                      "bytes":  4534,
+                      "sha256":  "23AA91E2DDB9838769E3E718281C0BB9D0A7C3DFAA3B71D536564247AB0269CC"
+                  },
+                  {
+                      "file":  "pack.log",
+                      "bytes":  192,
+                      "sha256":  "35EB9D78E42798368B3A0A502E6D9D1C66AB49E577589B82372AEDA7029C6BE6"
+                  },
+                  {
+                      "file":  "payload_file_hashes.csv",
+                      "bytes":  77507,
+                      "sha256":  "C80FD663BD7506AB6E79303A58EC204EA5DFEB9877DAD551FE5E4EECE43B95DA"
+                  },
+                  {
+                      "file":  "project_copy_diff.csv",
+                      "bytes":  873,
+                      "sha256":  "332B6BE3E11A42B1FA0F8E271FFFFC2F0CA29D0D441805ED1B0589CE20D6B394"
+                  },
+                  {
+                      "file":  "roundtrip_report.json",
+                      "bytes":  287,
+                      "sha256":  "D35D134535E6D91CDDF48D4D3D262873913EA96076AC76BC3B09386D19663B98"
+                  },
+                  {
+                      "file":  "SF25_Experience_audiofix_v7_4_preview.kspkg",
+                      "bytes":  619661419,
+                      "sha256":  "C07A613BDFBECE5C5DDB739F99F5634F1FC3A434D6FEFA8781534195D6F329B6"
+                  },
+                  {
+                      "file":  "unpack.log",
+                      "bytes":  162,
+                      "sha256":  "2887FB21CC7701D6A9CD171FEFA936F858466D71406AE75E5DBD49797F4AF585"
+                  },
+                  {
+                      "file":  "V7.4_manifest.json",
+                      "bytes":  4116,
+                      "sha256":  "DA529A029000860FD44F32F515A1DFB6471156681D351CBAB361D5BBDCB66C33"
+                  },
+                  {
+                      "file":  "V7.4_verified_report_zh-TW.md",
+                      "bytes":  2579,
+                      "sha256":  "74703AB2C8568C67E7A49CEC8C6743B713E30A6039E5F4885C3FACBF3D3DB8CC"
+                  }
+              ],
+    "installed":  false
+}

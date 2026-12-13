@@ -1,0 +1,14 @@
+﻿Ferrari SF-25 Sound Edition V7.4
+Preview: D:\Codex\2026-12-10\new-chat-10\work\SF25_Experience_audiofix_v7_4_preview.kspkg
+Package bytes: 619661419
+Package SHA-256: C07A613BDFBECE5C5DDB739F99F5634F1FC3A434D6FEFA8781534195D6F329B6
+master_bank.bank SHA-256: DFFFD3E3FAD3E44A9FF1535EBAA4DD0736C8EA3AA839A33EB1111624B15A6D1C
+master_bank.strings.bank SHA-256: 23AA91E2DDB9838769E3E718281C0BB9D0A7C3DFAA3B71D536564247AB0269CC
+INT compiled gate: 151/151 PASS; max absolute 100-RPM step 0.5 dB.
+INT high-RPM taper tuples preserved: 53/53.
+EXT compiled master: -2 -> +3 dB; net +5 dB.
+Other compiled Event XML unchanged: 4.
+Unchanged decoded PCM hashes: 53.
+check-car: 32 errors / 5 warnings; diagnostic diff 0.
+Roundtrip: 516 files, no hash mismatches.
+Installed: false.

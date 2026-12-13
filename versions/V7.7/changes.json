@@ -1,0 +1,8 @@
+﻿{
+ "version":"V7.7","base_version":"V7.6",
+ "changes":[
+  {"area":"gearbox","details":"兩個 drivetrain_speed ParameterCondition 上限由 55 改為 5（0..5 inclusive）；保留兩組 MultiSound、每組四個 sound、Shuffle、25% 權重、+3 dB parent gain。"},
+  {"area":"transmission","details":"311 條 automation curve 各新增一個尾端點，X 座標由 350 延伸至 400；原有點完整保留，X<=300 座標不變，311/311 PASS。"}
+ ],
+ "verification":"516 檔案 roundtrip PASS；check-car 32 errors / 5 warnings，與 V7.6 診斷一致；未安裝、未進行遊戲內聆聽。"
+}

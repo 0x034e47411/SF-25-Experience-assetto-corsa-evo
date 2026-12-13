@@ -1,0 +1,87 @@
+﻿{
+    "version":  "V8.5",
+    "base_version":  "V8.4",
+    "built_at_local":  "2026-12-13T10:59:07.048+08:00",
+    "source_preview_sha256":  "FA434D5D7F20AF35D063F9F97235581349F7C83B7AD420785A35E870A37DDB09",
+    "source_preview_bytes":  619661611,
+    "build_tool":  "C:\\Users\\zhuan\\AppData\\Local\\ACECM\\data\\bundle\\tools\\aceconv.exe",
+    "aceconv_bank_vorbis":  "0.8",
+    "changes":  {
+                    "only":  "Transmission Event Master volume AutomationCurve",
+                    "master_curve":  "0:-80,70:-20,150:0,300:0,330:-3,360:-9,390:-18,410:-30",
+                    "source_master_curve":  "70:-80,110:-20,150:0,300:0,330:-3,360:-9,390:-18,410:-30",
+                    "position_190_reference_level_db":  0,
+                    "point_150_matches_position_190_level":  true,
+                    "moved_existing_points":  "first point 70-\u003e0; second point 110-\u003e70",
+                    "added_point_count":  0,
+                    "preserved_high_fade":  "300:0,330:-3,360:-9,390:-18,410:-30",
+                    "parameter_preset_unchanged":  true,
+                    "gearbox_changed":  false,
+                    "engine_ext_changed":  false,
+                    "engine_int_changed":  false,
+                    "assets_changed":  false,
+                    "strings_bank_changed":  false
+                },
+    "transmission":  {
+                         "master_curve_id":  "{e3cc5229-fa80-4ed6-8274-eae8f1d118a2}",
+                         "master_curve_points":  8,
+                         "master_curve_points_db":  [
+                                                        "0:-80",
+                                                        "70:-20",
+                                                        "150:0",
+                                                        "300:0",
+                                                        "330:-3",
+                                                        "360:-9",
+                                                        "390:-18",
+                                                        "410:-30"
+                                                    ],
+                         "changed_existing_point_ids":  [
+                                                            "{27857baf-ec69-40de-ac0f-6b11053b265c}",
+                                                            "{0601a83a-e4eb-4e94-877a-a21627b9a560}"
+                                                        ],
+                         "added_point_count":  0,
+                         "runtime_units_verified":  false,
+                         "runtime_auditioned":  false
+                     },
+    "preserved":  {
+                      "source_assets":  688,
+                      "decoded_pcm_files":  687,
+                      "decoded_pcm_hash_mismatches":  0,
+                      "transmission_nonpoint_objects_unchanged":  true,
+                      "gearbox_compiled_metadata_unchanged":  true,
+                      "engine_ext_compiled_unchanged":  true,
+                      "engine_int_compiled_unchanged":  true,
+                      "strings_bank_sha256":  "23AA91E2DDB9838769E3E718281C0BB9D0A7C3DFAA3B71D536564247AB0269CC",
+                      "drivetrain_speed_preset_unchanged":  true
+                  },
+    "check_car":  {
+                      "v8_4_exit":  2,
+                      "v8_5_exit":  2,
+                      "v8_5_errors":  32,
+                      "v8_5_warnings":  5,
+                      "diagnostic_differences":  0,
+                      "result":  "PASS"
+                  },
+    "roundtrip":  {
+                      "files":  516,
+                      "missing":  0,
+                      "extra":  0,
+                      "sha256_mismatches":  0,
+                      "result":  "PASS"
+                  },
+    "decompile":  {
+                      "bank_only_pack_exit":  0,
+                      "fmod_decompile_exit":  0,
+                      "compiled_metadata_differences":  1,
+                      "decoded_pcm_files":  687,
+                      "pcm_hash_mismatches":  0,
+                      "result":  "PASS"
+                  },
+    "package":  {
+                    "path":  "D:\\Codex\\2026-12-10\\new-chat-10\\work\\SF25_Experience_audiofix_v8_5_preview.kspkg",
+                    "bytes":  619661611,
+                    "sha256":  "0BA2501E6D1C72BB764915E7E4DBA4CD4A17105DC12AF8FCA918851712A8A053",
+                    "bank_sha256":  "E67508E1D4AF1EE65B0D0F162A49729D4235855FF9385C5ACB119036A583C012"
+                },
+    "installed":  false
+}

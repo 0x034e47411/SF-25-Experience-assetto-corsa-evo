@@ -1,0 +1,79 @@
+﻿{
+    "version":  "V8.4",
+    "base_version":  "V8.3",
+    "built_at_local":  "2026-12-13T05:46:03.172+08:00",
+    "source_preview_sha256":  "71517EDC5E4A819AE347F6B2D857FD844BD092CA899D546C35A7EA44ED6D35F7",
+    "build_tool":  "C:\\Users\\zhuan\\AppData\\Local\\ACECM\\data\\bundle\\tools\\aceconv.exe",
+    "aceconv_bank_vorbis":  "0.8",
+    "changes":  {
+                    "only":  "Transmission Event Master volume AutomationCurve",
+                    "master_curve":  "70:-80,110:-20,150:0,300:0,330:-3,360:-9,390:-18,410:-30",
+                    "removed_previous_gate":  "110:-80,125:0",
+                    "preserved_high_fade":  "300:0,330:-3,360:-9,390:-18,410:-30",
+                    "other_transmission_objects":  "identical to V8.3 compiled metadata except aceconv Master point GUID slot remap",
+                    "parameter_preset":  "unchanged",
+                    "gearbox_changed":  false,
+                    "engine_ext_changed":  false,
+                    "engine_int_changed":  false,
+                    "assets_changed":  false,
+                    "strings_bank_changed":  false
+                },
+    "transmission":  {
+                         "master_curve_id":  "{e3cc5229-fa80-4ed6-8274-eae8f1d118a2}",
+                         "master_curve_points":  8,
+                         "master_curve_points_db":  [
+                                                        "70:-80",
+                                                        "110:-20",
+                                                        "150:0",
+                                                        "300:0",
+                                                        "330:-3",
+                                                        "360:-9",
+                                                        "390:-18",
+                                                        "410:-30"
+                                                    ],
+                         "source_added_point_id":  "{2e61a779-7d98-4a93-9027-f443fdbabc2a}",
+                         "compiled_extra_point_id":  "{3ba3cdd9-1b4d-4838-a25b-6df01af7c559}",
+                         "runtime_units_verified":  false,
+                         "runtime_auditioned":  false
+                     },
+    "preserved":  {
+                      "source_assets":  688,
+                      "decoded_pcm_files":  687,
+                      "decoded_pcm_hash_mismatches":  0,
+                      "gearbox_compiled_metadata_unchanged":  true,
+                      "engine_ext_compiled_unchanged":  true,
+                      "engine_int_compiled_unchanged":  true,
+                      "strings_bank_sha256":  "23AA91E2DDB9838769E3E718281C0BB9D0A7C3DFAA3B71D536564247AB0269CC",
+                      "drivetrain_speed_preset_unchanged":  true
+                  },
+    "check_car":  {
+                      "v8_3_exit":  2,
+                      "v8_4_exit":  2,
+                      "v8_4_errors":  32,
+                      "v8_4_warnings":  5,
+                      "diagnostic_differences":  0,
+                      "result":  "PASS"
+                  },
+    "roundtrip":  {
+                      "files":  516,
+                      "missing":  0,
+                      "extra":  0,
+                      "sha256_mismatches":  0,
+                      "result":  "PASS"
+                  },
+    "decompile":  {
+                      "bank_only_pack_exit":  0,
+                      "fmod_decompile_exit":  0,
+                      "compiled_metadata_differences":  1,
+                      "decoded_pcm_files":  687,
+                      "pcm_hash_mismatches":  0,
+                      "result":  "PASS"
+                  },
+    "package":  {
+                    "path":  "D:\\Codex\\2026-12-10\\new-chat-10\\work\\SF25_Experience_audiofix_v8_4_preview.kspkg",
+                    "bytes":  619661611,
+                    "sha256":  "FA434D5D7F20AF35D063F9F97235581349F7C83B7AD420785A35E870A37DDB09",
+                    "bank_sha256":  "42EF5B1391AEAEB939D3E008AB85408F7B595B500BACA50E8F63F11C6F8BFBBE"
+                },
+    "installed":  false
+}

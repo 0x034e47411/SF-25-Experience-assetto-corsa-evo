@@ -1,0 +1,16 @@
+﻿Ferrari SF-25 Sound Edition V8 Preview
+V7.7 Preview SHA-256: 8FE095C49D0CD56B55547844C0D0D002AA4C88E1D07647CFD7F840739DC472DE
+V7.5 Transmission source SHA-256: 0374E144D892DEE80B7DCDED490B43CDBFC979BAD0AAF2AD5B082679C592935D
+Preview: D:\Codex\2026-12-10\new-chat-10\work\SF25_Experience_audiofix_v8_preview.kspkg
+Package bytes: 619661515
+Package SHA-256: D05228948AE03765468E89AB005EB101F0B9F5B47C8943644CAB4186578F810E
+Bank SHA-256: 775E6F4BE43CEFF60DC65C6E10F5D0B87EE47C8AF7EE8B930C43D086B8F146B6
+Strings bank SHA-256: 23AA91E2DDB9838769E3E718281C0BB9D0A7C3DFAA3B71D536564247AB0269CC
+Transmission: V7.5 curves restored; preset 110..410; leak 110:-80 to 125:0; MixerInput -0.3 dB.
+Gearbox: unconditional; conditions and speed proxy removed; Shuffle mode 2; max 1; 25 x 4; +3 dB; Spatialiser kept.
+EXT / INT unchanged from V7.7 main project.
+check-car: 32/5 vs 32/5; diff 0
+Roundtrip: 516 files; missing 0; extra 0; hash mismatch 0.
+Decoded PCM unchanged: 687
+Installed: false
+In-game audition: not performed

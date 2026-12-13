@@ -1,0 +1,97 @@
+{
+    "version":  "V7.0",
+    "date":  "2026-12-11",
+    "base_version":  "V6.6",
+    "package_file":  "SF25_Experience_audiofix_v7_0_preview.kspkg",
+    "package_bytes":  619602315,
+    "package_sha256":  "F3DADCEDC62B92129A85EE689287525843CA8FAA4CD62AAC17F69A7DC951D157",
+    "engine_int":  {
+                       "event_guid":  "{fcb4f89f-996d-4946-b2b9-a81b26367090}",
+                       "reduction_db":  -5,
+                       "flat_region_rpm":  "0-3800",
+                       "taper_region_rpm":  "3800-4200",
+                       "taper":  "smoothstep",
+                       "taper_formula":  "offset_db = -5 * (1 - (3*t^2 - 2*t^3)); t=(RPM-3800)/400",
+                       "rpm_4200":  "zero relative offset; V6.6 value restored",
+                       "rpm_above_4200":  "unchanged from V6.6",
+                       "curves":  [
+                                      {
+                                          "curve_guid":  "{c9a62b9f-d062-4ac8-90ae-26aa23912c33}",
+                                          "points_v6_6":  11,
+                                          "points_v7_0":  18,
+                                          "existing_points_adjusted":  4,
+                                          "new_points_added":  7
+                                      },
+                                      {
+                                          "curve_guid":  "{ab7df862-ee63-488c-bec4-7771a7d69c32}",
+                                          "points_v6_6":  11,
+                                          "points_v7_0":  18,
+                                          "existing_points_adjusted":  4,
+                                          "new_points_added":  7
+                                      }
+                                  ],
+                       "verification":  {
+                                            "points_checked":  36,
+                                            "errors":  0,
+                                            "maximum_absolute_error_db":  3.33333360913457E-09,
+                                            "above_4200_original_nodes_unchanged":  true
+                                        }
+                   },
+    "transmission":  {
+                         "event_guid":  "{f1a4c148-e104-496d-ab2a-3fd4101b3372}",
+                         "parameter_guid":  "{16d083f2-76f7-4605-b2eb-52bdd8f44b31}",
+                         "drivetrain_speed":  {
+                                                  "minimum_before":  60,
+                                                  "maximum_before":  360,
+                                                  "minimum_after":  90,
+                                                  "maximum_after":  390,
+                                                  "initial_value":  150
+                                              },
+                         "volume_curves":  161,
+                         "existing_points_changed_to_minus80_db":  759,
+                         "points_added_at_90_db":  161,
+                         "minimum_or_equal_90_all_minus80_db":  true,
+                         "nonmute_points_at_or_below_90":  0,
+                         "mixer_input_guid":  "{a274aa75-9c10-4674-9a36-767c27d86239}",
+                         "mixer_input_db_before":  -1,
+                         "mixer_input_db_after":  -0.5,
+                         "mixer_delta_db":  0.5
+                     },
+    "unchanged_events":  [
+                             {
+                                 "name":  "engine_ext",
+                                 "event_guid":  "{bb0e4d6d-b7f8-4cd6-bbe9-eb6ffe455c28}",
+                                 "sha256":  "4D695B71D0FBF56AFC120F8B4E75C4B984CE4CC71E4E0DB49695A8ADFFA9C085"
+                             },
+                             {
+                                 "name":  "turbo",
+                                 "event_guid":  "{bb5ce742-b4ee-41bf-b46e-32ec99f74d92}",
+                                 "sha256":  "1BCB366614D574E535C3ADBCC38F2E941E127F247AA45C2E4736C42ED8E6532D"
+                             },
+                             {
+                                 "name":  "backfire",
+                                 "event_guid":  "{6b65983c-fc2f-4bfa-ad3f-cec8e7125c0c}",
+                                 "sha256":  "F437EFC24373DDFA8D7E8B29669D33DD1B3982C73818285FEE6113EED0E31D6A"
+                             },
+                             {
+                                 "name":  "gearbox",
+                                 "event_guid":  "{93f0f0bf-1513-4407-b3e7-a25cd4d9e41a}",
+                                 "sha256":  "FB77978781B9DE2DAE1CF7FE50D877757F888FD8ABF57FD1A25884C508683EA3"
+                             }
+                         ],
+    "package_payload_diff_vs_v6_6":  {
+                                         "base_package_sha256":  "B262BA110CC8E4DE3F0CDB55E19451B69911387E75C0790ACF6EB34E066C68D8",
+                                         "files_v6_6":  516,
+                                         "files_v7_0":  516,
+                                         "added":  0,
+                                         "removed":  0,
+                                         "changed":  1,
+                                         "changed_file":  "content/cars/us_ferrari_sf_25/sfx/master_bank.bank",
+                                         "strings_bank_unchanged":  true
+                                     },
+    "installation":  {
+                         "installed":  false,
+                         "game_audio_tested":  false,
+                         "installed_package_modified":  false
+                     }
+}

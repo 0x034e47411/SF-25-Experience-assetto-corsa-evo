@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{51f1fed2-bdf6-4367-8b5d-5b8d5d3b18eb}">
+		<property name="name">
+			<value>drivetrain_speed</value>
+		</property>
+		<relationship name="folder">
+			<destination>{6e2724cf-2751-4178-94a1-d4903a851da7}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{16d083f2-76f7-4605-b2eb-52bdd8f44b31}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{16d083f2-76f7-4605-b2eb-52bdd8f44b31}">
+		<property name="minimum">
+			<value>60</value>
+		</property>
+		<property name="maximum">
+			<value>360</value>
+		</property>
+		<property name="initialValue">
+			<value>150</value>
+		</property>
+	</object>
+</objects>

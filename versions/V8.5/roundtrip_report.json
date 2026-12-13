@@ -1,0 +1,11 @@
+﻿{
+    "result":  "PASS",
+    "base_version":  "V8.4",
+    "package":  "D:\\Codex\\2026-12-10\\new-chat-10\\work\\SF25_Experience_audiofix_v8_5_preview.kspkg",
+    "package_sha256":  "0BA2501E6D1C72BB764915E7E4DBA4CD4A17105DC12AF8FCA918851712A8A053",
+    "files":  516,
+    "missing":  0,
+    "extra":  0,
+    "sha256_mismatches":  0,
+    "aceconv_vorbis":  "0.8"
+}

@@ -1,0 +1,18 @@
+﻿Ferrari SF-25 Sound Edition V8.7 Preview
+Base_SHA256=1E737E39B7F65CB96C405CB47503D35D81CCB443ACD897D98045B19DA5CD20D2
+Package=SF25_Experience_audiofix_v8_7_preview.kspkg
+Bytes=619661611
+SHA256=16E469147BF6552AE929FE4CED6D3B5D34615FDEE81213403E85609BCC7DEF1A
+Bank_SHA256=950A9962C0FBE270C64444ED0AB72C67C829A8D1FD837612D2B1B758B8B1551E
+Transmission_Master_Curve=0:-80,110:-80,150:0,300:0,330:-3,360:-9,390:-18,410:-30
+Transmission_Master_Points=8;Changed_Existing_Point=70:-20_to_110:-80;Added=0;Removed=0
+Gearbox_EventMixerGroup_Volume_dB=-80;Changed=false
+Source_Metadata_Changed=1
+Compiled_Metadata_Changed=1
+Source_Assets=688;Hash_Mismatches=0
+Decoded_PCM=687;Hash_Mismatches=0
+Roundtrip=516;Added=0;Removed=0;SHA256_Mismatch=0
+BankOnlyPack_Exit=0
+FMOD_Decompile_Exit=0
+Installed=false
+Runtime_Auditioned=false

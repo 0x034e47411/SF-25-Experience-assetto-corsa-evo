@@ -1,0 +1,10 @@
+﻿V7.7-SPECIAL BUILD LOG
+Date: 2026-12-12 | Base: V7.7
+Tool: ACECM bundled aceconv.exe | ACECONV_BANK_VORBIS=0.8
+FMOD: engine_ext EventMixerMaster volume = -80 dB (event GUID retained); engine_int adds SpatialiserEffect matching all 17 Transmission parameters.
+FMOD build exit: 0 | master_bank.bank: 66,260,096 bytes | SHA-256 4FFD4C5DEF4EB94EC0FF16B13C99D26D6385284ED044EDB554588638A432E7F5.
+Independent bank-only pack and fmod-decompile: PASS; 6 events; compiled EXT master -80 dB; compiled INT SpatialiserEffect verified.
+Package: 619,667,019 bytes | SHA-256 3BF423EAF87927E0CB91B2C6A229B1CC6B8A0768D12AA8BBB645EA407DAF7CAA.
+check-car: 32 errors / 5 warnings; diagnostic diff from V7.7 = 0; exit code 2.
+Roundtrip: 516 files; missing 0; extra 0; SHA-256 mismatches 0. Only master_bank.bank differs vs V7.7; strings bank unchanged.
+Installed: false | Runtime auditioned: false

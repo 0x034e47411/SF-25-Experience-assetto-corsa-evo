@@ -1,0 +1,66 @@
+﻿{
+    "version":  "V8.3",
+    "base_version":  "V8.2",
+    "built_at_local":  "2026-12-13T01:00:31.309+08:00",
+    "source_preview_sha256":  "B7D91FFE5CBF089647C504B509FF43922163A5137B7B8171553466A5CB995AB2",
+    "build_tool":  "C:\\Users\\zhuan\\AppData\\Local\\ACECM\\data\\bundle\\tools\\aceconv.exe",
+    "aceconv_bank_vorbis":  "0.8",
+    "changes":  {
+                    "only":  "Transmission Event XML",
+                    "curve_mapping":  "311 non-Master drivetrain_speed curves: X_old + 60",
+                    "instrument_mapping":  "156 SingleSound starts: start_old + 60; length unchanged",
+                    "master_curve":  "110:-80,125:0 preserved; added 300:0,330:-3,360:-9,390:-18,410:-30 dB",
+                    "parameter":  "drivetrain_speed 110..410, initial 150 preserved",
+                    "rpms_proxy_added":  false,
+                    "gearbox_changed":  false
+                },
+    "transmission":  {
+                         "curves_total":  312,
+                         "shifted_curves":  311,
+                         "shifted_volume_curves":  161,
+                         "shifted_pitch_curves":  150,
+                         "shifted_points":  27625,
+                         "shifted_point_x_min":  60,
+                         "shifted_point_x_max":  410,
+                         "single_sounds":  156,
+                         "master_curve_points":  7,
+                         "runtime_units_verified":  false,
+                         "rpm_runtime_verified":  false
+                     },
+    "preserved":  {
+                      "source_assets":  688,
+                      "decoded_pcm_files":  687,
+                      "decoded_pcm_hash_mismatches":  0,
+                      "gearbox_compiled_metadata_unchanged":  true,
+                      "engine_ext_compiled_unchanged":  true,
+                      "engine_int_compiled_unchanged":  true,
+                      "strings_bank_sha256":  "23AA91E2DDB9838769E3E718281C0BB9D0A7C3DFAA3B71D536564247AB0269CC"
+                  },
+    "check_car":  {
+                      "v8_2_exit":  2,
+                      "v8_3_exit":  2,
+                      "v8_3_errors":  32,
+                      "v8_3_warnings":  5,
+                      "diagnostic_differences":  0,
+                      "result":  "PASS"
+                  },
+    "roundtrip":  {
+                      "files":  516,
+                      "missing":  0,
+                      "extra":  0,
+                      "sha256_mismatches":  0,
+                      "result":  "PASS"
+                  },
+    "package":  {
+                    "path":  "D:\\Codex\\2026-12-10\\new-chat-10\\work\\SF25_Experience_audiofix_v8_3_preview.kspkg",
+                    "bytes":  619661611,
+                    "sha256":  "71517EDC5E4A819AE347F6B2D857FD844BD092CA899D546C35A7EA44ED6D35F7",
+                    "bank_sha256":  "E7253490C6DBFD46B6D6CC91C4B931A7DD54EDDBDFF99C3745222B15D45F4C96"
+                },
+    "pid_fix":  {
+                    "reserved_auto_variable_avoided":  "$PID",
+                    "native_exit_code_variable":  "$LASTEXITCODE"
+                },
+    "installed":  false,
+    "runtime_auditioned":  false
+}

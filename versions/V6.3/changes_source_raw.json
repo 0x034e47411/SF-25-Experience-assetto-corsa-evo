@@ -1,0 +1,159 @@
+{
+    "version":  "v6_3",
+    "date":  "2026-12-11",
+    "base_version":  "v6_2",
+    "car_id":  "us_ferrari_sf_25",
+    "car_id_changed":  false,
+    "display_name":  {
+                         "old":  "Ferrari SF-25 Sound Edition",
+                         "new":  "SF25 Experience",
+                         "protobuf_field_tag":  "0x22",
+                         "original_utf8_bytes":  27,
+                         "new_utf8_bytes":  15
+                     },
+    "audio_change":  {
+                         "event":  "event:/evo_cars/us_ferrari_sf_25/transmission",
+                         "event_guid":  "{f1a4c148-e104-496d-ab2a-3fd4101b3372}",
+                         "mixer_input_id":  "{a274aa75-9c10-4674-9a36-767c27d86239}",
+                         "parameter":  "MixerInput.volume",
+                         "old_db":  -2.0012321,
+                         "new_db":  -0.0012321,
+                         "delta_db":  2,
+                         "only_target_parameter_changed":  true
+                     },
+    "livery_localization":  {
+                                "method":  "Global uiresources/localization/en.cars.loc and cn.cars.loc, following factory SF-25 car key pattern ks_ferrari_sf_25_sf_25_visual_\u003cnumber\u003e_\u003cvenue\u003e, with custom car ID prefix us_ferrari_sf_25.",
+                                "keys_prefix":  "us_ferrari_sf_25_sf_25",
+                                "entries":  [
+                                                {
+                                                    "venue":  "Canada",
+                                                    "number":  44,
+                                                    "driver":  "Old Hamilton",
+                                                    "en":  "Canada Old Hamilton",
+                                                    "zh_cn":  "加拿大老汉"
+                                                },
+                                                {
+                                                    "venue":  "Canada",
+                                                    "number":  16,
+                                                    "driver":  "Leclerc",
+                                                    "en":  "Canada Leclerc",
+                                                    "zh_cn":  "加拿大乐扣"
+                                                },
+                                                {
+                                                    "venue":  "Miami",
+                                                    "number":  44,
+                                                    "driver":  "Old Hamilton",
+                                                    "en":  "Miami Old Hamilton",
+                                                    "zh_cn":  "迈阿密老汉"
+                                                },
+                                                {
+                                                    "venue":  "Miami",
+                                                    "number":  16,
+                                                    "driver":  "Leclerc",
+                                                    "en":  "Miami Leclerc",
+                                                    "zh_cn":  "迈阿密乐扣"
+                                                },
+                                                {
+                                                    "venue":  "Monza",
+                                                    "number":  44,
+                                                    "driver":  "Old Hamilton",
+                                                    "en":  "Monza Old Hamilton",
+                                                    "zh_cn":  "蒙扎老汉"
+                                                },
+                                                {
+                                                    "venue":  "Monza",
+                                                    "number":  16,
+                                                    "driver":  "Leclerc",
+                                                    "en":  "Monza Leclerc",
+                                                    "zh_cn":  "蒙扎乐扣"
+                                                }
+                                            ],
+                                "car_name_key":  "us_ferrari_sf_25_sf_25",
+                                "car_name_en":  "SF25 Experience",
+                                "car_name_zh_cn":  "SF25 Experience",
+                                "files":  [
+                                              "uiresources/localization/en.cars.loc",
+                                              "uiresources/localization/cn.cars.loc"
+                                          ]
+                            },
+    "bank_build":  {
+                       "tool":  "ACECM aceconv 1.7.1 fmodbank",
+                       "aceconv_path":  "C:\\Users\\zhuan\\AppData\\Local\\ACECM\\data\\bundle\\tools\\aceconv.exe",
+                       "environment":  "ACECONV_BANK_VORBIS=0.8",
+                       "output":  "sf25_audiofix_v6_3_bank\\master_bank_template.bank",
+                       "bytes":  66194848,
+                       "sha256":  "6C25F4C9C7CC838C008CB0AEA766311DBA326214DE018A33397EA87DE1CCDF2C",
+                       "v6_2_bank_sha256":  "691D4AE6B8E27AE29077318A89B99BF34F874EDF283BF87B8F532118C1172B1F",
+                       "diff_vs_v6_2":  {
+                                            "differing_bytes":  4,
+                                            "offsets":  [
+                                                            "0x1B8",
+                                                            "0x1B9",
+                                                            "0x1BA",
+                                                            "0x1BB"
+                                                        ],
+                                            "float32_offset":  "0x1B8",
+                                            "old_float32":  -2.001232,
+                                            "new_float32":  -0.0012321
+                                        },
+                       "payload_strings_bank":  {
+                                                    "action":  "preserved unchanged from V6.2",
+                                                    "bytes":  4534,
+                                                    "sha256":  "C667F5186A976E1ACD182639B6D233CAAE52096D40BD61E61688B91EC26A8417"
+                                                }
+                   },
+    "package":  {
+                    "file":  "SF25_Experience_audiofix_v6_3_preview.kspkg",
+                    "bytes":  619601771,
+                    "sha256":  "DD2110C034C841D52184A6C23FF89377866276BEED1F7E8B6AAE78D1778607EA",
+                    "payload_files":  516,
+                    "installed":  false
+                },
+    "verification":  {
+                         "fmod_project_diff":  {
+                                                   "v6_2_files":  1511,
+                                                   "v6_3_files_before_change_record":  1511,
+                                                   "added":  0,
+                                                   "removed":  0,
+                                                   "changed":  [
+                                                                   "metadata\\Event\\{f1a4c148-e104-496d-ab2a-3fd4101b3372}.xml"
+                                                               ],
+                                                   "only_transmission_mixerinput_volume_changed":  true
+                                               },
+                         "payload_diff":  {
+                                              "v6_2_files":  514,
+                                              "v6_3_files":  516,
+                                              "added":  [
+                                                            "uiresources/localization/cn.cars.loc",
+                                                            "uiresources/localization/en.cars.loc"
+                                                        ],
+                                              "removed":  [
+
+                                                          ],
+                                              "changed":  [
+                                                              "content/cars/us_ferrari_sf_25/sfx/master_bank.bank",
+                                                              "content/cars/us_ferrari_sf_25/us_ferrari_sf_25.moddedcarcontent"
+                                                          ]
+                                          },
+                         "package_roundtrip":  {
+                                                   "unpacked_files":  516,
+                                                   "missing":  0,
+                                                   "extra":  0,
+                                                   "sha256_mismatches":  0,
+                                                   "matched":  true,
+                                                   "verification_directory":  "work\\sf25_audiofix_v6_3_roundtrip_check"
+                                               },
+                         "check_car":  {
+                                           "v6_2_exit_code":  2,
+                                           "v6_3_exit_code":  2,
+                                           "v6_2_errors":  32,
+                                           "v6_3_errors":  32,
+                                           "v6_2_warnings":  5,
+                                           "v6_3_warnings":  5,
+                                           "identical_diagnostic_details":  true,
+                                           "note":  "The same 32 errors and 5 warnings are present in the V6.2 baseline; V6.3 introduced no additional check-car diagnostic."
+                                       },
+                         "v6_2_source_hashes_unchanged":  true,
+                         "installation_performed":  false
+                     }
+}

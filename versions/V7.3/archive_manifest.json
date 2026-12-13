@@ -1,0 +1,135 @@
+﻿{
+    "version":  "V7.3",
+    "archive_path":  "D:\\SF-25 Experience\\versions\\V7.3",
+    "package_sha256":  "E0D13AF92D2BB70DC5C0F392A6AC6D1DA1E977B345BBDE550C211B4AA64589BC",
+    "files":  [
+                  {
+                      "file":  "build_log.txt",
+                      "bytes":  1434,
+                      "sha256":  "B252804E477919ABB10D16A4C8E8A6A443221758AC3DFA3026750AE41F44DFBE",
+                      "last_write_time_utc":  "2026-12-12T02:12:33.9847787Z"
+                  },
+                  {
+                      "file":  "build_sf25_audiofix_v7_3.ps1",
+                      "bytes":  31726,
+                      "sha256":  "418B1667E4244FC65C894210DC31CED7C08A7EEF51457E25B414A373DCBACE4C",
+                      "last_write_time_utc":  "2026-12-12T02:04:24.0791056Z"
+                  },
+                  {
+                      "file":  "check-car_baseline_v7_2.txt",
+                      "bytes":  8750,
+                      "sha256":  "111C1FDF110931C3ABE7754E38E51DDD537436EF938A292A8D6AF2DD2BFE2FC8",
+                      "last_write_time_utc":  "2026-12-12T02:06:05.8268583Z"
+                  },
+                  {
+                      "file":  "check-car_diff.txt",
+                      "bytes":  41,
+                      "sha256":  "815427B2F64D9D24A324A867F45469F1BCB501F084274C103834976DC53E53F7",
+                      "last_write_time_utc":  "2026-12-12T02:06:06.7253211Z"
+                  },
+                  {
+                      "file":  "check-car_v7_3.txt",
+                      "bytes":  8750,
+                      "sha256":  "A7380A5C4B402538D7B06E697C6AA7744F1FD05151718F919FB1CCB40BD76A19",
+                      "last_write_time_utc":  "2026-12-12T02:06:06.6364585Z"
+                  },
+                  {
+                      "file":  "compiled_bank_diff_vs_V6.6_every100RPM.csv",
+                      "bytes":  6303,
+                      "sha256":  "E139B9BCE810EAD562C4D2E539EEC49A3F2D075574FE5A4EBC666B932D4B6AB7",
+                      "last_write_time_utc":  "2026-12-12T02:11:12.0479113Z"
+                  },
+                  {
+                      "file":  "compiled_untouched_comparison.csv",
+                      "bytes":  13336,
+                      "sha256":  "EF940626D8A8B3EA0230708EF1F691184B6251D32CE3575BE5CE77BE39B7D27C",
+                      "last_write_time_utc":  "2026-12-12T02:11:29.8201103Z"
+                  },
+                  {
+                      "file":  "event_scope_hashes.csv",
+                      "bytes":  1174,
+                      "sha256":  "5311A8A3B4985094D2AFB3F7A21240B334EB46FC8B88F990864CC14788BDDC3C",
+                      "last_write_time_utc":  "2026-12-12T02:05:38.7772400Z"
+                  },
+                  {
+                      "file":  "EXT_Turbo_Backfire_untouched_hashes.csv",
+                      "bytes":  9011,
+                      "sha256":  "CCD74B5A895FD096648359F79FFA477788017524E0C8A57F89A9EB723A8710E0",
+                      "last_write_time_utc":  "2026-12-12T02:05:38.9770915Z"
+                  },
+                  {
+                      "file":  "fmodbank_build.log",
+                      "bytes":  182,
+                      "sha256":  "C2C23D5778D668053C6E7D98AB8B2C79A7E38E89B6AA60E6D40D1B64D64160E9",
+                      "last_write_time_utc":  "2026-12-12T02:06:00.0121490Z"
+                  },
+                  {
+                      "file":  "gearbox_bank_verification.json",
+                      "bytes":  578,
+                      "sha256":  "E106E90356409F9693179A1B36B2B0A1E23DFB013E0C2101F4C5907843AA0349",
+                      "last_write_time_utc":  "2026-12-12T02:11:29.9611271Z"
+                  },
+                  {
+                      "file":  "INT_diff_vs_V6.6_every100RPM.csv",
+                      "bytes":  6293,
+                      "sha256":  "E6BB3E0280B667F3BF27D19E5788575B0CA51B36F59B7DE8F17028CD5DED2E4A",
+                      "last_write_time_utc":  "2026-12-12T02:05:00.0776333Z"
+                  },
+                  {
+                      "file":  "master_bank.bank",
+                      "bytes":  66254368,
+                      "sha256":  "059AF8421F10FE569DFC84B93C8E8BC869D7607EFD59D5C7FD5C3AF18CCD1DCE",
+                      "last_write_time_utc":  "2026-12-12T02:06:07.0101607Z"
+                  },
+                  {
+                      "file":  "pack.log",
+                      "bytes":  192,
+                      "sha256":  "B891162FD1A9FE1089570BB126ADDD881D241E1AD9F38B6874F1EE16362F61D6",
+                      "last_write_time_utc":  "2026-12-12T02:06:04.7107852Z"
+                  },
+                  {
+                      "file":  "payload_file_hashes.csv",
+                      "bytes":  77507,
+                      "sha256":  "B7559D8FE3B0D352E98178838B37AA7296CF104F2C009F9169BB994C5B9CD5FD",
+                      "last_write_time_utc":  "2026-12-12T02:06:03.9955170Z"
+                  },
+                  {
+                      "file":  "roundtrip_report.json",
+                      "bytes":  458,
+                      "sha256":  "BC735A09DDE9ACA2410F54E1278F663BB730FEE700A72622541F914657549318",
+                      "last_write_time_utc":  "2026-12-12T02:06:09.5325562Z"
+                  },
+                  {
+                      "file":  "SF25_Experience_audiofix_v7_3_preview.kspkg",
+                      "bytes":  619661291,
+                      "sha256":  "E0D13AF92D2BB70DC5C0F392A6AC6D1DA1E977B345BBDE550C211B4AA64589BC",
+                      "last_write_time_utc":  "2026-12-12T02:06:04.7048443Z"
+                  },
+                  {
+                      "file":  "unpack.log",
+                      "bytes":  162,
+                      "sha256":  "DBFAD89E0E01A12C61F4F719A6A4FD57ACA367E20C6A9F90CB4FF46B2BD667E7",
+                      "last_write_time_utc":  "2026-12-12T02:06:07.6462051Z"
+                  },
+                  {
+                      "file":  "V7.3_independent_bank_verification_zh-TW.md",
+                      "bytes":  4586,
+                      "sha256":  "84ABA92D00B0C634FFEBEF68DACE09ECA8F20985D2C28FD281E234FD588CAEF0",
+                      "last_write_time_utc":  "2026-12-12T02:12:17.6596039Z"
+                  },
+                  {
+                      "file":  "V7.3_manifest.json",
+                      "bytes":  7485,
+                      "sha256":  "3843B079C361311A437C075D6DFCA2A6A9E3C06B7B9B7A7136F2507038F5D5AA",
+                      "last_write_time_utc":  "2026-12-12T02:11:57.5076217Z"
+                  },
+                  {
+                      "file":  "verify_v7_3_gearbox_bank.py",
+                      "bytes":  2682,
+                      "sha256":  "723275B53038FA15DBCA2415A5046E3EC84DFE3D4F0689EE92D8E5517AB8358F",
+                      "last_write_time_utc":  "2026-12-12T02:08:26.1259772Z"
+                  }
+              ],
+    "timestamps_manually_modified":  false,
+    "installed":  false
+}

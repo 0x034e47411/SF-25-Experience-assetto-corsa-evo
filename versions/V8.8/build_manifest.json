@@ -1,0 +1,88 @@
+﻿{
+    "version":  "V8.8",
+    "base_version":  "V8.7",
+    "built_at_local":  "2026-12-13T12:34:08.117+08:00",
+    "source_preview_sha256":  "16E469147BF6552AE929FE4CED6D3B5D34615FDEE81213403E85609BCC7DEF1A",
+    "source_preview_bytes":  619661611,
+    "build_tool":  "C:\\Users\\zhuan\\AppData\\Local\\ACECM\\data\\bundle\\tools\\aceconv.exe",
+    "aceconv_bank_vorbis":  "0.8",
+    "changes":  {
+                    "only":  "Transmission drivetrain_speed GameParameter minimum/maximum",
+                    "preset_name":  "drivetrain_speed",
+                    "preset_id":  "{51f1fed2-bdf6-4367-8b5d-5b8d5d3b18eb}",
+                    "game_parameter_id":  "{16d083f2-76f7-4605-b2eb-52bdd8f44b31}",
+                    "before":  {
+                                   "minimum":  110,
+                                   "maximum":  410,
+                                   "initialValue":  150
+                               },
+                    "after":  {
+                                  "minimum":  60,
+                                  "maximum":  360,
+                                  "initialValue":  150
+                              },
+                    "changed_fields":  [
+                                           "minimum",
+                                           "maximum"
+                                       ],
+                    "initial_value_changed":  false,
+                    "transmission_event_xml_changed":  false,
+                    "master_curve":  "0:-80,110:-80,150:0,300:0,330:-3,360:-9,390:-18,410:-30",
+                    "fade_decay_preserved":  true,
+                    "gearbox_event_changed":  false,
+                    "gearbox_volume_db":  -80
+                },
+    "preserved":  {
+                      "source_assets":  688,
+                      "source_asset_hash_mismatches":  0,
+                      "source_metadata_changed_files":  1,
+                      "source_metadata_changed_path":  "ParameterPreset\\{51f1fed2-bdf6-4367-8b5d-5b8d5d3b18eb}.xml",
+                      "compiled_metadata_changed_files":  1,
+                      "compiled_metadata_changed_path":  "ParameterPreset\\{51f1fed2-bdf6-4367-8b5d-5b8d5d3b18eb}.xml",
+                      "decoded_pcm_files":  687,
+                      "decoded_pcm_hash_mismatches":  0,
+                      "gearbox_source_metadata_unchanged":  true,
+                      "gearbox_compiled_metadata_unchanged":  true,
+                      "transmission_event_source_unchanged":  true,
+                      "strings_bank_sha256":  "23AA91E2DDB9838769E3E718281C0BB9D0A7C3DFAA3B71D536564247AB0269CC",
+                      "payload_files":  516,
+                      "payload_changed_file":  "content\\cars\\us_ferrari_sf_25\\sfx\\master_bank.bank"
+                  },
+    "roundtrip":  {
+                      "files":  516,
+                      "added":  0,
+                      "removed":  0,
+                      "sha256_mismatches":  0,
+                      "result":  "PASS"
+                  },
+    "decompile":  {
+                      "bank_only_pack_exit":  0,
+                      "fmod_decompile_exit":  0,
+                      "compiled_metadata_differences":  1,
+                      "compiled_metadata_changed_path":  "ParameterPreset\\{51f1fed2-bdf6-4367-8b5d-5b8d5d3b18eb}.xml",
+                      "decoded_pcm_files":  687,
+                      "pcm_hash_mismatches":  0,
+                      "transmission_master_points":  8,
+                      "drivetrain_speed_minimum":  60,
+                      "drivetrain_speed_maximum":  360,
+                      "gearbox_group_volume_db":  -80,
+                      "result":  "PASS"
+                  },
+    "package":  {
+                    "path":  "D:\\Codex\\2026-12-10\\new-chat-10\\work\\SF25_Experience_audiofix_v8_8_preview.kspkg",
+                    "bytes":  619661611,
+                    "sha256":  "04853E6EE8C3E74712A51388A603A74FA9B0EC95B658E3F7A20C16DA96D0CCA4",
+                    "bank_sha256":  "FB4F20F0B722E05FD28BB6D3F91A59092AC2C42F14F4262A5DF4654FDC362258"
+                },
+    "installed":  false,
+    "runtime_auditioned":  false,
+    "runtime_limitations":  {
+                                "parameter_maximum":  360,
+                                "out_of_range_input":  "clamped_to_360",
+                                "preserved_curve_points_unreachable":  [
+                                                                           390,
+                                                                           410
+                                                                       ],
+                                "curve_value_at_maximum_db":  -9
+                            }
+}

@@ -1,0 +1,259 @@
+﻿{
+    "version":  "V8.8",
+    "base_version":  "V8.7",
+    "package":  {
+                    "file":  "SF25_Experience_audiofix_v8_8_preview.kspkg",
+                    "bytes":  619661611,
+                    "sha256":  "04853E6EE8C3E74712A51388A603A74FA9B0EC95B658E3F7A20C16DA96D0CCA4",
+                    "source_last_write_time_utc":  "2026-12-13T04:32:11.1147459Z",
+                    "archive_last_write_time_utc":  "2026-12-13T04:32:11.1147459Z",
+                    "timestamp_identical":  true
+                },
+    "changes":  {
+                    "parameter":  "drivetrain_speed",
+                    "before":  {
+                                   "minimum":  110,
+                                   "maximum":  410,
+                                   "initialValue":  150
+                               },
+                    "after":  {
+                                  "minimum":  60,
+                                  "maximum":  360,
+                                  "initialValue":  150
+                              },
+                    "only_minimum_maximum_changed":  true,
+                    "transmission_master_curve":  "0:-80,110:-80,150:0,300:0,330:-3,360:-9,390:-18,410:-30",
+                    "gearbox_volume_db":  -80,
+                    "runtime_limitations":  {
+                                                "parameter_maximum":  360,
+                                                "out_of_range_values_clamped":  true,
+                                                "preserved_unreachable_points":  [
+                                                                                     390,
+                                                                                     410
+                                                                                 ],
+                                                "curve_value_at_cap_db":  -9
+                                            }
+                },
+    "files":  [
+                  {
+                      "file":  "archive_sf25_audiofix_v8_8.ps1",
+                      "bytes":  12567,
+                      "sha256":  "E499A644F57B2367E3A5AAEEF5CD765057D2BEF341C38DFDBB24164318ED3457"
+                  },
+                  {
+                      "file":  "bank_decompile.log",
+                      "bytes":  970,
+                      "sha256":  "621E7F137DFEF95B394841D38C5551F606BF41D1CBC39B320B6B479DEC3E7BD2"
+                  },
+                  {
+                      "file":  "bank_only_pack.log",
+                      "bytes":  142,
+                      "sha256":  "EA1BD0C6010AC9160502B416873FF04F1888B7B76FED94C692C887D5CDABE602"
+                  },
+                  {
+                      "file":  "build_log.txt",
+                      "bytes":  1092,
+                      "sha256":  "3BC4B67BB8F4B13305F28C31967E1E247CC6A8070C26CCA0212FD7E6CCE7D09C"
+                  },
+                  {
+                      "file":  "build_manifest.json",
+                      "bytes":  4825,
+                      "sha256":  "328C4CD229A4D1EA4097915D8270A556A0DD3C1C170F9FC977308C39426C365E"
+                  },
+                  {
+                      "file":  "build_sf25_audiofix_v8_8.ps1",
+                      "bytes":  22212,
+                      "sha256":  "98623DCC4C0E0030ECA8C6C418803307087A1E38B385573E0519CB7BE8653EA2"
+                  },
+                  {
+                      "file":  "changes.json",
+                      "bytes":  1057,
+                      "sha256":  "BB970F07696F3F1927E694E90F0905D885C732A11188AA9B8FF2BDF0FD76AE6B"
+                  },
+                  {
+                      "file":  "compiled_metadata_diff.csv",
+                      "bytes":  243,
+                      "sha256":  "408EA9BA63220EC5E787B86125ED9C4BA5F961D91F6ABBCBB475EC075426B88E"
+                  },
+                  {
+                      "file":  "drivetrain_speed_preset_decompiled_v8_7.xml",
+                      "bytes":  783,
+                      "sha256":  "0AA36E027203ACD3F0BA75BDD48B3CAD31728F790CF1156DAC5C4B9286827033"
+                  },
+                  {
+                      "file":  "drivetrain_speed_preset_decompiled_v8_8.xml",
+                      "bytes":  782,
+                      "sha256":  "D026733F2BDD8450FA0C7F5C707BAEA1725430CD832F40D9D8DC9AE7CE9C2492"
+                  },
+                  {
+                      "file":  "drivetrain_speed_preset_source_v8_7.xml",
+                      "bytes":  783,
+                      "sha256":  "83E66A39E0A1BFD4C517BB8037A868A32B457E73032306621137C1A7CF6F78D4"
+                  },
+                  {
+                      "file":  "drivetrain_speed_preset_source_v8_8.xml",
+                      "bytes":  782,
+                      "sha256":  "8A1643538DDBEE62EDCE683AB499A597A657768A86BD66542A86449C0E9D9860"
+                  },
+                  {
+                      "file":  "finalize_sf25_audiofix_v8_8.ps1",
+                      "bytes":  17468,
+                      "sha256":  "563D461FF290BF1B3A0FDD124C8D10581A411EE1DDAF4533896B9DD0824E78F8"
+                  },
+                  {
+                      "file":  "fmodbank_build.log",
+                      "bytes":  182,
+                      "sha256":  "BECA0EF8DC2A82C740A04FB4B4BBDD0DA3CE19FDF233A21B493B5E7A1E355E86"
+                  },
+                  {
+                      "file":  "gearbox_event_decompiled_v8_7.xml",
+                      "bytes":  10005,
+                      "sha256":  "9AE938B3217E559153C423810AD104979CA4B48DDE89DCF2CDF9FD4F80C6DD5B"
+                  },
+                  {
+                      "file":  "gearbox_event_decompiled_v8_8.xml",
+                      "bytes":  10005,
+                      "sha256":  "9AE938B3217E559153C423810AD104979CA4B48DDE89DCF2CDF9FD4F80C6DD5B"
+                  },
+                  {
+                      "file":  "gearbox_event_source_v8_7.xml",
+                      "bytes":  9919,
+                      "sha256":  "FC63859C295A5BA3E4B9F5E369CA8974BB0061F0318D18F340836A7A4EB49A37"
+                  },
+                  {
+                      "file":  "gearbox_event_source_v8_8.xml",
+                      "bytes":  9919,
+                      "sha256":  "FC63859C295A5BA3E4B9F5E369CA8974BB0061F0318D18F340836A7A4EB49A37"
+                  },
+                  {
+                      "file":  "master_bank.bank",
+                      "bytes":  66254688,
+                      "sha256":  "FB4F20F0B722E05FD28BB6D3F91A59092AC2C42F14F4262A5DF4654FDC362258"
+                  },
+                  {
+                      "file":  "master_bank.fspro",
+                      "bytes":  88,
+                      "sha256":  "11CE29B579A0D8EB6EB54FD5DC73C4FB9F043291229D139DE42B81299CA25F04"
+                  },
+                  {
+                      "file":  "master_bank.strings.bank",
+                      "bytes":  4534,
+                      "sha256":  "23AA91E2DDB9838769E3E718281C0BB9D0A7C3DFAA3B71D536564247AB0269CC"
+                  },
+                  {
+                      "file":  "pack.log",
+                      "bytes":  192,
+                      "sha256":  "926D8CFD70F156119943C55AB96377C1DC37DC3FFD50A7F9B3A798DA0CFC8944"
+                  },
+                  {
+                      "file":  "payload_file_hashes.csv",
+                      "bytes":  77507,
+                      "sha256":  "1023FBA50AEFD2FCD03049AF4762EF75BB13F31AC262BF12DBD14D1145F80BFA"
+                  },
+                  {
+                      "file":  "README.md",
+                      "bytes":  1078,
+                      "sha256":  "D77F5FD1B0B3AE369F8B152DD0BC7B8718AB116D96EDECEAEFF5F4DB97A9A9FA"
+                  },
+                  {
+                      "file":  "roundtrip_file_hashes.csv",
+                      "bytes":  114497,
+                      "sha256":  "2E3B3432027EBB16C32176073DE823C6B2C339D768362370FC0ABC6537A61337"
+                  },
+                  {
+                      "file":  "roundtrip_report.json",
+                      "bytes":  379,
+                      "sha256":  "2324AF438554C29686A99B81A432F1776DFC30B4F12B1DD27426D894396DB912"
+                  },
+                  {
+                      "file":  "SF25_Experience_audiofix_v8_8_preview.kspkg",
+                      "bytes":  619661611,
+                      "sha256":  "04853E6EE8C3E74712A51388A603A74FA9B0EC95B658E3F7A20C16DA96D0CCA4"
+                  },
+                  {
+                      "file":  "source_metadata_diff.csv",
+                      "bytes":  243,
+                      "sha256":  "1E9B288BFA414B14C79EA246AF235D831A03569BEEEAC160566633E948767F32"
+                  },
+                  {
+                      "file":  "transmission_event_decompiled_v8_7.xml",
+                      "bytes":  8638163,
+                      "sha256":  "FDD7A27BE6B15C484B23FB139A7F22E3E6B73C435C06E3EE01C3F1CA130D8083"
+                  },
+                  {
+                      "file":  "transmission_event_decompiled_v8_8.xml",
+                      "bytes":  8638163,
+                      "sha256":  "FDD7A27BE6B15C484B23FB139A7F22E3E6B73C435C06E3EE01C3F1CA130D8083"
+                  },
+                  {
+                      "file":  "transmission_event_source_v8_7.xml",
+                      "bytes":  8673373,
+                      "sha256":  "4249970970E357D9C1BA85996A307E838C3B7A0D737296046B6D0CF28A765ACE"
+                  },
+                  {
+                      "file":  "transmission_event_source_v8_8.xml",
+                      "bytes":  8673373,
+                      "sha256":  "4249970970E357D9C1BA85996A307E838C3B7A0D737296046B6D0CF28A765ACE"
+                  },
+                  {
+                      "file":  "unpack.log",
+                      "bytes":  162,
+                      "sha256":  "ECFC27C9B98A887045B70C14A096FC3405C5CE297FCCD0CD9761F20D73E1801F"
+                  },
+                  {
+                      "file":  "V8.8_gate_table_zh-TW.md",
+                      "bytes":  1672,
+                      "sha256":  "C94E84D3A7260A5A25B2118AEB6FED54565BED5FA89E14B1F3D2A40278CFB21A"
+                  },
+                  {
+                      "file":  "V8.8_manifest.json",
+                      "bytes":  4825,
+                      "sha256":  "328C4CD229A4D1EA4097915D8270A556A0DD3C1C170F9FC977308C39426C365E"
+                  },
+                  {
+                      "file":  "V8.8_verified_report_zh-TW.md",
+                      "bytes":  1791,
+                      "sha256":  "917CBAD5ECE1EBC1A1C711A9B14A143CA963C44F66FA0866D417ED63388C03CE"
+                  },
+                  {
+                      "file":  "v8_8_bank_only.kspkg",
+                      "bytes":  133368086,
+                      "sha256":  "6074C6BB729669A3FA0D9AEE66947E65286B9F681F13FD22FB180588437E99E5"
+                  }
+              ],
+    "verification":  {
+                         "source_metadata_changed_files":  1,
+                         "source_metadata_changed_path":  "ParameterPreset\\{51f1fed2-bdf6-4367-8b5d-5b8d5d3b18eb}.xml",
+                         "compiled_metadata_changed_files":  1,
+                         "compiled_metadata_changed_path":  "ParameterPreset\\{51f1fed2-bdf6-4367-8b5d-5b8d5d3b18eb}.xml",
+                         "aceconv_roundtrip_files":  516,
+                         "aceconv_roundtrip_added":  0,
+                         "aceconv_roundtrip_removed":  0,
+                         "aceconv_roundtrip_hash_mismatches":  0,
+                         "bank_only_pack_exit":  0,
+                         "fmod_decompile_exit":  0,
+                         "source_assets":  688,
+                         "source_asset_hash_mismatches":  0,
+                         "decoded_pcm_files":  687,
+                         "decoded_pcm_hash_mismatches":  0,
+                         "gearbox_source_and_decompiled_identical":  true,
+                         "transmission_master_curve_points":  8,
+                         "gearbox_group_volume_db":  -80,
+                         "out_of_range_values_clamped":  true,
+                         "preserved_unreachable_curve_points":  [
+                                                                    390,
+                                                                    410
+                                                                ]
+                     },
+    "installed":  false,
+    "runtime_auditioned":  false,
+    "runtime_limitations":  {
+                                "parameter_maximum":  360,
+                                "out_of_range_values_clamped":  true,
+                                "preserved_unreachable_points":  [
+                                                                     390,
+                                                                     410
+                                                                 ],
+                                "curve_value_at_cap_db":  -9
+                            }
+}

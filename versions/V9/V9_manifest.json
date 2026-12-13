@@ -1,0 +1,131 @@
+﻿{
+    "version":  "V9",
+    "base_version":  "V8.8",
+    "built_at_local":  "2026-12-13T15:57:01.899+08:00",
+    "source_preview_sha256":  "04853E6EE8C3E74712A51388A603A74FA9B0EC95B658E3F7A20C16DA96D0CCA4",
+    "source_preview_bytes":  619661611,
+    "base_archive_integrity_observation":  {
+                                               "expected_sha256":  "04853E6EE8C3E74712A51388A603A74FA9B0EC95B658E3F7A20C16DA96D0CCA4",
+                                               "actual_sha256":  "04853E6EE8C3E74712A51388A603A74FA9B0EC95B658E3F7A20C16DA96D0CCA4",
+                                               "matches_manifest_and_checksum_list":  true
+                                           },
+    "build_tool":  "C:\\Users\\zhuan\\AppData\\Local\\ACECM\\data\\bundle\\tools\\aceconv.exe",
+    "aceconv_bank_vorbis":  "0.8",
+    "events":  [
+                   {
+                       "event":  "engine_int",
+                       "original_objects":  103727,
+                       "final_objects":  36946,
+                       "original_curves":  3097,
+                       "final_curves":  723,
+                       "duplicate_groups":  250,
+                       "removed_curves":  2374,
+                       "original_points":  97214,
+                       "final_points":  32807,
+                       "removed_unreferenced_points":  64407,
+                       "candidate_duplicate_point_references":  64407,
+                       "remaining_shared_candidate_points":  0,
+                       "automators":  1590,
+                       "automator_curve_references":  3097,
+                       "shared_curve_objects":  250,
+                       "automator_semantics_identical":  true,
+                       "non_automation_objects_identical":  true
+                   },
+                   {
+                       "event":  "engine_ext",
+                       "original_objects":  11728,
+                       "final_objects":  5136,
+                       "original_curves":  278,
+                       "final_curves":  104,
+                       "duplicate_groups":  100,
+                       "removed_curves":  174,
+                       "original_points":  11048,
+                       "final_points":  4630,
+                       "removed_unreferenced_points":  6418,
+                       "candidate_duplicate_point_references":  6418,
+                       "remaining_shared_candidate_points":  0,
+                       "automators":  212,
+                       "automator_curve_references":  278,
+                       "shared_curve_objects":  100,
+                       "automator_semantics_identical":  true,
+                       "non_automation_objects_identical":  true
+                   }
+               ],
+    "changes":  {
+                    "scope":  "Exact semantic deduplication of AutomationCurve objects in engine_int and engine_ext",
+                    "source_metadata_changed_paths":  [
+                                                          "Event\\{bb0e4d6d-b7f8-4cd6-bbe9-eb6ffe455c28}.xml",
+                                                          "Event\\{fcb4f89f-996d-4946-b2b9-a81b26367090}.xml"
+                                                      ],
+                    "assets_changed":  0,
+                    "runtime_parameters_changed":  0
+                },
+    "preserved":  {
+                      "source_assets":  688,
+                      "source_asset_hash_mismatches":  0,
+                      "compiled_metadata_changed_paths":  [
+                                                              "Event\\{bb0e4d6d-b7f8-4cd6-bbe9-eb6ffe455c28}.xml",
+                                                              "Event\\{fcb4f89f-996d-4946-b2b9-a81b26367090}.xml"
+                                                          ],
+                      "decoded_pcm_files":  687,
+                      "decoded_pcm_hash_mismatches":  0,
+                      "automator_semantics_identical":  true,
+                      "non_automation_objects_identical":  true,
+                      "strings_bank_sha256":  "23AA91E2DDB9838769E3E718281C0BB9D0A7C3DFAA3B71D536564247AB0269CC",
+                      "payload_files":  516,
+                      "payload_changed_file":  "content\\cars\\us_ferrari_sf_25\\sfx\\master_bank.bank",
+                      "event_metadata_reduction_bytes":  21808901
+                  },
+    "roundtrip":  {
+                      "files":  516,
+                      "added":  0,
+                      "removed":  0,
+                      "sha256_mismatches":  0,
+                      "result":  "PASS"
+                  },
+    "decompile":  {
+                      "bank_only_pack_exit":  0,
+                      "fmod_decompile_exit":  0,
+                      "compiled_metadata_differences":  2,
+                      "decoded_pcm_files":  687,
+                      "pcm_hash_mismatches":  0,
+                      "raw_object_rows":  115455,
+                      "unique_object_ids":  42082,
+                      "duplicate_object_id_groups":  12882,
+                      "byte_identical_duplicate_definitions":  73373,
+                      "conflicting_duplicate_definitions":  0,
+                      "duplicate_curve_ids":  350,
+                      "duplicate_point_ids":  12532,
+                      "metadata_event_audit":  [
+                                                   {
+                                                       "event":  "engine_int",
+                                                       "raw_object_rows":  103727,
+                                                       "unique_object_ids":  36946,
+                                                       "duplicate_object_id_groups":  8182,
+                                                       "identical_duplicate_definitions":  66781,
+                                                       "duplicate_automation_curve_ids":  250,
+                                                       "duplicate_automation_point_ids":  7932
+                                                   },
+                                                   {
+                                                       "event":  "engine_ext",
+                                                       "raw_object_rows":  11728,
+                                                       "unique_object_ids":  5136,
+                                                       "duplicate_object_id_groups":  4700,
+                                                       "identical_duplicate_definitions":  6592,
+                                                       "duplicate_automation_curve_ids":  100,
+                                                       "duplicate_automation_point_ids":  4600
+                                                   }
+                                               ],
+                      "curves_unique_after_decompile":  true,
+                      "automator_semantics_match_v8_8":  true,
+                      "result":  "PASS"
+                  },
+    "package":  {
+                    "path":  "D:\\Codex\\2026-12-10\\new-chat-10\\work\\SF25_Experience_audiofix_v9_preview.kspkg",
+                    "bytes":  619620843,
+                    "sha256":  "19CB7BA575BAA82FF4019BF22B30B1846412CF45D106287F8B24F3B950A19C39",
+                    "bank_sha256":  "AD97404AB85C98C5F420621DD23E15DF92F5260A4BE7D1F51A190775A40153F7"
+                },
+    "installed":  false,
+    "runtime_auditioned":  false
+}

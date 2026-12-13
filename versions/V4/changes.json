@@ -1,0 +1,2311 @@
+{
+  "version": "audiofix_v4",
+  "source": "audiofix_v3_project",
+  "rpm_fade_target": 150.0,
+  "events": {
+    "engine_int": {
+      "parameter_proxy": "rpms",
+      "modules_found": 218,
+      "curves_modified": 200,
+      "value_points_changed": 402,
+      "gain_anchor_points_inserted": 400,
+      "entry_fades_widened": 140,
+      "exit_fades_widened": 141,
+      "fade_target_rpm": 150.0,
+      "event_file": "D:\\Codex\\2026-12-10\\new-chat-10\\work\\sf25_audiofix_v4_project\\metadata\\Event\\{fcb4f89f-996d-4946-b2b9-a81b26367090}.xml"
+    },
+    "engine_ext": {
+      "parameter_proxy": "engine_distance",
+      "modules_found": 100,
+      "curves_modified": 100,
+      "value_points_changed": 1582,
+      "gain_anchor_points_inserted": 200,
+      "entry_fades_widened": 86,
+      "exit_fades_widened": 86,
+      "fade_target_rpm": 150.0,
+      "event_file": "D:\\Codex\\2026-12-10\\new-chat-10\\work\\sf25_audiofix_v4_project\\metadata\\Event\\{bb0e4d6d-b7f8-4cd6-bbe9-eb6ffe455c28}.xml"
+    }
+  },
+  "effects": {
+    "backfire": {
+      "mixer_group_id": "{cd84a034-2036-49b2-8f61-46e5892f3b07}",
+      "old_group_gain_db": -80.0,
+      "new_group_gain_db": -3.0,
+      "mixer_input_gain_db": 3.9987679,
+      "backfire_trigger_probability_preserved": 60
+    },
+    "gearbox": {
+      "mixer_group_id": "{c1e797a9-e2c5-4b48-b550-9f1fc1563890}",
+      "old_group_gain_db": -80.0,
+      "new_group_gain_db": -6.0,
+      "mixer_input_gain_db": 3.9987679,
+      "backfire_trigger_probability_preserved": null
+    }
+  },
+  "preserved_from_v3": {
+    "transmission_master_gain_db": 2.0,
+    "transmission_high_gain_db": -3.0,
+    "engine_int_mixer_input_gain_db": 4.7269325,
+    "engine_loop_samples": "v3 20ms crossfaded assets retained",
+    "strings_bank": "copy known-good 4534-byte v3 strings bank when packaging"
+  },
+  "notes": [
+    "RPM fade widening is an offline FMOD metadata edit; it must be auditioned in-game.",
+    "3 dB exterior lift is limited to the engine_ext module RPM-volume layer above 4500 RPM, with a 3500-4500 RPM ramp.",
+    "The engine_ext throttle and engine-distance group automation remains unchanged.",
+    "Backfire/gearbox sound group output was previously -80 dB; faders restored to moderate levels, preserving original backfire probability."
+  ],
+  "internal_loop_start_alignment": {
+    "assets": 286,
+    "rotated_assets": 286,
+    "search_window_ms": 100,
+    "boundary_median_before": 0.020089214283195538,
+    "boundary_median_after": 0.00034795392611668027,
+    "boundary_p95_before": 0.058607902407165964,
+    "boundary_p95_after": 0.0008062649422377262,
+    "max_before": 0.10456430762786892,
+    "max_after": 0.001132855907792394,
+    "rotated": [
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzz.wav",
+        "offset_ms": 56.270833333333336,
+        "boundary_before": 0.0021579186437577745,
+        "boundary_after": 4.315837287515549e-05
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzz.wav",
+        "offset_ms": 65.85416666666667,
+        "boundary_before": 0.020121361938241503,
+        "boundary_after": 0.00030669786441408966
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzz_2.wav",
+        "offset_ms": 37.520833333333336,
+        "boundary_before": 0.007721007576808663,
+        "boundary_after": 0.00034795392611668027
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzz.wav",
+        "offset_ms": 1.9791666666666667,
+        "boundary_before": 0.0005501634636633284,
+        "boundary_after": 0.0
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz.wav",
+        "offset_ms": 45.229166666666664,
+        "boundary_before": 0.03427125382189596,
+        "boundary_after": 0.0005830375114301391
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_10.wav",
+        "offset_ms": 86.85416666666667,
+        "boundary_before": 0.020981362076119947,
+        "boundary_after": 6.103515625e-05
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_11.wav",
+        "offset_ms": 98.77083333333333,
+        "boundary_before": 0.01057816033237704,
+        "boundary_after": 0.0006133957288281793
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_12.wav",
+        "offset_ms": 51.375,
+        "boundary_before": 0.04558395638038629,
+        "boundary_after": 0.000335693359375
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_13.wav",
+        "offset_ms": 90.91666666666667,
+        "boundary_before": 0.023308018809791064,
+        "boundary_after": 0.0003300980781979971
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_14.wav",
+        "offset_ms": 21.041666666666668,
+        "boundary_before": 0.028068275999943854,
+        "boundary_after": 0.0001856311807341986
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_15.wav",
+        "offset_ms": 29.0625,
+        "boundary_before": 0.012672440392784288,
+        "boundary_after": 0.00044013077093066273
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_16.wav",
+        "offset_ms": 9.333333333333334,
+        "boundary_before": 0.019274091552534848,
+        "boundary_after": 9.650505554713072e-05
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_17.wav",
+        "offset_ms": 79.08333333333333,
+        "boundary_before": 0.00671532355031804,
+        "boundary_after": 0.0005676597667766808
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_2.wav",
+        "offset_ms": 39.604166666666664,
+        "boundary_before": 0.026621003098309018,
+        "boundary_after": 0.00012582719804741396
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_3.wav",
+        "offset_ms": 20.208333333333332,
+        "boundary_before": 0.01356883044981158,
+        "boundary_after": 0.000457763671875
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_4.wav",
+        "offset_ms": 97.27083333333333,
+        "boundary_before": 0.023658505179827035,
+        "boundary_after": 0.0007336923388776433
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_5.wav",
+        "offset_ms": 14.875,
+        "boundary_before": 0.025402084845535015,
+        "boundary_after": 0.00021579186437577745
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_6.wav",
+        "offset_ms": 66.72916666666667,
+        "boundary_before": 0.017096817773448826,
+        "boundary_after": 0.00018310546875
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_7.wav",
+        "offset_ms": 45.666666666666664,
+        "boundary_before": 0.018341166008844254,
+        "boundary_after": 0.000640869140625
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_8.wav",
+        "offset_ms": 97.375,
+        "boundary_before": 0.001654998396356964,
+        "boundary_after": 0.000396728515625
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_9.wav",
+        "offset_ms": 83.97916666666667,
+        "boundary_before": 0.009247682235924898,
+        "boundary_after": 0.00023834990466023724
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz.wav",
+        "offset_ms": 87.0,
+        "boundary_before": 0.016691971483397745,
+        "boundary_after": 0.0006224389054678692
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_10.wav",
+        "offset_ms": 18.125,
+        "boundary_before": 0.02625806622097441,
+        "boundary_after": 0.0001220703125
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_11.wav",
+        "offset_ms": 63.770833333333336,
+        "boundary_before": 0.030734170961502702,
+        "boundary_after": 0.000401396070494565
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_12.wav",
+        "offset_ms": 1.0208333333333333,
+        "boundary_before": 0.012091163045605414,
+        "boundary_after": 0.0003712623614683972
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_13.wav",
+        "offset_ms": 49.166666666666664,
+        "boundary_before": 0.06108052665505023,
+        "boundary_after": 6.823937919616058e-05
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_14.wav",
+        "offset_ms": 61.5,
+        "boundary_before": 0.03553698265847689,
+        "boundary_after": 0.000457763671875
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_15.wav",
+        "offset_ms": 14.229166666666666,
+        "boundary_before": 0.05267182808802939,
+        "boundary_after": 0.0005501634636633284
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_16.wav",
+        "offset_ms": 0.6666666666666666,
+        "boundary_before": 0.000195407844159938,
+        "boundary_after": 0.0
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_17.wav",
+        "offset_ms": 1.7291666666666667,
+        "boundary_before": 0.006076754074627648,
+        "boundary_after": 0.0004536764144079134
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_18.wav",
+        "offset_ms": 95.25,
+        "boundary_before": 0.016390780694547545,
+        "boundary_after": 8.631674575031098e-05
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_2.wav",
+        "offset_ms": 48.791666666666664,
+        "boundary_before": 0.04193365097930372,
+        "boundary_after": 0.00027634842340507255
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_3.wav",
+        "offset_ms": 28.041666666666668,
+        "boundary_before": 0.013426416505818715,
+        "boundary_after": 0.0003244063053202713
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_4.wav",
+        "offset_ms": 12.291666666666666,
+        "boundary_before": 0.010073251137149328,
+        "boundary_after": 0.0004920811613951751
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_5.wav",
+        "offset_ms": 91.91666666666667,
+        "boundary_before": 0.03965797732358675,
+        "boundary_after": 0.00012582719804741396
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_6.wav",
+        "offset_ms": 50.3125,
+        "boundary_before": 0.02387375917505721,
+        "boundary_after": 0.0006179338602086361
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_7.wav",
+        "offset_ms": 35.125,
+        "boundary_before": 0.02099256707669229,
+        "boundary_after": 0.00020471813758848173
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_8.wav",
+        "offset_ms": 21.479166666666668,
+        "boundary_before": 0.01895691919205232,
+        "boundary_after": 0.0003021086101260884
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_9.wav",
+        "offset_ms": 78.89583333333333,
+        "boundary_before": 0.058607902407165964,
+        "boundary_after": 0.0005196956288429688
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz.wav",
+        "offset_ms": 21.041666666666668,
+        "boundary_before": 0.028068275999943854,
+        "boundary_after": 0.0001856311807341986
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_10.wav",
+        "offset_ms": 9.333333333333334,
+        "boundary_before": 0.019274091552534848,
+        "boundary_after": 9.650505554713072e-05
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_11.wav",
+        "offset_ms": 90.91666666666667,
+        "boundary_before": 0.023308018809791064,
+        "boundary_after": 0.0003300980781979971
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_12.wav",
+        "offset_ms": 39.604166666666664,
+        "boundary_before": 0.026621003098309018,
+        "boundary_after": 0.00012582719804741396
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_13.wav",
+        "offset_ms": 83.97916666666667,
+        "boundary_before": 0.009247682235924898,
+        "boundary_after": 0.00023834990466023724
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_14.wav",
+        "offset_ms": 97.375,
+        "boundary_before": 0.001654998396356964,
+        "boundary_after": 0.000396728515625
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_15.wav",
+        "offset_ms": 29.0625,
+        "boundary_before": 0.012672440392784288,
+        "boundary_after": 0.00044013077093066273
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_16.wav",
+        "offset_ms": 45.666666666666664,
+        "boundary_before": 0.018341166008844254,
+        "boundary_after": 0.000640869140625
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_17.wav",
+        "offset_ms": 14.875,
+        "boundary_before": 0.025402084845535015,
+        "boundary_after": 0.00021579186437577745
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_2.wav",
+        "offset_ms": 66.72916666666667,
+        "boundary_before": 0.017096817773448826,
+        "boundary_after": 0.00018310546875
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_3.wav",
+        "offset_ms": 86.85416666666667,
+        "boundary_before": 0.020981362076119947,
+        "boundary_after": 6.103515625e-05
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_4.wav",
+        "offset_ms": 45.229166666666664,
+        "boundary_before": 0.03427125382189596,
+        "boundary_after": 0.0005830375114301391
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_5.wav",
+        "offset_ms": 97.27083333333333,
+        "boundary_before": 0.023658505179827035,
+        "boundary_after": 0.0007336923388776433
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_6.wav",
+        "offset_ms": 98.77083333333333,
+        "boundary_before": 0.01057816033237704,
+        "boundary_after": 0.0006133957288281793
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_7.wav",
+        "offset_ms": 20.208333333333332,
+        "boundary_before": 0.01356883044981158,
+        "boundary_after": 0.000457763671875
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_8.wav",
+        "offset_ms": 79.08333333333333,
+        "boundary_before": 0.00671532355031804,
+        "boundary_after": 0.0005676597667766808
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_9.wav",
+        "offset_ms": 51.375,
+        "boundary_before": 0.04558395638038629,
+        "boundary_after": 0.000335693359375
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz.wav",
+        "offset_ms": 24.770833333333332,
+        "boundary_before": 0.039014238107556394,
+        "boundary_after": 6.103515625e-05
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_10.wav",
+        "offset_ms": 1.0208333333333333,
+        "boundary_before": 0.012091163045605414,
+        "boundary_after": 0.0003712623614683972
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_11.wav",
+        "offset_ms": 1.7291666666666667,
+        "boundary_before": 0.006076754074627648,
+        "boundary_after": 0.0004536764144079134
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_12.wav",
+        "offset_ms": 35.125,
+        "boundary_before": 0.02099256707669229,
+        "boundary_after": 0.00020471813758848173
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_13.wav",
+        "offset_ms": 21.083333333333332,
+        "boundary_before": 0.053994039561990705,
+        "boundary_after": 0.0002589502372509329
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_14.wav",
+        "offset_ms": 51.125,
+        "boundary_before": 0.024409656127016007,
+        "boundary_after": 0.00042396374479522107
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_15.wav",
+        "offset_ms": 58.604166666666664,
+        "boundary_before": 0.029557814432414217,
+        "boundary_after": 0.00016434218771772778
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_16.wav",
+        "offset_ms": 19.1875,
+        "boundary_before": 0.029706632572586256,
+        "boundary_after": 0.0006523913063486312
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_17.wav",
+        "offset_ms": 95.10416666666667,
+        "boundary_before": 0.0023688010705963172,
+        "boundary_after": 0.0001856311807341986
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_18.wav",
+        "offset_ms": 28.041666666666668,
+        "boundary_before": 0.013426416505818715,
+        "boundary_after": 0.0003244063053202713
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_19.wav",
+        "offset_ms": 18.125,
+        "boundary_before": 0.02625806622097441,
+        "boundary_after": 0.0001220703125
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_2.wav",
+        "offset_ms": 87.5,
+        "boundary_before": 0.026450361533344256,
+        "boundary_after": 0.00036874529948713905
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_20.wav",
+        "offset_ms": 10.083333333333334,
+        "boundary_before": 0.01995217226034582,
+        "boundary_after": 0.0005790303332827843
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_21.wav",
+        "offset_ms": 12.291666666666666,
+        "boundary_before": 0.010073251137149328,
+        "boundary_after": 0.0004920811613951751
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_22.wav",
+        "offset_ms": 28.645833333333332,
+        "boundary_before": 0.04624294285158115,
+        "boundary_after": 0.0006179338602086361
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_23.wav",
+        "offset_ms": 95.25,
+        "boundary_before": 0.016390780694547545,
+        "boundary_after": 8.631674575031098e-05
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_24.wav",
+        "offset_ms": 19.041666666666668,
+        "boundary_before": 0.0961548062709869,
+        "boundary_after": 0.0006103515625
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_25.wav",
+        "offset_ms": 52.0625,
+        "boundary_before": 0.03576505221503595,
+        "boundary_after": 0.0004369452228783067
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_26.wav",
+        "offset_ms": 21.479166666666668,
+        "boundary_before": 0.01895691919205232,
+        "boundary_after": 0.0003021086101260884
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_27.wav",
+        "offset_ms": 82.70833333333333,
+        "boundary_before": 0.04635146960080879,
+        "boundary_after": 0.000401396070494565
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_28.wav",
+        "offset_ms": 19.854166666666668,
+        "boundary_before": 0.10456430762786892,
+        "boundary_after": 0.000711786119976233
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_29.wav",
+        "offset_ms": 50.3125,
+        "boundary_before": 0.02387375917505721,
+        "boundary_after": 0.0006179338602086361
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_3.wav",
+        "offset_ms": 51.958333333333336,
+        "boundary_before": 0.016851230764859813,
+        "boundary_after": 0.000928155903670993
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_30.wav",
+        "offset_ms": 21.541666666666668,
+        "boundary_before": 0.04314016699141973,
+        "boundary_after": 0.0008200090846279543
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_31.wav",
+        "offset_ms": 16.354166666666668,
+        "boundary_before": 0.01873324460173897,
+        "boundary_after": 0.000677600198705277
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_32.wav",
+        "offset_ms": 91.91666666666667,
+        "boundary_before": 0.03965797732358675,
+        "boundary_after": 0.00012582719804741396
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_33.wav",
+        "offset_ms": 30.916666666666668,
+        "boundary_before": 0.027954001613921347,
+        "boundary_after": 0.0001856311807341986
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_34.wav",
+        "offset_ms": 78.89583333333333,
+        "boundary_before": 0.058607902407165964,
+        "boundary_after": 0.0005196956288429688
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_35.wav",
+        "offset_ms": 70.58333333333333,
+        "boundary_before": 0.013694097986243887,
+        "boundary_after": 0.000152587890625
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_36.wav",
+        "offset_ms": 48.791666666666664,
+        "boundary_before": 0.04193365097930372,
+        "boundary_after": 0.00027634842340507255
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_37.wav",
+        "offset_ms": 33.083333333333336,
+        "boundary_before": 0.022901546392170312,
+        "boundary_after": 0.0006573687508709111
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_38.wav",
+        "offset_ms": 18.3125,
+        "boundary_before": 0.06952872807504681,
+        "boundary_after": 0.0003411968959808029
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_39.wav",
+        "offset_ms": 63.770833333333336,
+        "boundary_before": 0.030734170961502702,
+        "boundary_after": 0.000401396070494565
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_4.wav",
+        "offset_ms": 57.5625,
+        "boundary_before": 0.04005288839047846,
+        "boundary_after": 0.000874423143426172
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_40.wav",
+        "offset_ms": 6.416666666666667,
+        "boundary_before": 0.017979852729237723,
+        "boundary_after": 0.0003021086101260884
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_41.wav",
+        "offset_ms": 12.979166666666666,
+        "boundary_before": 0.020291321056981556,
+        "boundary_after": 0.0005329665892508844
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_42.wav",
+        "offset_ms": 87.0,
+        "boundary_before": 0.016691971483397745,
+        "boundary_after": 0.0006224389054678692
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_43.wav",
+        "offset_ms": 25.3125,
+        "boundary_before": 0.005825980709877189,
+        "boundary_after": 0.0004369452228783067
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_44.wav",
+        "offset_ms": 50.479166666666664,
+        "boundary_before": 0.028092901801564183,
+        "boundary_after": 0.001132855907792394
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_45.wav",
+        "offset_ms": 30.416666666666668,
+        "boundary_before": 0.005462731728341523,
+        "boundary_after": 0.0005051558031386367
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_46.wav",
+        "offset_ms": 25.1875,
+        "boundary_before": 0.020534860847936074,
+        "boundary_after": 0.00034526698300124393
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_47.wav",
+        "offset_ms": 97.8125,
+        "boundary_before": 0.007938618727565572,
+        "boundary_after": 0.00012947511862546645
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_5.wav",
+        "offset_ms": 34.416666666666664,
+        "boundary_before": 0.016150056891592105,
+        "boundary_after": 0.0006601961563959942
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_6.wav",
+        "offset_ms": 14.229166666666666,
+        "boundary_before": 0.05267182808802939,
+        "boundary_after": 0.0005501634636633284
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_7.wav",
+        "offset_ms": 49.166666666666664,
+        "boundary_before": 0.06108052665505023,
+        "boundary_after": 6.823937919616058e-05
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_8.wav",
+        "offset_ms": 61.5,
+        "boundary_before": 0.03553698265847689,
+        "boundary_after": 0.000457763671875
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_9.wav",
+        "offset_ms": 35.604166666666664,
+        "boundary_before": 0.011274582839700396,
+        "boundary_after": 0.0004930265631531833
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz.wav",
+        "offset_ms": 31.083333333333332,
+        "boundary_before": 0.01151418961387371,
+        "boundary_after": 9.1552734375e-05
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_2.wav",
+        "offset_ms": 11.104166666666666,
+        "boundary_before": 0.0077544079097019636,
+        "boundary_after": 0.0005830375114301391
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz.wav",
+        "offset_ms": 49.770833333333336,
+        "boundary_before": 0.02607569458174447,
+        "boundary_after": 0.000274658203125
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_10.wav",
+        "offset_ms": 0.9791666666666666,
+        "boundary_before": 0.01212166500927509,
+        "boundary_after": 0.0004071552753944804
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_11.wav",
+        "offset_ms": 32.833333333333336,
+        "boundary_before": 0.005212166488278508,
+        "boundary_after": 0.00012582719804741396
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_12.wav",
+        "offset_ms": 11.666666666666666,
+        "boundary_before": 0.02917762966125725,
+        "boundary_after": 9.650505554713072e-05
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_13.wav",
+        "offset_ms": 22.583333333333332,
+        "boundary_before": 0.015391815158893254,
+        "boundary_after": 0.0002813581682523464
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_14.wav",
+        "offset_ms": 89.97916666666667,
+        "boundary_before": 0.030312313221818106,
+        "boundary_after": 0.000152587890625
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_15.wav",
+        "offset_ms": 31.083333333333332,
+        "boundary_before": 0.01151418961387371,
+        "boundary_after": 9.1552734375e-05
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_16.wav",
+        "offset_ms": 20.520833333333332,
+        "boundary_before": 0.01886988500104693,
+        "boundary_after": 0.00026074230179802034
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_17.wav",
+        "offset_ms": 53.458333333333336,
+        "boundary_before": 0.02439851265662714,
+        "boundary_after": 0.00030517578125
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_18.wav",
+        "offset_ms": 31.083333333333332,
+        "boundary_before": 0.01151418961387371,
+        "boundary_after": 9.1552734375e-05
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_19.wav",
+        "offset_ms": 31.083333333333332,
+        "boundary_before": 0.01151418961387371,
+        "boundary_after": 9.1552734375e-05
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_2.wav",
+        "offset_ms": 65.25,
+        "boundary_before": 0.023260080838772266,
+        "boundary_after": 0.00042396374479522107
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_20.wav",
+        "offset_ms": 99.66666666666667,
+        "boundary_before": 0.014054694923708505,
+        "boundary_after": 0.00017263349150062197
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_21.wav",
+        "offset_ms": 39.1875,
+        "boundary_before": 0.05613181526768924,
+        "boundary_after": 0.00031419769717367556
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_22.wav",
+        "offset_ms": 18.979166666666668,
+        "boundary_before": 0.024361668633514442,
+        "boundary_after": 0.0003558930599881165
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_23.wav",
+        "offset_ms": 1.5833333333333333,
+        "boundary_before": 0.03337547505590688,
+        "boundary_after": 0.0003823841579022726
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_24.wav",
+        "offset_ms": 47.3125,
+        "boundary_before": 0.02673139521091345,
+        "boundary_after": 0.0002813581682523464
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_25.wav",
+        "offset_ms": 11.916666666666666,
+        "boundary_before": 0.020508175801283498,
+        "boundary_after": 0.00016434218771772778
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_26.wav",
+        "offset_ms": 81.22916666666667,
+        "boundary_before": 0.005205014283896276,
+        "boundary_after": 0.00012582719804741396
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_27.wav",
+        "offset_ms": 28.125,
+        "boundary_before": 0.02534982263857589,
+        "boundary_after": 0.00028790225622731333
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_28.wav",
+        "offset_ms": 63.416666666666664,
+        "boundary_before": 0.0173632415153126,
+        "boundary_after": 0.0004105720229209506
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_29.wav",
+        "offset_ms": 98.89583333333333,
+        "boundary_before": 0.019752512755378395,
+        "boundary_after": 0.000152587890625
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_3.wav",
+        "offset_ms": 31.083333333333332,
+        "boundary_before": 0.01151418961387371,
+        "boundary_after": 9.1552734375e-05
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_30.wav",
+        "offset_ms": 71.77083333333333,
+        "boundary_before": 0.009233168786237565,
+        "boundary_after": 0.000152587890625
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_31.wav",
+        "offset_ms": 18.666666666666668,
+        "boundary_before": 0.001083696344272748,
+        "boundary_after": 0.00034795392611668027
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_32.wav",
+        "offset_ms": 7.416666666666667,
+        "boundary_before": 0.010154102171689283,
+        "boundary_after": 0.00016434218771772778
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_33.wav",
+        "offset_ms": 80.0625,
+        "boundary_before": 0.015680334339190118,
+        "boundary_after": 0.0004369452228783067
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_34.wav",
+        "offset_ms": 82.52083333333333,
+        "boundary_before": 0.0208708554367976,
+        "boundary_after": 0.000390815688319876
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_35.wav",
+        "offset_ms": 58.145833333333336,
+        "boundary_before": 0.001591602149707678,
+        "boundary_after": 0.0005196956288429688
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_36.wav",
+        "offset_ms": 8.4375,
+        "boundary_before": 0.027298361709932318,
+        "boundary_after": 0.0001856311807341986
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_37.wav",
+        "offset_ms": 91.91666666666667,
+        "boundary_before": 0.022390607937675198,
+        "boundary_after": 0.0005033087921896558
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_38.wav",
+        "offset_ms": 79.91666666666667,
+        "boundary_before": 0.025828925036705093,
+        "boundary_after": 0.0005806365231457656
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_39.wav",
+        "offset_ms": 45.041666666666664,
+        "boundary_before": 0.021856040913010168,
+        "boundary_after": 0.00011003269273266568
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_4.wav",
+        "offset_ms": 84.33333333333333,
+        "boundary_before": 0.021128613306865034,
+        "boundary_after": 0.00032868437543545555
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_40.wav",
+        "offset_ms": 60.895833333333336,
+        "boundary_before": 0.01748846286852344,
+        "boundary_after": 0.0003712623614683972
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_41.wav",
+        "offset_ms": 31.083333333333332,
+        "boundary_before": 0.01151418961387371,
+        "boundary_after": 9.1552734375e-05
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_42.wav",
+        "offset_ms": 43.208333333333336,
+        "boundary_before": 0.05545709850277376,
+        "boundary_after": 0.00020471813758848173
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_43.wav",
+        "offset_ms": 96.35416666666667,
+        "boundary_before": 0.012138556113884175,
+        "boundary_after": 0.0002516543960948279
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_44.wav",
+        "offset_ms": 16.541666666666668,
+        "boundary_before": 0.02667969487247393,
+        "boundary_after": 4.315837287515549e-05
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_45.wav",
+        "offset_ms": 98.54166666666667,
+        "boundary_before": 0.026165544399008398,
+        "boundary_after": 0.0003411968959808029
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_46.wav",
+        "offset_ms": 37.375,
+        "boundary_before": 0.006916457478010261,
+        "boundary_after": 0.0006601961563959942
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_47.wav",
+        "offset_ms": 53.9375,
+        "boundary_before": 0.008030821146814433,
+        "boundary_after": 0.0005329665892508844
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_48.wav",
+        "offset_ms": 44.333333333333336,
+        "boundary_before": 0.0146341890338337,
+        "boundary_after": 0.0001856311807341986
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_49.wav",
+        "offset_ms": 35.708333333333336,
+        "boundary_before": 0.01888345273960179,
+        "boundary_after": 0.0001220703125
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_5.wav",
+        "offset_ms": 1.25,
+        "boundary_before": 0.0076353126460679465,
+        "boundary_after": 0.0004150839388652174
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_50.wav",
+        "offset_ms": 1.0625,
+        "boundary_before": 0.004079779044694434,
+        "boundary_after": 0.00034795392611668027
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_51.wav",
+        "offset_ms": 87.39583333333333,
+        "boundary_before": 0.01187451474553519,
+        "boundary_after": 0.0003558930599881165
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_52.wav",
+        "offset_ms": 82.29166666666667,
+        "boundary_before": 0.013456833260772523,
+        "boundary_after": 0.0006601961563959942
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_53.wav",
+        "offset_ms": 40.458333333333336,
+        "boundary_before": 0.012768935422162538,
+        "boundary_after": 0.0002516543960948279
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_54.wav",
+        "offset_ms": 92.45833333333333,
+        "boundary_before": 0.012620153226198041,
+        "boundary_after": 0.0001556097263669673
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_55.wav",
+        "offset_ms": 31.083333333333332,
+        "boundary_before": 0.01151418961387371,
+        "boundary_after": 9.1552734375e-05
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_56.wav",
+        "offset_ms": 42.104166666666664,
+        "boundary_before": 0.016456220230629055,
+        "boundary_after": 0.0003860202221885229
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_57.wav",
+        "offset_ms": 79.3125,
+        "boundary_before": 0.013820689783289066,
+        "boundary_after": 0.0004587797967032748
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_58.wav",
+        "offset_ms": 56.416666666666664,
+        "boundary_before": 0.01481992164221086,
+        "boundary_after": 0.000152587890625
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_59.wav",
+        "offset_ms": 74.14583333333333,
+        "boundary_before": 0.007517985395587315,
+        "boundary_after": 0.00030517578125
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_6.wav",
+        "offset_ms": 57.770833333333336,
+        "boundary_before": 0.04210458174409204,
+        "boundary_after": 0.0004892339948083923
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_60.wav",
+        "offset_ms": 31.083333333333332,
+        "boundary_before": 0.01151418961387371,
+        "boundary_after": 9.1552734375e-05
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_61.wav",
+        "offset_ms": 21.958333333333332,
+        "boundary_before": 0.020089214283195538,
+        "boundary_after": 8.631674575031098e-05
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_62.wav",
+        "offset_ms": 41.6875,
+        "boundary_before": 0.043074272371595855,
+        "boundary_after": 0.00021579186437577745
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_63.wav",
+        "offset_ms": 15.458333333333334,
+        "boundary_before": 0.013221122168122868,
+        "boundary_after": 0.00047767565437312404
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_64.wav",
+        "offset_ms": 73.10416666666667,
+        "boundary_before": 0.021410120175642172,
+        "boundary_after": 0.00024604058069758756
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_65.wav",
+        "offset_ms": 11.875,
+        "boundary_before": 0.02456071675357502,
+        "boundary_after": 0.00017794652999405825
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_66.wav",
+        "offset_ms": 15.041666666666666,
+        "boundary_before": 0.033511872092564385,
+        "boundary_after": 0.00020471813758848173
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_67.wav",
+        "offset_ms": 71.08333333333333,
+        "boundary_before": 0.012441481765206491,
+        "boundary_after": 0.0002813581682523464
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_68.wav",
+        "offset_ms": 31.083333333333332,
+        "boundary_before": 0.01151418961387371,
+        "boundary_after": 9.1552734375e-05
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_69.wav",
+        "offset_ms": 6.770833333333333,
+        "boundary_before": 0.015478791195314723,
+        "boundary_after": 0.0002221713223047033
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_7.wav",
+        "offset_ms": 97.70833333333333,
+        "boundary_before": 0.01706524850206146,
+        "boundary_after": 0.00030056328740832837
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_70.wav",
+        "offset_ms": 95.08333333333333,
+        "boundary_before": 0.008608175221804012,
+        "boundary_after": 0.0003558930599881165
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_8.wav",
+        "offset_ms": 53.979166666666664,
+        "boundary_before": 0.01637346989275064,
+        "boundary_after": 9.650505554713072e-05
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_9.wav",
+        "offset_ms": 75.20833333333333,
+        "boundary_before": 0.015409715015200916,
+        "boundary_after": 0.0004315837287515549
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz.wav",
+        "offset_ms": 51.125,
+        "boundary_before": 0.06527602242556986,
+        "boundary_after": 0.0005459150335692846
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_10.wav",
+        "offset_ms": 21.958333333333332,
+        "boundary_before": 0.04833275328759471,
+        "boundary_after": 0.0009736972737758677
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_100.wav",
+        "offset_ms": 47.291666666666664,
+        "boundary_before": 0.006528550959231104,
+        "boundary_after": 0.00020471813758848173
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_101.wav",
+        "offset_ms": 29.916666666666668,
+        "boundary_before": 0.024464155305314966,
+        "boundary_after": 0.0005214846035960407
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_102.wav",
+        "offset_ms": 79.0,
+        "boundary_before": 0.02272674593125294,
+        "boundary_after": 0.00013647875839232116
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_103.wav",
+        "offset_ms": 69.5,
+        "boundary_before": 0.05930111987986773,
+        "boundary_after": 0.0004920811613951751
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_104.wav",
+        "offset_ms": 56.625,
+        "boundary_before": 0.009750593060405153,
+        "boundary_after": 0.0005526968468101451
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_105.wav",
+        "offset_ms": 78.04166666666667,
+        "boundary_before": 0.0047966022227510985,
+        "boundary_after": 0.0003823841579022726
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_106.wav",
+        "offset_ms": 46.895833333333336,
+        "boundary_before": 0.022118360829870773,
+        "boundary_after": 0.000195407844159938
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_107.wav",
+        "offset_ms": 40.125,
+        "boundary_before": 0.01031498655049755,
+        "boundary_after": 0.00024604058069758756
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_108.wav",
+        "offset_ms": 78.875,
+        "boundary_before": 0.020051720954460967,
+        "boundary_after": 0.0007780486318348366
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_109.wav",
+        "offset_ms": 94.72916666666667,
+        "boundary_before": 0.011319347795933257,
+        "boundary_after": 0.0008211440458419012
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_11.wav",
+        "offset_ms": 67.125,
+        "boundary_before": 0.010528564453125,
+        "boundary_after": 0.0006959078522333605
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_12.wav",
+        "offset_ms": 22.979166666666668,
+        "boundary_before": 0.006948632063821258,
+        "boundary_after": 0.0007098207610847783
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_13.wav",
+        "offset_ms": 73.25,
+        "boundary_before": 0.004766998093204745,
+        "boundary_after": 0.0004825252777356536
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_14.wav",
+        "offset_ms": 72.5625,
+        "boundary_before": 0.07100648266158438,
+        "boundary_after": 4.315837287515549e-05
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_15.wav",
+        "offset_ms": 7.958333333333333,
+        "boundary_before": 0.0569559887504886,
+        "boundary_after": 0.0009266495636406846
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_16.wav",
+        "offset_ms": 78.22916666666667,
+        "boundary_before": 0.022756743356542337,
+        "boundary_after": 0.0005501634636633284
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_17.wav",
+        "offset_ms": 18.9375,
+        "boundary_before": 0.0467049873295973,
+        "boundary_after": 0.000540772862142009
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_18.wav",
+        "offset_ms": 41.875,
+        "boundary_before": 0.014267220724382778,
+        "boundary_after": 0.0009341569741829814
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_19.wav",
+        "offset_ms": 53.0,
+        "boundary_before": 0.023667557451672653,
+        "boundary_after": 0.000213623046875
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_2.wav",
+        "offset_ms": 47.604166666666664,
+        "boundary_before": 0.02014504605519978,
+        "boundary_after": 0.0006179338602086361
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_20.wav",
+        "offset_ms": 86.47916666666667,
+        "boundary_before": 0.035898129521025335,
+        "boundary_after": 0.00019301011109426145
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_21.wav",
+        "offset_ms": 35.229166666666664,
+        "boundary_before": 0.04849600373658066,
+        "boundary_after": 0.000152587890625
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_22.wav",
+        "offset_ms": 48.604166666666664,
+        "boundary_before": 0.019908784791781046,
+        "boundary_after": 0.00047767565437312404
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_23.wav",
+        "offset_ms": 42.1875,
+        "boundary_before": 0.040805916323811545,
+        "boundary_after": 9.650505554713072e-05
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_24.wav",
+        "offset_ms": 93.75,
+        "boundary_before": 0.009949900552477898,
+        "boundary_after": 0.00017794652999405825
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_25.wav",
+        "offset_ms": 50.166666666666664,
+        "boundary_before": 0.016148211447615066,
+        "boundary_after": 0.0007279577906418801
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_26.wav",
+        "offset_ms": 59.416666666666664,
+        "boundary_before": 0.005443432651734204,
+        "boundary_after": 0.0006291359902370698
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_27.wav",
+        "offset_ms": 74.22916666666667,
+        "boundary_before": 0.030873926570703574,
+        "boundary_after": 0.0003979005374269195
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_28.wav",
+        "offset_ms": 55.916666666666664,
+        "boundary_before": 0.014199367034431674,
+        "boundary_after": 0.00017263349150062197
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_29.wav",
+        "offset_ms": 88.0,
+        "boundary_before": 0.017631793216219382,
+        "boundary_after": 0.00042396374479522107
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_3.wav",
+        "offset_ms": 91.70833333333333,
+        "boundary_before": 0.02819972839402217,
+        "boundary_after": 0.0005830375114301391
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_30.wav",
+        "offset_ms": 93.08333333333333,
+        "boundary_before": 0.02664843430822438,
+        "boundary_after": 0.0003112194527339346
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_31.wav",
+        "offset_ms": 58.645833333333336,
+        "boundary_before": 0.02071792954910444,
+        "boundary_after": 0.0005115678288037174
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_32.wav",
+        "offset_ms": 12.5625,
+        "boundary_before": 0.002798646610866791,
+        "boundary_after": 0.0007381217420927627
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_33.wav",
+        "offset_ms": 32.645833333333336,
+        "boundary_before": 0.018068493902884737,
+        "boundary_after": 0.0007279577906418801
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_34.wav",
+        "offset_ms": 63.041666666666664,
+        "boundary_before": 0.016017077542936877,
+        "boundary_after": 0.001081545724284018
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_35.wav",
+        "offset_ms": 69.95833333333333,
+        "boundary_before": 0.012275389957352091,
+        "boundary_after": 0.00030056328740832837
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_36.wav",
+        "offset_ms": 17.354166666666668,
+        "boundary_before": 0.01070197120072103,
+        "boundary_after": 0.000244140625
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_37.wav",
+        "offset_ms": 82.75,
+        "boundary_before": 0.00839372103239445,
+        "boundary_after": 0.00032868437543545555
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_38.wav",
+        "offset_ms": 76.0,
+        "boundary_before": 0.011136700135439246,
+        "boundary_after": 0.0
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_39.wav",
+        "offset_ms": 88.3125,
+        "boundary_before": 0.04324832907106005,
+        "boundary_after": 8.631674575031098e-05
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_4.wav",
+        "offset_ms": 12.291666666666666,
+        "boundary_before": 0.01723321989309259,
+        "boundary_after": 0.00030669786441408966
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_40.wav",
+        "offset_ms": 55.895833333333336,
+        "boundary_before": 0.03190510263350861,
+        "boundary_after": 0.000518798828125
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_41.wav",
+        "offset_ms": 32.5625,
+        "boundary_before": 0.06594797793522951,
+        "boundary_after": 0.0006699981201202438
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_42.wav",
+        "offset_ms": 39.6875,
+        "boundary_before": 0.02024279518643399,
+        "boundary_after": 0.0005223767934760648
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_43.wav",
+        "offset_ms": 46.770833333333336,
+        "boundary_before": 0.016430619850495983,
+        "boundary_after": 0.00042724609375
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_44.wav",
+        "offset_ms": 78.45833333333333,
+        "boundary_before": 0.02929727236160374,
+        "boundary_after": 0.00016434218771772778
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_45.wav",
+        "offset_ms": 48.479166666666664,
+        "boundary_before": 0.04493624001409154,
+        "boundary_after": 0.00030517578125
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_46.wav",
+        "offset_ms": 75.16666666666667,
+        "boundary_before": 0.058285578306209215,
+        "boundary_after": 0.0001856311807341986
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_47.wav",
+        "offset_ms": 58.4375,
+        "boundary_before": 0.024037257150592684,
+        "boundary_after": 0.0005610588473770213
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_48.wav",
+        "offset_ms": 27.791666666666668,
+        "boundary_before": 0.07155472103051055,
+        "boundary_after": 0.0007124400347856904
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_49.wav",
+        "offset_ms": 18.291666666666668,
+        "boundary_before": 0.015250547090472638,
+        "boundary_after": 0.00026252213339363485
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_5.wav",
+        "offset_ms": 38.5,
+        "boundary_before": 0.005190231735746749,
+        "boundary_after": 0.0001856311807341986
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_50.wav",
+        "offset_ms": 40.5,
+        "boundary_before": 0.019518323435353212,
+        "boundary_after": 0.00026252213339363485
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_51.wav",
+        "offset_ms": 15.333333333333334,
+        "boundary_before": 0.02865607085946768,
+        "boundary_after": 0.00020471813758848173
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_52.wav",
+        "offset_ms": 42.729166666666664,
+        "boundary_before": 0.021582034702214443,
+        "boundary_after": 0.0002813581682523464
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_53.wav",
+        "offset_ms": 35.395833333333336,
+        "boundary_before": 0.024127132416649346,
+        "boundary_after": 0.00019301011109426145
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_54.wav",
+        "offset_ms": 6.9375,
+        "boundary_before": 0.011574050508139602,
+        "boundary_after": 0.0005179004745018658
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_55.wav",
+        "offset_ms": 85.3125,
+        "boundary_before": 0.027432247411821247,
+        "boundary_after": 0.00020471813758848173
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_56.wav",
+        "offset_ms": 33.0,
+        "boundary_before": 0.015879261017574708,
+        "boundary_after": 0.00021579186437577745
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_57.wav",
+        "offset_ms": 34.875,
+        "boundary_before": 0.018181921270468374,
+        "boundary_after": 0.0003860202221885229
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_58.wav",
+        "offset_ms": 86.4375,
+        "boundary_before": 0.038624139666620545,
+        "boundary_after": 0.00047474210162671036
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_59.wav",
+        "offset_ms": 7.708333333333333,
+        "boundary_before": 0.005299173357213926,
+        "boundary_after": 0.0003021086101260884
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_6.wav",
+        "offset_ms": 41.770833333333336,
+        "boundary_before": 0.0075340724895413755,
+        "boundary_after": 0.00046482990148095146
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_60.wav",
+        "offset_ms": 41.770833333333336,
+        "boundary_before": 0.024801649072736687,
+        "boundary_after": 0.00030517578125
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_61.wav",
+        "offset_ms": 82.16666666666667,
+        "boundary_before": 0.05891872725402856,
+        "boundary_after": 0.00036748030330787035
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_62.wav",
+        "offset_ms": 71.5625,
+        "boundary_before": 0.016232712610069415,
+        "boundary_after": 0.0006905339660024879
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_63.wav",
+        "offset_ms": 13.25,
+        "boundary_before": 0.06236814209356707,
+        "boundary_after": 0.00021579186437577745
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_64.wav",
+        "offset_ms": 89.33333333333333,
+        "boundary_before": 0.009903694677654585,
+        "boundary_after": 4.315837287515549e-05
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_65.wav",
+        "offset_ms": 18.520833333333332,
+        "boundary_before": 0.02554633008743233,
+        "boundary_after": 0.0008379840220792225
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_66.wav",
+        "offset_ms": 71.91666666666667,
+        "boundary_before": 0.016756929538824867,
+        "boundary_after": 0.0009266495636406846
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_67.wav",
+        "offset_ms": 58.354166666666664,
+        "boundary_before": 0.043198545413258994,
+        "boundary_after": 0.0007702288491286598
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_68.wav",
+        "offset_ms": 9.666666666666666,
+        "boundary_before": 0.01468812017957627,
+        "boundary_after": 0.0006437690157998348
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_69.wav",
+        "offset_ms": 51.0,
+        "boundary_before": 0.009459464729521179,
+        "boundary_after": 0.0005250442667872697
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_7.wav",
+        "offset_ms": 99.45833333333333,
+        "boundary_before": 0.0334477389782455,
+        "boundary_after": 0.000396728515625
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_70.wav",
+        "offset_ms": 47.229166666666664,
+        "boundary_before": 0.007725228189598018,
+        "boundary_after": 9.1552734375e-05
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_71.wav",
+        "offset_ms": 3.1458333333333335,
+        "boundary_before": 0.06295557429713097,
+        "boundary_after": 0.000920093593242269
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_72.wav",
+        "offset_ms": 81.89583333333333,
+        "boundary_before": 0.01836390033709722,
+        "boundary_after": 0.0008871119295500875
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_73.wav",
+        "offset_ms": 87.72916666666667,
+        "boundary_before": 0.025029251747522293,
+        "boundary_after": 0.000152587890625
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_74.wav",
+        "offset_ms": 28.6875,
+        "boundary_before": 0.012891464495054822,
+        "boundary_after": 0.00022006538546533137
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_75.wav",
+        "offset_ms": 21.25,
+        "boundary_before": 0.007920296374402589,
+        "boundary_after": 0.0003411968959808029
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_76.wav",
+        "offset_ms": 62.541666666666664,
+        "boundary_before": 0.06694937636520855,
+        "boundary_after": 0.0005079137261075817
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_77.wav",
+        "offset_ms": 68.04166666666667,
+        "boundary_before": 0.02484245203934123,
+        "boundary_after": 0.0005268150787851583
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_78.wav",
+        "offset_ms": 63.4375,
+        "boundary_before": 0.025622501164227044,
+        "boundary_after": 0.00028790225622731333
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_79.wav",
+        "offset_ms": 19.145833333333332,
+        "boundary_before": 0.010797962697028093,
+        "boundary_after": 0.0004283346205938171
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_8.wav",
+        "offset_ms": 22.854166666666668,
+        "boundary_before": 0.050308789847982774,
+        "boundary_after": 0.0008108722079825698
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_80.wav",
+        "offset_ms": 39.5625,
+        "boundary_before": 0.02299440278098497,
+        "boundary_after": 0.00056022826387591
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_81.wav",
+        "offset_ms": 12.375,
+        "boundary_before": 0.02559324262160346,
+        "boundary_after": 0.00034526698300124393
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_82.wav",
+        "offset_ms": 36.770833333333336,
+        "boundary_before": 0.01947215199176318,
+        "boundary_after": 0.00011003269273266568
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_83.wav",
+        "offset_ms": 90.60416666666667,
+        "boundary_before": 0.04316403703990893,
+        "boundary_after": 0.0004105720229209506
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_84.wav",
+        "offset_ms": 33.208333333333336,
+        "boundary_before": 0.009288630396078452,
+        "boundary_after": 0.0004536764144079134
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_85.wav",
+        "offset_ms": 14.333333333333334,
+        "boundary_before": 0.02273313777873618,
+        "boundary_after": 0.0004536764144079134
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_86.wav",
+        "offset_ms": 50.020833333333336,
+        "boundary_before": 0.013272059289916082,
+        "boundary_after": 0.0003244063053202713
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_87.wav",
+        "offset_ms": 21.6875,
+        "boundary_before": 0.04784954806388939,
+        "boundary_after": 0.00028951516664139215
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_88.wav",
+        "offset_ms": 57.604166666666664,
+        "boundary_before": 0.021009307961312288,
+        "boundary_after": 0.0003112194527339346
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_89.wav",
+        "offset_ms": 74.79166666666667,
+        "boundary_before": 0.022552676064599323,
+        "boundary_after": 0.0005433500309681658
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_9.wav",
+        "offset_ms": 9.395833333333334,
+        "boundary_before": 0.021136700207362503,
+        "boundary_after": 0.0003370776677608417
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_90.wav",
+        "offset_ms": 89.47916666666667,
+        "boundary_before": 0.03993530320079068,
+        "boundary_after": 0.0008615474983821475
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_91.wav",
+        "offset_ms": 64.4375,
+        "boundary_before": 0.024892954832857972,
+        "boundary_after": 0.0004892339948083923
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_92.wav",
+        "offset_ms": 28.8125,
+        "boundary_before": 0.01831975069791025,
+        "boundary_after": 0.00021579186437577745
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_93.wav",
+        "offset_ms": 19.333333333333332,
+        "boundary_before": 0.04929632779042884,
+        "boundary_after": 0.0002221713223047033
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_94.wav",
+        "offset_ms": 60.708333333333336,
+        "boundary_before": 0.027734569092192286,
+        "boundary_after": 0.0004920811613951751
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_95.wav",
+        "offset_ms": 43.604166666666664,
+        "boundary_before": 0.027371069339628618,
+        "boundary_after": 0.0007875664001809045
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_96.wav",
+        "offset_ms": 71.04166666666667,
+        "boundary_before": 0.05642967568515832,
+        "boundary_after": 0.00016434218771772778
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_97.wav",
+        "offset_ms": 42.770833333333336,
+        "boundary_before": 0.033639010169591727,
+        "boundary_after": 0.0004967901793243319
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_98.wav",
+        "offset_ms": 77.79166666666667,
+        "boundary_before": 0.01619365184199134,
+        "boundary_after": 0.0004766998093204745
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_99.wav",
+        "offset_ms": 45.729166666666664,
+        "boundary_before": 0.009034904113629103,
+        "boundary_after": 0.0008062649422377262
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz.wav",
+        "offset_ms": 28.645833333333332,
+        "boundary_before": 0.04624294285158115,
+        "boundary_after": 0.0006179338602086361
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz.wav",
+        "offset_ms": 7.354166666666667,
+        "boundary_before": 0.005722757930958927,
+        "boundary_after": 0.00011003269273266568
+      }
+    ]
+  },
+  "exterior_loop_seams": {
+    "assets_in_engine_ext": 50,
+    "processed": 23,
+    "skipped_below_threshold": 27,
+    "threshold": 0.03,
+    "crossfade_ms": 20,
+    "rotation_search_window_ms": 100,
+    "all_project_references_looping": true,
+    "median_before": 0.0403068357561729,
+    "median_after": 0.000457763671875,
+    "p95_before": 0.06749398969674293,
+    "p95_after": 0.0007336923388776433,
+    "max_before": 0.0927890011632321,
+    "max_after": 0.000874423143426172,
+    "processed_assets": [
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzz_2.wav",
+        "uses": 2,
+        "boundary_before": 0.0927890011632321,
+        "boundary_after_crossfade_before_rotate": 0.007721007576808663,
+        "boundary_after": 0.00034795392611668027,
+        "rotation_ms": 37.520833333333336,
+        "length_before_s": 1.0063125,
+        "length_after_s": 0.9863125,
+        "sha256": "9b41e34547cfade3f9cc5d1ecea000404e048836165ad5b470735047a7cf2e9b"
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz.wav",
+        "uses": 2,
+        "boundary_before": 0.03846244068761052,
+        "boundary_after_crossfade_before_rotate": 0.023658505179827035,
+        "boundary_after": 0.0007336923388776433,
+        "rotation_ms": 97.27083333333333,
+        "length_before_s": 3.2901666666666665,
+        "length_after_s": 3.270166666666667,
+        "sha256": "cedce7c4a5236a519a42405bad915d11cfb9d20a7e695b3e5cc50e172c6df230"
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_10.wav",
+        "uses": 2,
+        "boundary_before": 0.05834726304959086,
+        "boundary_after_crossfade_before_rotate": 0.03427125382189596,
+        "boundary_after": 0.0005830375114301391,
+        "rotation_ms": 45.229166666666664,
+        "length_before_s": 3.677604166666667,
+        "length_after_s": 3.6576041666666668,
+        "sha256": "a4980b26e074d16b1ac6d4b76956fb88f3a06d66a046a2903aa621bf813d6a6a"
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_17.wav",
+        "uses": 2,
+        "boundary_before": 0.035104421983501645,
+        "boundary_after_crossfade_before_rotate": 0.01356883044981158,
+        "boundary_after": 0.000457763671875,
+        "rotation_ms": 20.208333333333332,
+        "length_before_s": 3.5856458333333334,
+        "length_after_s": 3.5656458333333334,
+        "sha256": "09c648459fa7478a7bc228f25b94c18652b3cc347f8846946432eda14200fd79"
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_2.wav",
+        "uses": 2,
+        "boundary_before": 0.04036834273725699,
+        "boundary_after_crossfade_before_rotate": 0.020981362076119947,
+        "boundary_after": 6.103515625e-05,
+        "rotation_ms": 86.85416666666667,
+        "length_before_s": 3.29425,
+        "length_after_s": 3.27425,
+        "sha256": "afa061a939d86f56b2b3f434295d3444e617e1ab638b0b1acbb6febfd183dcfd"
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_7.wav",
+        "uses": 2,
+        "boundary_before": 0.0317480512400178,
+        "boundary_after_crossfade_before_rotate": 0.026621003098309018,
+        "boundary_after": 0.00012582719804741396,
+        "rotation_ms": 39.604166666666664,
+        "length_before_s": 3.293083333333333,
+        "length_after_s": 3.273083333333333,
+        "sha256": "6be2bbe394a6b4e4792c7acd598c56f0deac98e0b7fe1d4312bc2ad6885c5043"
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_8.wav",
+        "uses": 2,
+        "boundary_before": 0.0403068357561729,
+        "boundary_after_crossfade_before_rotate": 0.04558395638038629,
+        "boundary_after": 0.000335693359375,
+        "rotation_ms": 51.375,
+        "length_before_s": 3.5305,
+        "length_after_s": 3.5105,
+        "sha256": "541a01a8d6f0a6e22198e89b04f6d3960b4e1df0ab49913014cd2e614ca72734"
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_11.wav",
+        "uses": 2,
+        "boundary_before": 0.04105163310600298,
+        "boundary_after_crossfade_before_rotate": 0.03553698265847689,
+        "boundary_after": 0.000457763671875,
+        "rotation_ms": 61.5,
+        "length_before_s": 4.67025,
+        "length_after_s": 4.65025,
+        "sha256": "b5a3dba3b3823f6ded756ea71ea6d7b873e6e5182caec52ecda34cebeb75f38c"
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_12.wav",
+        "uses": 2,
+        "boundary_before": 0.030735080023408967,
+        "boundary_after_crossfade_before_rotate": 0.03965797732358675,
+        "boundary_after": 0.00012582719804741396,
+        "rotation_ms": 91.91666666666667,
+        "length_before_s": 3.445,
+        "length_after_s": 3.425,
+        "sha256": "7aa346d477a65910cab921939dc7d9c6f1e7132f083aa341299723a15dfd35b6"
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_13.wav",
+        "uses": 2,
+        "boundary_before": 0.0347159952964473,
+        "boundary_after_crossfade_before_rotate": 0.06108052665505023,
+        "boundary_after": 6.823937919616058e-05,
+        "rotation_ms": 49.166666666666664,
+        "length_before_s": 3.0969583333333333,
+        "length_after_s": 3.0769583333333332,
+        "sha256": "6d27396936df97dbacc8c621da1983fed11e4855e01c8826e7938b14d2825078"
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_14.wav",
+        "uses": 2,
+        "boundary_before": 0.030301388788421188,
+        "boundary_after_crossfade_before_rotate": 0.05267182808802939,
+        "boundary_after": 0.0005501634636633284,
+        "rotation_ms": 14.229166666666666,
+        "length_before_s": 3.430833333333333,
+        "length_after_s": 3.410833333333333,
+        "sha256": "a9a16b8127a7355e9df8403054487b72d29b52cb333c0f9ffdf4fee5866671c3"
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_2.wav",
+        "uses": 2,
+        "boundary_before": 0.08364810268420243,
+        "boundary_after_crossfade_before_rotate": 0.016691971483397745,
+        "boundary_after": 0.0006224389054678692,
+        "rotation_ms": 87.0,
+        "length_before_s": 3.421625,
+        "length_after_s": 3.401625,
+        "sha256": "aa1a2cc1746693fa9e7d0cb38d0173226322c9cf9cc6b073537eea86d4e81824"
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_3.wav",
+        "uses": 2,
+        "boundary_before": 0.049758066534590875,
+        "boundary_after_crossfade_before_rotate": 0.04193365097930372,
+        "boundary_after": 0.00027634842340507255,
+        "rotation_ms": 48.791666666666664,
+        "length_before_s": 3.3325,
+        "length_after_s": 3.3125,
+        "sha256": "d71b0b342218f5e7e26afbd18344ed0d145c868617e4bdeb652fce4678225f10"
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_5.wav",
+        "uses": 2,
+        "boundary_before": 0.06749398969674293,
+        "boundary_after_crossfade_before_rotate": 0.058607902407165964,
+        "boundary_after": 0.0005196956288429688,
+        "rotation_ms": 78.89583333333333,
+        "length_before_s": 3.2101041666666665,
+        "length_after_s": 3.1901041666666665,
+        "sha256": "e8d895c85b385e54b8cf63950c95dd8a476456748dbb3ca6c3a02e3b15f63141"
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_8.wav",
+        "uses": 2,
+        "boundary_before": 0.053207202732702394,
+        "boundary_after_crossfade_before_rotate": 0.030734170961502702,
+        "boundary_after": 0.000401396070494565,
+        "rotation_ms": 63.770833333333336,
+        "length_before_s": 3.349666666666667,
+        "length_after_s": 3.3296666666666668,
+        "sha256": "a9d0a0d958202d0d7ee4654729922381b352787aeb31a4a75e7091112fb9a8c8"
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_9.wav",
+        "uses": 2,
+        "boundary_before": 0.031104838464414378,
+        "boundary_after_crossfade_before_rotate": 0.02387375917505721,
+        "boundary_after": 0.0006179338602086361,
+        "rotation_ms": 50.3125,
+        "length_before_s": 3.2020833333333334,
+        "length_after_s": 3.1820833333333334,
+        "sha256": "0fc7025951f109355759dc489584f67578a4ab27c4bf869d5c3c0d4213b22a6c"
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_10.wav",
+        "uses": 2,
+        "boundary_before": 0.04629436132628153,
+        "boundary_after_crossfade_before_rotate": 0.04314016699141973,
+        "boundary_after": 0.0008200090846279543,
+        "rotation_ms": 21.541666666666668,
+        "length_before_s": 3.78025,
+        "length_after_s": 3.76025,
+        "sha256": "16538707341a2b14f29487da514e08c21e517f4d669225629fe2ead82317a882"
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_12.wav",
+        "uses": 2,
+        "boundary_before": 0.05921486039082494,
+        "boundary_after_crossfade_before_rotate": 0.024409656127016007,
+        "boundary_after": 0.00042396374479522107,
+        "rotation_ms": 51.125,
+        "length_before_s": 3.8630833333333334,
+        "length_after_s": 3.8430833333333334,
+        "sha256": "e968fdf2caf4d9c822d42edc045cfae05e625c033dc85d95b4e90ce362103d88"
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_14.wav",
+        "uses": 2,
+        "boundary_before": 0.03251783635760219,
+        "boundary_after_crossfade_before_rotate": 0.029706632572586256,
+        "boundary_after": 0.0006523913063486312,
+        "rotation_ms": 19.1875,
+        "length_before_s": 3.00225,
+        "length_after_s": 2.98225,
+        "sha256": "836ebb2e717d25ef22942f2d0d56ce3b8910d82ad77272999aba64b09c20ab29"
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_3.wav",
+        "uses": 2,
+        "boundary_before": 0.03823454304117644,
+        "boundary_after_crossfade_before_rotate": 0.029557814432414217,
+        "boundary_after": 0.00016434218771772778,
+        "rotation_ms": 58.604166666666664,
+        "length_before_s": 3.2867083333333333,
+        "length_after_s": 3.2667083333333333,
+        "sha256": "d498fd4003f2d8604a59d6090c7154d1d9cf6069221929d6dcc81186eeee62ee"
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_4.wav",
+        "uses": 2,
+        "boundary_before": 0.037447257005171944,
+        "boundary_after_crossfade_before_rotate": 0.053994039561990705,
+        "boundary_after": 0.0002589502372509329,
+        "rotation_ms": 21.083333333333332,
+        "length_before_s": 3.156125,
+        "length_after_s": 3.136125,
+        "sha256": "4597217f6d8e3d64937c96702edf5027b867226d83fecdc02c3ab029814ae669"
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_5.wav",
+        "uses": 2,
+        "boundary_before": 0.056217031950406615,
+        "boundary_after_crossfade_before_rotate": 0.04005288839047846,
+        "boundary_after": 0.000874423143426172,
+        "rotation_ms": 57.5625,
+        "length_before_s": 3.7373125,
+        "length_after_s": 3.7173125,
+        "sha256": "43db7db9ef93c690c7f252b8da1bd9b8d03f6d4308abdddbd25bb7c6d3235e0a"
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_6.wav",
+        "uses": 2,
+        "boundary_before": 0.03126127814387927,
+        "boundary_after_crossfade_before_rotate": 0.0961548062709869,
+        "boundary_after": 0.0006103515625,
+        "rotation_ms": 19.041666666666668,
+        "length_before_s": 3.8159375,
+        "length_after_s": 3.7959375,
+        "sha256": "f2ddcbb814f41dd3247f697a50d3b609574175f5d5a2f2e7b043db04f0b7c693"
+      }
+    ],
+    "skipped_assets": [
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzz.wav",
+        "reason": "source seam below 0.03",
+        "boundary_before": 0.020121361938241503
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_11.wav",
+        "reason": "source seam below 0.03",
+        "boundary_before": 0.025402084845535015
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_12.wav",
+        "reason": "source seam below 0.03",
+        "boundary_before": 0.009247682235924898
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_13.wav",
+        "reason": "source seam below 0.03",
+        "boundary_before": 0.018341166008844254
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_14.wav",
+        "reason": "source seam below 0.03",
+        "boundary_before": 0.019274091552534848
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_15.wav",
+        "reason": "source seam below 0.03",
+        "boundary_before": 0.01057816033237704
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_16.wav",
+        "reason": "source seam below 0.03",
+        "boundary_before": 0.012672440392784288
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_3.wav",
+        "reason": "source seam below 0.03",
+        "boundary_before": 0.00671532355031804
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_4.wav",
+        "reason": "source seam below 0.03",
+        "boundary_before": 0.001654998396356964
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_5.wav",
+        "reason": "source seam below 0.03",
+        "boundary_before": 0.017096817773448826
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_6.wav",
+        "reason": "source seam below 0.03",
+        "boundary_before": 0.023308018809791064
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_9.wav",
+        "reason": "source seam below 0.03",
+        "boundary_before": 0.028068275999943854
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz.wav",
+        "reason": "source seam below 0.03",
+        "boundary_before": 0.02099256707669229
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_10.wav",
+        "reason": "source seam below 0.03",
+        "boundary_before": 0.013426416505818715
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_15.wav",
+        "reason": "source seam below 0.03",
+        "boundary_before": 0.016390780694547545
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_16.wav",
+        "reason": "source seam below 0.03",
+        "boundary_before": 0.010073251137149328
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_17.wav",
+        "reason": "source seam below 0.03",
+        "boundary_before": 0.012091163045605414
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_4.wav",
+        "reason": "source seam below 0.03",
+        "boundary_before": 0.01895691919205232
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_6.wav",
+        "reason": "source seam below 0.03",
+        "boundary_before": 0.02625806622097441
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_7.wav",
+        "reason": "source seam below 0.03",
+        "boundary_before": 0.006076754074627648
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz.wav",
+        "reason": "source seam below 0.03",
+        "boundary_before": 0.020534860847936074
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_11.wav",
+        "reason": "source seam below 0.03",
+        "boundary_before": 0.020291321056981556
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_13.wav",
+        "reason": "source seam below 0.03",
+        "boundary_before": 0.028092901801564183
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_2.wav",
+        "reason": "source seam below 0.03",
+        "boundary_before": 0.007938618727565572
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_7.wav",
+        "reason": "source seam below 0.03",
+        "boundary_before": 0.01873324460173897
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_8.wav",
+        "reason": "source seam below 0.03",
+        "boundary_before": 0.005462731728341523
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_9.wav",
+        "reason": "source seam below 0.03",
+        "boundary_before": 0.027954001613921347
+      }
+    ],
+    "rotated_assets": [
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzz_2.wav",
+        "offset_ms": 37.520833333333336,
+        "boundary_after": 0.00034795392611668027
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz.wav",
+        "offset_ms": 97.27083333333333,
+        "boundary_after": 0.0007336923388776433
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_10.wav",
+        "offset_ms": 45.229166666666664,
+        "boundary_after": 0.0005830375114301391
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_17.wav",
+        "offset_ms": 20.208333333333332,
+        "boundary_after": 0.000457763671875
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_2.wav",
+        "offset_ms": 86.85416666666667,
+        "boundary_after": 6.103515625e-05
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_7.wav",
+        "offset_ms": 39.604166666666664,
+        "boundary_after": 0.00012582719804741396
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_8.wav",
+        "offset_ms": 51.375,
+        "boundary_after": 0.000335693359375
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_11.wav",
+        "offset_ms": 61.5,
+        "boundary_after": 0.000457763671875
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_12.wav",
+        "offset_ms": 91.91666666666667,
+        "boundary_after": 0.00012582719804741396
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_13.wav",
+        "offset_ms": 49.166666666666664,
+        "boundary_after": 6.823937919616058e-05
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_14.wav",
+        "offset_ms": 14.229166666666666,
+        "boundary_after": 0.0005501634636633284
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_2.wav",
+        "offset_ms": 87.0,
+        "boundary_after": 0.0006224389054678692
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_3.wav",
+        "offset_ms": 48.791666666666664,
+        "boundary_after": 0.00027634842340507255
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_5.wav",
+        "offset_ms": 78.89583333333333,
+        "boundary_after": 0.0005196956288429688
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_8.wav",
+        "offset_ms": 63.770833333333336,
+        "boundary_after": 0.000401396070494565
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_9.wav",
+        "offset_ms": 50.3125,
+        "boundary_after": 0.0006179338602086361
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_10.wav",
+        "offset_ms": 21.541666666666668,
+        "boundary_after": 0.0008200090846279543
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_12.wav",
+        "offset_ms": 51.125,
+        "boundary_after": 0.00042396374479522107
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_14.wav",
+        "offset_ms": 19.1875,
+        "boundary_after": 0.0006523913063486312
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_3.wav",
+        "offset_ms": 58.604166666666664,
+        "boundary_after": 0.00016434218771772778
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_4.wav",
+        "offset_ms": 21.083333333333332,
+        "boundary_after": 0.0002589502372509329
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_5.wav",
+        "offset_ms": 57.5625,
+        "boundary_after": 0.000874423143426172
+      },
+      {
+        "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_ext/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_6.wav",
+        "offset_ms": 19.041666666666668,
+        "boundary_after": 0.0006103515625
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+﻿V7.1 build completed.
+Started/completed: 2026-12-12 01:15:30 +08:00
+Source project: D:\Codex\2026-12-10\new-chat-10\work\sf25_audiofix_v6_6_project
+Preview: D:\Codex\2026-12-10\new-chat-10\work\SF25_Experience_audiofix_v7_1_preview.kspkg
+Preview SHA-256: A4E7B2368169F0EA662F33A4257C5F17C41F8F09F5402E095368448D7FF1EB0E
+ACECONV_BANK_VORBIS=0.8
+Transmission gate: PASS; curves=311; volume=161; max error dB=4.7395253943705E-08
+engine_int gate: PASS; samples=251; max 100-RPM step dB=1
+check-car: V6.6 32/5; V7.1 32/5; diff=0
+roundtrip: files=516; missing=0; extra=0; hash mismatches=0
+Payload changed: content\cars\us_ferrari_sf_25\sfx\master_bank.bank
+Installed: false
+Runtime auditioned: false
+V6.6 source/archive timestamps modified: false

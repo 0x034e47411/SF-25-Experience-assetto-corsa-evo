@@ -1,0 +1,25 @@
+﻿{
+    "result":  "PASS",
+    "package":  "work\\SF25_Experience_audiofix_v7_7_special_int_preview.kspkg",
+    "package_bytes":  619667019,
+    "package_sha256":  "3BF423EAF87927E0CB91B2C6A229B1CC6B8A0768D12AA8BBB645EA407DAF7CAA",
+    "files":  516,
+    "missing":  0,
+    "extra":  0,
+    "sha256_mismatches":  0,
+    "aceconv_vorbis":  "0.8",
+    "check_car":  {
+                      "baseline_exit_code":  2,
+                      "special_exit_code":  2,
+                      "baseline_diagnostics":  37,
+                      "special_errors":  32,
+                      "special_warnings":  5,
+                      "diagnostic_differences":  0
+                  },
+    "payload_changes_vs_v7_7":  [
+                                    "content\\cars\\us_ferrari_sf_25\\sfx\\master_bank.bank"
+                                ],
+    "strings_bank_unchanged":  true,
+    "installed":  false,
+    "runtime_auditioned":  false
+}

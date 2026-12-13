@@ -1,0 +1,37 @@
+{
+  "project": "C:\\Users\\zhuan\\Documents\\Codex\\2026-12-10\\new-chat-10\\work\\sf25_audiofix_v1_project",
+  "source_event": "transmission",
+  "transmission_master_volume_db": {
+    "before": 10.0,
+    "after": 4.0,
+    "delta_db": -6.0
+  },
+  "transmission_effect_chain": {
+    "chain_id": "{2e02d02c-70df-4377-9765-0b6a833f49c9}",
+    "before": [
+      "{51331218-ea3b-43a4-8d10-8aa6c5f71e16}"
+    ],
+    "after": [
+      "{6bc72298-2aad-4cab-a683-f819dbf5e511}",
+      "{5fcc2c94-9a6b-4d0f-aa97-3b3a00a723ac}",
+      "{51331218-ea3b-43a4-8d10-8aa6c5f71e16}"
+    ],
+    "new_eq_id": "{6bc72298-2aad-4cab-a683-f819dbf5e511}",
+    "new_spatialiser_id": "{5fcc2c94-9a6b-4d0f-aa97-3b3a00a723ac}",
+    "spatialiser_reference": "engine_ext settings",
+    "spatialiser_min_distance_m": 5,
+    "spatialiser_max_distance_m": 30,
+    "eq_high_gain_db": -3,
+    "eq_high_crossover_hz": 5000
+  },
+  "engine_int_mixer_input_volume_db": {
+    "before": 7.7269325,
+    "after": 4.7269325,
+    "delta_db": -3.0
+  },
+  "changed_event_files": [
+    "C:\\Users\\zhuan\\Documents\\Codex\\2026-12-10\\new-chat-10\\work\\sf25_audiofix_v1_project\\metadata\\Event\\{f1a4c148-e104-496d-ab2a-3fd4101b3372}.xml",
+    "C:\\Users\\zhuan\\Documents\\Codex\\2026-12-10\\new-chat-10\\work\\sf25_audiofix_v1_project\\metadata\\Event\\{fcb4f89f-996d-4946-b2b9-a81b26367090}.xml"
+  ],
+  "note": "This is a candidate mix change. Runtime attenuation and perceived idle loudness must be tested in-game."
+}

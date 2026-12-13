@@ -1,0 +1,31 @@
+﻿{
+    "high_layer_asset":  null,
+    "high_layer_instances":  [
+                                 {
+                                     "id":  "{8bd479a4-68d8-4df7-980d-79de649e5bef}",
+                                     "start":  14,
+                                     "length":  386,
+                                     "curve":  "{978d601e-69df-4e59-b221-690c0b5dfe99}"
+                                 },
+                                 {
+                                     "id":  "{60ea67d0-a36f-4ee1-b9ea-a822ac331683}",
+                                     "start":  0,
+                                     "length":  28,
+                                     "curve":  "{cdb01381-cfbd-4bdf-bc5b-0d2d9f4c9fb8}"
+                                 }
+                             ],
+    "high_layer_curves":  [
+                              "{978d601e-69df-4e59-b221-690c0b5dfe99}",
+                              "{cdb01381-cfbd-4bdf-bc5b-0d2d9f4c9fb8}"
+                          ],
+    "high_layer_offset_semitones":  -7,
+    "reference_outlier_effective_f0_hz":  163.52,
+    "main_layer_median_effective_f0_hz":  109.44,
+    "cone_angle_curve_count":  50,
+    "cone_angle_compensation_semitones":  1.67,
+    "other_ext_automation_unchanged":  true,
+    "source_audio_assets_changed":  false,
+    "INT_Turbo_Backfire_changed":  false,
+    "pitch_automation_minimum_semitones":  "-24",
+    "points_clamped_to_compiler_minimum":  8
+}

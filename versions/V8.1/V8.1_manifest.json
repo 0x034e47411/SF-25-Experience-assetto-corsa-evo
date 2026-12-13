@@ -1,0 +1,101 @@
+﻿{
+    "version":  "V8.1",
+    "base_version":  "V8",
+    "built_at_local":  "2026-12-12T21:31:55.540+08:00",
+    "source_v8_preview_sha256":  "D05228948AE03765468E89AB005EB101F0B9F5B47C8943644CAB4186578F810E",
+    "build_tool":  "C:\\Users\\zhuan\\AppData\\Local\\ACECM\\data\\bundle\\tools\\aceconv.exe",
+    "aceconv_bank_vorbis":  "0.8",
+    "transmission":  {
+                         "source_domain":  "0..270",
+                         "target_domain":  "90..300",
+                         "formula":  "new_x=90+old_x*(210/270)",
+                         "preset_minimum":  90,
+                         "preset_maximum":  300,
+                         "initial_old":  150,
+                         "initial_new":  206.6666667,
+                         "curves":  312,
+                         "volume_curves":  162,
+                         "pitch_curves":  150,
+                         "control_points":  27627,
+                         "source_curve_x_range":  "0..350",
+                         "full_range_loop_length":  270,
+                         "looping":  true,
+                         "compiled_gate":  "PASS"
+                     },
+    "int_smoothing":  {
+                          "curves_smoothed":  6,
+                          "curve_ids":  [
+                                            "{006a17ae-b299-433e-bd88-78a022aa0fe8}",
+                                            "{0a327f7b-a67a-4806-90d6-8e898054c7af}",
+                                            "{96001ff7-cb8c-437b-a290-1ca452892232}",
+                                            "{a6e5fb3b-c14e-49c0-8473-41a1ad268898}",
+                                            "{4e9c05f5-8587-4a74-90e5-cfd9b3398fa4}",
+                                            "{4fa9f646-0da8-43b9-9d2d-2d7cc2b142fe}"
+                                        ],
+                          "source_edge":  "3747.763..3748.827 RPM / -80..0 dB",
+                          "new_ramp":  "3698.295..3798.295 RPM",
+                          "points_db":  "-80,-67.5,-40,-12.5,0",
+                          "single_sound_edges_modified":  0,
+                          "compiled_gate":  "PASS"
+                      },
+    "gearbox":  {
+                    "mode":  "UNCONDITIONAL_FALLBACK",
+                    "gear_parameter":  "{2f4303f7-fe27-404b-857e-2da712ec9b3d}",
+                    "minimum":  1.5,
+                    "maximum":  2.5,
+                    "inverted":  true,
+                    "multisounds":  2,
+                    "sounds_each":  4,
+                    "parent_volume_db":  3,
+                    "three_gate_verification":  {
+                                                    "stock_gear_condition":  true,
+                                                    "stock_proxy_mapping":  false,
+                                                    "v8_proxy_mapping":  true,
+                                                    "compiled_gate":  false,
+                                                    "result":  "UNCONDITIONAL_FALLBACK"
+                                                },
+                    "compiled_gate":  "PASS"
+                },
+    "spatialiser":  {
+                        "transmission":  "AUTO",
+                        "gearbox":  "AUTO",
+                        "serialized_extentMode":  0,
+                        "compiled_gate":  "PASS"
+                    },
+    "payload":  {
+                    "files":  516,
+                    "bank_sha256":  "71C859818890AD2F20697FF709906BD095B6C7ED1A585E66B319F5F915AA9CB4",
+                    "strings_bank_sha256":  "23AA91E2DDB9838769E3E718281C0BB9D0A7C3DFAA3B71D536564247AB0269CC",
+                    "strings_bank_unchanged":  true
+                },
+    "check_car":  {
+                      "v8_exit":  2,
+                      "v8_1_exit":  2,
+                      "v8_diagnostic_lines":  37,
+                      "v8_1_diagnostic_lines":  37,
+                      "differences":  0,
+                      "result":  "PASS"
+                  },
+    "roundtrip":  {
+                      "files":  516,
+                      "missing":  0,
+                      "extra":  0,
+                      "sha256_mismatches":  0,
+                      "result":  "PASS"
+                  },
+    "compiled_bank":  {
+                          "bank_only_pack_decompile":  "PASS",
+                          "transmission_curves":  "PASS",
+                          "transmission_loop":  "PASS",
+                          "int_smoothing":  "PASS",
+                          "gearbox":  "UNCONDITIONAL_FALLBACK",
+                          "spatialiser":  "PASS"
+                      },
+    "package":  {
+                    "path":  "D:\\Codex\\2026-12-10\\new-chat-10\\work\\SF25_Experience_audiofix_v8_1_preview.kspkg",
+                    "bytes":  619661803,
+                    "sha256":  "7AE988093E33499ACCDA6609A7FDE686EE96363AEF374EB058E8B4975F1D69AB"
+                },
+    "installed":  false,
+    "runtime_auditioned":  false
+}

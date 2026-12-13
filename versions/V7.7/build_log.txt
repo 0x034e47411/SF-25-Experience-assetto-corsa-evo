@@ -1,0 +1,8 @@
+﻿V7.7 ARCHIVE BUILD LOG
+Date: 2026-12-12 | Base: V7.6
+Tool: ACECM bundled aceconv.exe | ACECONV_BANK_VORBIS=0.8
+Package: 619,666,699 bytes | SHA-256 8FE095C49D0CD56B55547844C0D0D002AA4C88E1D07647CFD7F840739DC472DE.
+FMOD: gearbox condition range 0..55 -> 0..5; 311 Transmission curves extended X=350 -> 400; original points preserved and coordinates <=300 unchanged.
+Roundtrip: 516 files; missing 0; extra 0; SHA-256 mismatches 0.
+check-car: 32 errors / 5 warnings; diagnostic diff from V7.6 = 0; exit code 2.
+Installed: false | Runtime auditioned: false

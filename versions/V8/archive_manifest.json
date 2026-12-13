@@ -1,0 +1,121 @@
+﻿{
+    "version":  "V8",
+    "base_version":  "V7.7",
+    "archive_path":  "D:\\SF-25 Experience\\versions\\V8",
+    "created_at_local":  "2026-12-12T16:47:01.354+08:00",
+    "base_preview_sha256":  "8FE095C49D0CD56B55547844C0D0D002AA4C88E1D07647CFD7F840739DC472DE",
+    "package_sha256":  "D05228948AE03765468E89AB005EB101F0B9F5B47C8943644CAB4186578F810E",
+    "files":  [
+                  {
+                      "file":  "bank_decompile.log",
+                      "bytes":  966,
+                      "sha256":  "62185A4D855F84BE73712981DA161D4E4AE9A9F7F09AF483490E4D20E423C295"
+                  },
+                  {
+                      "file":  "bank_only_pack.log",
+                      "bytes":  138,
+                      "sha256":  "203AF9FCAECD241FE3E6B4E707D2954046D33B97578D50A75786E63ECFD0E3EB"
+                  },
+                  {
+                      "file":  "build_log.txt",
+                      "bytes":  1028,
+                      "sha256":  "8410CAD956F07718975100D4151AE42C7FFF9B92718E56ED4718CF977E03BD3E"
+                  },
+                  {
+                      "file":  "build_sf25_audiofix_v8.ps1",
+                      "bytes":  40119,
+                      "sha256":  "27EEA0902FAED48E21895ED4833556B607FFFB8A9958110F25B91AEF5E0408EC"
+                  },
+                  {
+                      "file":  "check-car_baseline_v7_7.txt",
+                      "bytes":  8750,
+                      "sha256":  "A03B1F868847AD8908B54541FAFD9BB51F16E033A8F5A236B82226E95896FC18"
+                  },
+                  {
+                      "file":  "check-car_diff.txt",
+                      "bytes":  41,
+                      "sha256":  "497FF154A05F2836B0922226D98DE55E0E98A414D2FB9C813C78C5FFAB99CAB5"
+                  },
+                  {
+                      "file":  "check-car_v8.txt",
+                      "bytes":  8746,
+                      "sha256":  "00B8E18D86F5D7793C408E41B40A961D25B5AECAE4A4A8DADA20BFAFEEA0FB97"
+                  },
+                  {
+                      "file":  "compiled_metadata_diff.csv",
+                      "bytes":  163339,
+                      "sha256":  "E6E7AEE8EBC444529AA0D806D91C574FB180C83D1E6BD87463F9EDBF1A4D1291"
+                  },
+                  {
+                      "file":  "compiled_pcm_hashes.csv",
+                      "bytes":  158874,
+                      "sha256":  "FE6802DB64786CFA463E884173C4938EC1F2227B9CF6EFEC0840DA9E295152FD"
+                  },
+                  {
+                      "file":  "fmodbank_build.log",
+                      "bytes":  178,
+                      "sha256":  "B60ED769C1C67B32B007871D08D2B55BD25DC2254171713FAF6DD86CA5D27E76"
+                  },
+                  {
+                      "file":  "gearbox_bank_verification.log",
+                      "bytes":  3188,
+                      "sha256":  "2812BEBDF1D57D5BF5C37EE59AAD5A1FC5A5CE15250E01FDDF01B5B79489A9BF"
+                  },
+                  {
+                      "file":  "master_bank.bank",
+                      "bytes":  66254592,
+                      "sha256":  "775E6F4BE43CEFF60DC65C6E10F5D0B87EE47C8AF7EE8B930C43D086B8F146B6"
+                  },
+                  {
+                      "file":  "master_bank.strings.bank",
+                      "bytes":  4534,
+                      "sha256":  "23AA91E2DDB9838769E3E718281C0BB9D0A7C3DFAA3B71D536564247AB0269CC"
+                  },
+                  {
+                      "file":  "pack.log",
+                      "bytes":  188,
+                      "sha256":  "C86DB3C7EB7CD10BA297F68C2D6344DD70FD77BFA86B67AEF4D4EF38096D8B76"
+                  },
+                  {
+                      "file":  "payload_file_hashes.csv",
+                      "bytes":  77507,
+                      "sha256":  "9676BFE0AB9EAD1156F2578D904E1DBE261CCDF93250A338CDCFE5653534C07D"
+                  },
+                  {
+                      "file":  "roundtrip_report.json",
+                      "bytes":  352,
+                      "sha256":  "E50E919CCFD78E08B5FE55C0D7D1D0547B05F8B54F2D6DF3E3B041E78C1ACF0B"
+                  },
+                  {
+                      "file":  "SF25_Experience_audiofix_v8_preview.kspkg",
+                      "bytes":  619661515,
+                      "sha256":  "D05228948AE03765468E89AB005EB101F0B9F5B47C8943644CAB4186578F810E"
+                  },
+                  {
+                      "file":  "unpack.log",
+                      "bytes":  158,
+                      "sha256":  "580FB72E8370393891AB5EC69ECC4123102A88B8E3A9C954C39568F62C886DAE"
+                  },
+                  {
+                      "file":  "V8_gate_table_zh-TW.md",
+                      "bytes":  996,
+                      "sha256":  "3E3F09DDFC23C8E50F0BEB4901C69470F6D3BE7D57B7DF0914E741C529AE9E9F"
+                  },
+                  {
+                      "file":  "V8_manifest.json",
+                      "bytes":  4662,
+                      "sha256":  "333858841C0A566CA501ED352DADBF0E7755334B15362F062A73C89FCD0BFC8B"
+                  },
+                  {
+                      "file":  "V8_verified_report_zh-TW.md",
+                      "bytes":  1804,
+                      "sha256":  "13A19CD9D33C019433763492844C4BC5591C159CA6196B864F0245E443C31882"
+                  },
+                  {
+                      "file":  "verify_v8_gearbox_bank.py",
+                      "bytes":  7297,
+                      "sha256":  "C0178A8C3B0E3EE79C957125903176FFEB09F60376B37F65A3B80C949118F924"
+                  }
+              ],
+    "installed":  false
+}

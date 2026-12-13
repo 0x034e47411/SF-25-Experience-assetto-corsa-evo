@@ -1,0 +1,21 @@
+﻿{
+    "gear_up":  "{2eb71a9c-a5e7-4c60-ac44-39b2ddb5d4d3}",
+    "gear_dn":  "{e1114a56-0671-439c-8db1-255def67f71b}",
+    "conditions":  [
+                       "{48cb86d8-e022-462a-9f0a-dc6bd61ec843}",
+                       "{ce3a752f-4feb-4935-9fee-2d4c11a6009b}"
+                   ],
+    "parameter_proxy":  "{cfffc66a-5b6d-40d1-9049-bc7223d10971}",
+    "parameter":  "drivetrain_speed",
+    "minimum":  0,
+    "maximum":  55,
+    "spatialiser":  "{ac381696-5486-4755-984e-51c919b1dc6d}",
+    "shuffle":  2,
+    "weights":  [
+                    25,
+                    25,
+                    25,
+                    25
+                ],
+    "parent_gain_db":  3
+}

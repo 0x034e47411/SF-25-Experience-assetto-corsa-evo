@@ -1,0 +1,49 @@
+﻿{
+    "result":  "PASS",
+    "event_xml_files":  6,
+    "engine_ext":  {
+                       "event_id":  "{bb0e4d6d-b7f8-4cd6-bbe9-eb6ffe455c28}",
+                       "EventMixerMaster_volume":  "-80",
+                       "effect_chain":  [
+                                            "ThreeEQEffect",
+                                            "ParamEqEffect",
+                                            "ParamEqEffect",
+                                            "ThreeEQEffect",
+                                            "ThreeEQEffect",
+                                            "ThreeEQEffect",
+                                            "SpatialiserEffect",
+                                            "MixerBusFader",
+                                            "ChannelMixEffect"
+                                        ]
+                   },
+    "engine_int":  {
+                       "event_id":  "{fcb4f89f-996d-4946-b2b9-a81b26367090}",
+                       "master_volume":  "unchanged/default",
+                       "effect_chain":  [
+                                            "SpatialiserEffect",
+                                            "MixerBusFader",
+                                            "ChannelMixEffect"
+                                        ],
+                       "spatializer_id":  "{13e9c5c5-d3da-4d2c-9ee5-00ed1ebd9529}",
+                       "spatializer_parameters":  {
+                                                      "stereoPosition":  "0",
+                                                      "surroundPanDirection":  "0",
+                                                      "surroundPanExtent":  "360",
+                                                      "surroundPanRotation":  "0",
+                                                      "userLFELevel":  "-3",
+                                                      "stereoSeparation":  "60",
+                                                      "stereoAxis":  "0",
+                                                      "minimumDistance":  "5",
+                                                      "maximumDistance":  "30",
+                                                      "soundSize":  "2",
+                                                      "minimumExtent":  "40",
+                                                      "stereoToSurroundUserPanMode":  "1",
+                                                      "distanceRolloffType":  "3",
+                                                      "extentMode":  "1",
+                                                      "LFEUpmixEnabled":  "true",
+                                                      "overrideRange":  "false"
+                                                  },
+                       "parameters_match_transmission":  true
+                   },
+    "decompile_tool_exit_code":  0
+}

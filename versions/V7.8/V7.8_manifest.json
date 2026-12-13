@@ -1,0 +1,89 @@
+﻿{
+    "version":  "V7.8",
+    "base_version":  "V7.7",
+    "curve_reference":  "V6.6",
+    "built_at_local":  "2026-12-12T13:16:29.170+08:00",
+    "build_tool":  "C:\\Users\\zhuan\\AppData\\Local\\ACECM\\data\\bundle\\tools\\aceconv.exe",
+    "aceconv_bank_vorbis":  "0.8",
+    "base_preview_sha256":  "8FE095C49D0CD56B55547844C0D0D002AA4C88E1D07647CFD7F840739DC472DE",
+    "transmission":  {
+                         "preset_minimum":  0,
+                         "preset_maximum":  400,
+                         "initial_value":  150,
+                         "baseline_curves":  311,
+                         "volume_curves":  161,
+                         "pitch_curves":  150,
+                         "coordinate_transform":  "all V6.6 X +50, Y unchanged",
+                         "removed_v7_7_tail_points":  311,
+                         "mixer_input_db":  -0.3,
+                         "leak":  "50:-80 dB to 65:0 dB",
+                         "gain_samples":  112861,
+                         "gain_max_error_db":  9.4217966761789285E-12,
+                         "static_gate":  "PASS"
+                     },
+    "trigger_conditions":  {
+                               "backfire_old":  "3500..25000",
+                               "backfire_new":  "3550..25050",
+                               "rpms_preset":  "0..25000 unchanged",
+                               "gearbox":  "drivetrain_speed 0..5",
+                               "engine_int":  "unchanged"
+                           },
+    "gearbox":  {
+                    "source_event_sha256":  "847DAF8A1AE602D26FA3DED627E165AB5E444EE8957863DBB584A0FBBC8DC91D",
+                    "compiled_event_decompiled":  "PASS",
+                    "conditions":  "2 x drivetrain_speed 0..5",
+                    "multisounds":  2,
+                    "sounds_each":  4,
+                    "parent_volume_db":  3,
+                    "spatialiser_shuffle_preserved":  true
+                },
+    "preserved":  {
+                      "engine_ext_sha256":  "EB44B8239C191AE51264C9733973E41F962DD8741DFC6FBEDFE0086BED6A2ACB",
+                      "engine_int_sha256":  "CE21141CEC2119FB525A67F2ED49D02023328787768BCA2388E1148FA2AA7052",
+                      "source_assets_identical":  true,
+                      "metadata_changed":  [
+                                               "Event\\{6b65983c-fc2f-4bfa-ad3f-cec8e7125c0c}.xml",
+                                               "Event\\{f1a4c148-e104-496d-ab2a-3fd4101b3372}.xml",
+                                               "ParameterPreset\\{51f1fed2-bdf6-4367-8b5d-5b8d5d3b18eb}.xml"
+                                           ]
+                  },
+    "payload":  {
+                    "files":  516,
+                    "changed_vs_v7_7":  [
+                                            "content\\cars\\us_ferrari_sf_25\\sfx\\master_bank.bank"
+                                        ],
+                    "bank_sha256":  "D3C73DA9B0DBCF0F558838CD59F21D238E0ADB92EB39D1702E470AEDD894B11D",
+                    "strings_bank_sha256":  "23AA91E2DDB9838769E3E718281C0BB9D0A7C3DFAA3B71D536564247AB0269CC",
+                    "strings_bank_unchanged":  true
+                },
+    "check_car":  {
+                      "baseline_exit":  2,
+                      "preview_exit":  2,
+                      "baseline_errors":  32,
+                      "baseline_warnings":  5,
+                      "preview_errors":  32,
+                      "preview_warnings":  5,
+                      "diagnostic_differences":  0,
+                      "result":  "PASS"
+                  },
+    "roundtrip":  {
+                      "files":  516,
+                      "missing":  0,
+                      "extra":  0,
+                      "sha256_mismatches":  0,
+                      "result":  "PASS"
+                  },
+    "compiled_bank":  {
+                          "independent_decompile":  "PASS",
+                          "transmission_curves":  311,
+                          "gearbox":  "PASS",
+                          "backfire":  "PASS"
+                      },
+    "package":  {
+                    "path":  "D:\\Codex\\2026-12-10\\new-chat-10\\work\\SF25_Experience_audiofix_v7_8_preview.kspkg",
+                    "bytes":  619661739,
+                    "sha256":  "5A61DE0DF516EC4BEEDA59715EDBC6EBFB32E13E3998D0777F9307C2E9EB2941"
+                },
+    "installed":  false,
+    "runtime_auditioned":  false
+}

@@ -1,0 +1,9 @@
+﻿{
+ "version":"V7.7-special","base_version":"V7.7","variant":"INT only engine mode",
+ "changes":[
+  {"area":"engine_ext","details":"保留 engine_ext event GUID、素材與字串連結；EventMixerMaster volume 設為 -80 dB 作安全靜音。"},
+  {"area":"engine_int","details":"新增 SpatialiserEffect，置於 EventMixerMaster effect chain 的 MixerBusFader 前；17 個參數逐項符合 V7.7 Transmission。"},
+  {"area":"rest","details":"其他 515 個 payload 檔案 byte-identical；只有 master_bank.bank 改變；strings bank 雜湊不變。"}
+ ],
+ "verification":"aceconv fmodbank build PASS；獨立 fmod-decompile 驗證 6 events PASS；check-car 與 V7.7 相同 32 errors / 5 warnings；516 檔案 roundtrip SHA-256 全數吻合；未安裝、無遊戲內聆聽。"
+}

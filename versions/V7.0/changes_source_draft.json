@@ -1,0 +1,1018 @@
+﻿{
+    "version":  "V7.0",
+    "base_version":  "V6.6",
+    "date":  "2026-12-11",
+    "engine_int":  {
+                       "event_guid":  "{fcb4f89f-996d-4946-b2b9-a81b26367090}",
+                       "curves":  [
+                                      {
+                                          "Curve":  "{c9a62b9f-d062-4ac8-90ae-26aa23912c33}",
+                                          "OriginalPoints":  11,
+                                          "ExistingPointValuesAdjusted":  4,
+                                          "NewPointsAdded":  7
+                                      },
+                                      {
+                                          "Curve":  "{ab7df862-ee63-488c-bec4-7771a7d69c32}",
+                                          "OriginalPoints":  11,
+                                          "ExistingPointValuesAdjusted":  4,
+                                          "NewPointsAdded":  7
+                                      }
+                                  ],
+                       "reduction_db":  -5,
+                       "flat_region_rpm":  "0-3800",
+                       "smooth_taper_rpm":  "3800-4200",
+                       "taper":  "smoothstep t^2*(3-2*t), 50 RPM automation knots",
+                       "high_rpm":  "positions \u003e4200 retain original values"
+                   },
+    "transmission":  {
+                         "event_guid":  "{f1a4c148-e104-496d-ab2a-3fd4101b3372}",
+                         "parameter_guid":  "{16d083f2-76f7-4605-b2eb-52bdd8f44b31}",
+                         "drivetrain_speed":  {
+                                                  "minimum_before":  60,
+                                                  "maximum_before":  360,
+                                                  "minimum_after":  90,
+                                                  "maximum_after":  390,
+                                                  "initial_value_preserved":  150
+                                              },
+                         "volume_curves":  [
+                                               {
+                                                   "Curve":  "{b1505567-7783-4002-ae8c-c92cc699ec8c}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{502a1c98-5990-4f73-9a7c-a3d2111fcf05}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{d7dbb325-afaf-4e0f-8a00-4bda2fd8f490}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{1d23e05d-1086-40f7-9ec0-2896c1dd602a}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{b89089cf-dba5-4c3d-a97d-c9ba08f12fa7}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{d9f00dbf-97e6-452c-b857-d8a1c4aee64b}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  2,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{c1df5972-021d-4617-bdc2-c75867982e02}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  17,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{44e4fc58-b60f-499d-870d-7aef75581476}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  11,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{298173a4-8efd-413f-b40d-343afca72b2a}",
+                                                   "OriginalPoints":  13,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{716299a9-3f23-479e-8350-3fb0f280c449}",
+                                                   "OriginalPoints":  17,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{d595c6c8-206c-40de-aba1-0f5e8286cf18}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  17,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{b08d3851-d9f4-428f-a464-083cfad5556b}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  17,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{d80a1a7b-cb81-412d-bb50-2438526ce155}",
+                                                   "OriginalPoints":  12,
+                                                   "ChangedToMinus80":  8,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{4d7db3fa-4b97-4d39-aaa6-cf46268b7f05}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{3a94be3d-1242-423c-beff-115254c13940}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{55799f4f-af68-4f82-937a-b09f06b1283f}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{11eddfb4-9705-4d1e-a581-348d2f1ce3f1}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  17,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{965933d4-8610-42d8-bda0-a7d6d5bc52a2}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{36985d27-e9ec-4a0f-bd35-586f84efd32e}",
+                                                   "OriginalPoints":  12,
+                                                   "ChangedToMinus80":  8,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{6c043fe2-1023-4c79-97df-aa578ac3e27b}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{f6228dbc-4d66-42ea-97d3-284b54bdc5e5}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{4f5fc79a-96d7-43fb-a273-c493bb66ef2f}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{2bd928bc-a6c4-44cc-b518-85888c45dcdb}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  17,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{d7339e0b-ac79-4e48-a5b1-e1024e42a63c}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{b6334efe-9d07-4373-920d-d97eba1d315f}",
+                                                   "OriginalPoints":  12,
+                                                   "ChangedToMinus80":  8,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{750f54e3-8521-4fbf-8a9e-afa7afc52388}",
+                                                   "OriginalPoints":  12,
+                                                   "ChangedToMinus80":  8,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{ed83f15f-76a2-40ba-b321-2fde71da1ff5}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  17,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{4df6c475-6375-4a12-8db8-14cb5e490d04}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  17,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{c79ec581-a96a-4514-9af8-c79ae92af84b}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  17,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{70b4201d-eb99-46a3-a65a-03f970f5c27e}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  17,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{57e94985-16a5-4420-94f6-9c4a1a2ce85d}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{4f904d31-b5c6-4cc8-ac70-9c685cb9bced}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{71c4480a-9796-43bd-948f-05a9db051910}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{fdb60486-28d3-441e-a12d-5844c3650709}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  2,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{5c2fe63f-072a-46a2-ae89-ced5a21d1c29}",
+                                                   "OriginalPoints":  13,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{d3d9dc75-1600-4d73-9f32-c7285db287f9}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{af4bd4a5-263a-4a85-8578-fdf95ab45790}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{311f0c86-4a9a-4a6a-b06d-3e2133e541b0}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{01996af2-03c4-404b-82e1-1f02772e8ead}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{4a7a410d-a930-4800-a9d0-292bf93ba233}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  17,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{c9f57690-13d2-4be7-bb8d-29aa4119f70e}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{d28219a4-c153-4378-b052-48f5a06014a4}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  17,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{e2c33fae-a9ba-4a23-81d8-b38af6eac916}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{229d1d66-2436-42d3-b125-f32b195d4af6}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  17,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{c6f02f2b-02a3-4805-9341-dc4fd4cf12f1}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{8a5b8de5-be3f-4635-b8af-f092bb1fb1aa}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{91ff8a0f-34c8-4e72-89e4-ec89317ef4c1}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{9e5be990-44a0-4b10-8e7d-4a12847d365d}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{563f3f6f-93cf-45a5-81f8-82b3eb9ff7c9}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{8c8f1d23-b43c-4ea7-8135-08b815c72fe9}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  17,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{3b419932-939f-4629-a661-cef32d09a60a}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{e577353a-f072-44de-bc1c-e62172cec3fd}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  17,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{b942a396-941f-48f6-8d0c-2fa576d4af22}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  17,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{6b21f138-71bd-45b9-a743-e9e59b19bad9}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{b8f892e9-c982-43da-a9d3-2d1477730b44}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{3ae95cad-0e3d-4d0a-ad03-3f3b134b29bc}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{972f8359-689f-4369-ad55-1b2934e039a2}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  17,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{db854ade-367a-45e4-91e1-b89a2befcd23}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{d4991b5b-5770-45a1-99c0-7e92a0b8e956}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{c8acc820-c0ec-4192-9715-7f1a8b6aa8a7}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{8984f420-6e46-42c2-a5b0-8cbaab9da8bd}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  12,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{3f3b62b3-e435-4de2-87c4-85dcdf814245}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{eba26575-527c-4967-8ce9-6e2797b0dcd6}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{03dc318e-3329-4189-b196-73420ee2baaf}",
+                                                   "OriginalPoints":  2,
+                                                   "ChangedToMinus80":  1,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{284d6700-74b0-4401-bf7e-d7cb23b461f9}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{318c69aa-1a95-4420-85d2-ad0ae584761a}",
+                                                   "OriginalPoints":  13,
+                                                   "ChangedToMinus80":  10,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{1dc5ef8c-30ed-4dde-ade7-bc82c2b501e2}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{fb7b2d77-0c2f-40a7-943f-ce4067fdbcab}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{c7857614-2cf9-47b4-ab7e-4ae3dc8b24f8}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{80e6d5be-8799-4708-8272-3465cc67a0a0}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  17,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{a01ddc44-0c22-4a72-aeb8-1be7d56b4b57}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{3ad92ed4-3b22-423b-add6-c50785af7fba}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{f6b89953-8890-4396-a4b7-505c410dcdd6}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{d4f8ae56-e46b-4403-84de-191a97aed3b2}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{08a192ac-6388-453f-808a-752f69842669}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  17,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{27cbe33a-52e8-4616-aba8-949543f33331}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{e888999e-533f-4d4a-9937-1548e479bc15}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  4,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{bd087191-4cd2-4a28-81c5-9c103ffe21f3}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  17,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{098583f8-5dfe-41e3-9a6d-859797221f1f}",
+                                                   "OriginalPoints":  13,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{143e8379-c2f2-4038-9a36-99c5ae966a6b}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{426552ec-a0d3-4eb4-ad68-ba48d3577a73}",
+                                                   "OriginalPoints":  16,
+                                                   "ChangedToMinus80":  6,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{9e26f739-ddc6-4ff0-8fe0-f99987ba1cf9}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{bc8db923-8b0b-4d08-9348-6256be48b66f}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{e7060afb-8bc3-4d66-ace9-1e87db195d5b}",
+                                                   "OriginalPoints":  13,
+                                                   "ChangedToMinus80":  10,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{1407956a-ba51-4a3d-8a71-fa6a70680ee8}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{e8aaea4f-ff8f-4c4e-b9cf-f705363f57b0}",
+                                                   "OriginalPoints":  13,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{bf632998-af09-4f98-bc08-6f9cc653bc4d}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  17,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{b5cd2521-26a2-437a-8c63-b5bea6e408f2}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{54407a78-0787-461f-acab-89ee830e5625}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  14,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{c84a9e82-1c65-449b-a680-189a1a368020}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{2a0b341d-ffda-4070-abb5-320014c641f1}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{136d6194-5fce-4be8-a639-4077eda230db}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{430b4ebd-670f-4eaf-b3c9-92e6d955c0c3}",
+                                                   "OriginalPoints":  12,
+                                                   "ChangedToMinus80":  8,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{b18d08fe-b09f-4a5b-9307-4356f958f49b}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{02cc027f-f44e-4b3b-b7fb-b307d7499b0f}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  17,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{ed6ebbed-c3df-4d60-af0e-59d58dc170e9}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{6c77441c-d4da-4c28-80d0-092084d8ebdc}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{0ef16320-e8ad-4846-9da3-3abff3fbca89}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{23f5a998-10f5-4045-8148-d796878b29d5}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{880bcefd-6f85-41d6-9665-4c4f1f966774}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{2d925f0c-04ac-4f73-b259-afcdf1c883a9}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  12,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{e1bb3742-11f3-4f31-90c0-8032a2d13717}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  1,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{b91cdcb0-7a71-4f85-be9f-d0653cf8b1b4}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  17,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{3bc2c537-4633-4d89-a406-c2a95f1e54b6}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{737ff7ba-15b3-4190-aaf5-3801bab4c0bf}",
+                                                   "OriginalPoints":  16,
+                                                   "ChangedToMinus80":  6,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{54613c74-1744-4dd9-bfd8-d32a663ce231}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  17,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{8b22772d-c8f6-4b66-84cc-d5963a95e555}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{746f2f4a-4200-4300-9bef-d7ebf3592d5b}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  17,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{23efb4fd-7ad8-4aa8-b237-71f4f75c816e}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  17,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{6d83788b-252c-49e4-b77b-b4a1e4f67d54}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  17,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{4d794fef-dbe2-4a3b-9fb4-65415df7dab2}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{28aee2cd-bcb3-4a88-89eb-691d0917fdb5}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  17,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{48899c4e-d313-413c-95cd-4f092d02e90a}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{6685ca59-d0db-458b-b698-6c6e4438b5bc}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{a50927bf-0ed2-4047-a6e8-c8c9a4adb338}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{e1f358ab-8508-41ae-b222-eaf2730e9103}",
+                                                   "OriginalPoints":  2,
+                                                   "ChangedToMinus80":  1,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{8245c2fb-a910-4766-be91-718a56ad1c2c}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{bbd194b8-d55a-4f42-a35a-5452de75be05}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{88ab0432-c097-4c6f-9e70-3a669c0dd1c3}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{23f86e91-539b-4448-80c2-95fe20028bdc}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{2d214c67-56bf-4794-a4d0-9804163c8da7}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{09520100-2336-46e0-beab-5b0370046111}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{0f270ee7-cfc9-4ced-83f5-d7c35fefe742}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  17,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{1c6b66e3-a0d3-48ef-8ae2-5575afa5209f}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{57be56ab-399e-47a5-a539-b26ca960639c}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{b19daf27-a9e4-4d23-ae09-170c80c851d2}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{07959c62-e6c1-4401-bc77-a0537a22333e}",
+                                                   "OriginalPoints":  13,
+                                                   "ChangedToMinus80":  10,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{c524cec1-44ce-4b83-9947-c2bd444eab40}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  14,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{ad57fa4b-5474-4e96-bcb9-6fd64a0a633a}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  17,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{dfe1665a-b871-472a-915c-8d5a2c71fd1c}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{6f05db7e-76c0-439c-9a26-d9a602ebfe7b}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  17,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{d637e441-be0f-406c-bc56-ae3078a6e4e5}",
+                                                   "OriginalPoints":  13,
+                                                   "ChangedToMinus80":  10,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{caefe97d-d567-431f-9371-523da7035449}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  17,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{7ced111d-9bca-4cc5-9f91-1091c4a91460}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{34df01ed-6ffa-445f-9225-eddf0ba0aeb9}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{37f9b5ae-85f3-42f9-bc87-62f743cd72d1}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{1b414cd3-7e2d-49d0-ad46-a5fcfba3dbf7}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{ed91723b-447b-4ffe-9561-174f92afc9f5}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{65a3662d-7ceb-4b5e-9d31-ec644028ebbb}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{19cb5287-c24e-4598-9e7b-0116cff71f95}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{da05c4b2-d503-4a79-a66d-8616935039db}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{7fafa467-2536-4ce1-acea-0f9d3019c5cb}",
+                                                   "OriginalPoints":  13,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{a97d0832-f9ea-4133-85dd-7c59d3199d37}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  4,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{c3afc44a-309b-4f5f-acf3-79e0f05e50d2}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{4501e23a-4ab8-44a0-aa36-ca0eddffb5f0}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{b13b0b33-0147-4bbf-b9d3-a2ce9a5b31bd}",
+                                                   "OriginalPoints":  2,
+                                                   "ChangedToMinus80":  1,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{1583afab-0a96-49ef-b28d-9dd9d5212025}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{f53d9bcd-f79c-441c-bb1d-83216f254f5d}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{2001af12-63b9-46fb-872b-b4daeccc39e1}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  17,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{bebbb79c-1a5b-43cc-bdc3-00ee8eaedf7c}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{7b82d621-d118-4bd0-9166-7f9250309323}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{b8acb63e-7c68-4883-9564-c6fc473491b3}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{3ced7d5c-578e-48ea-a1bc-8edf49301929}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  17,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{4711ff9d-5aa4-4bd5-b793-9cb3c1020d6f}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{ce81c69f-f689-4b85-8d8c-91129f533995}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{d65065ef-070d-4d95-a52e-7d712a175ead}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  17,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{da097323-da12-43ef-aede-5be6702784ab}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{0102f302-8ec6-4e3b-b1af-546cde9d6325}",
+                                                   "OriginalPoints":  13,
+                                                   "ChangedToMinus80":  10,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{e8486ee9-9ce8-47ad-80f3-b0dc68ed26b1}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{0c5ed747-1e01-4a50-b5b8-003f3e7b100d}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               },
+                                               {
+                                                   "Curve":  "{e753f80e-e829-4b51-8676-b85f2b1b9ce7}",
+                                                   "OriginalPoints":  22,
+                                                   "ChangedToMinus80":  0,
+                                                   "Added90dBPoint":  1
+                                               }
+                                           ],
+                         "volume_curve_count":  161,
+                         "hard_mute_through_position":  90,
+                         "mixer_input_guid":  "{a274aa75-9c10-4674-9a36-767c27d86239}",
+                         "mixer_input_db_before":  -1,
+                         "mixer_input_db_after":  -0.5
+                     },
+    "scope":  {
+                  "engine_ext":  "untouched",
+                  "turbo":  "untouched",
+                  "backfire":  "untouched",
+                  "gearbox":  "untouched",
+                  "installation":  "not installed"
+              }
+}

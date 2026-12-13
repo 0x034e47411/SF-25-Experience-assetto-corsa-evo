@@ -1,0 +1,14 @@
+﻿Ferrari SF-25 Sound Edition V8.3 Preview
+Base V8.2 SHA256: B7D91FFE5CBF089647C504B509FF43922163A5137B7B8171553466A5CB995AB2
+Package: D:\Codex\2026-12-10\new-chat-10\work\SF25_Experience_audiofix_v8_3_preview.kspkg
+Bytes: 619661611
+SHA256: 71517EDC5E4A819AE347F6B2D857FD844BD092CA899D546C35A7EA44ED6D35F7
+Bank SHA256: E7253490C6DBFD46B6D6CC91C4B931A7DD54EDDBDFF99C3745222B15D45F4C96
+Transmission curves shifted: 311; points=27625
+SingleSound starts shifted: 156
+Master low gate preserved; high fade 300:0,330:-3,360:-9,390:-18,410:-30.
+check-car: 2/2; diagnostic_diff=0
+Roundtrip: 516; missing=0; extra=0; sha_mismatch=0
+Installed=false
+Runtime auditioned=false
+PowerShell reserved $PID variable avoided; native exit status via $LASTEXITCODE.

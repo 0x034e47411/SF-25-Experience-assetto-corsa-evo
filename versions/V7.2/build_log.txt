@@ -1,0 +1,11 @@
+﻿Ferrari SF-25 Sound Edition V7.2
+Base project: D:\Codex\2026-12-10\new-chat-10\work\sf25_audiofix_v7_1_project
+Preview: D:\Codex\2026-12-10\new-chat-10\work\SF25_Experience_audiofix_v7_2_preview.kspkg
+Package SHA-256: DC3696816928A4F7CF0F845C55E94B69C62164A09306EA8602A2984E4569EB18
+Transmission: 311/311 curves restored; range 60..360; MixerInput -0.5 dB; master fade 60..75.
+engine_int: V7.1 byte-identical; SHA-256 6A9909B50937AE3684FEC20555875C19F470F07A3FE0AAAF7F46F5A6D7510D7C
+gearbox: PASS - Bank verified: both MultiSounds use Shuffle mode, four 25% entries, -3 dB parent gain, and compiled condition payload; project XML confirms exact Lgrl bounds.
+check-car: 32 errors / 5 warnings; differences 0
+Roundtrip: 516 files; missing 0; extra 0; mismatches 0
+Installed: false
+No timestamps manually modified.

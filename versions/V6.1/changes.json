@@ -1,0 +1,89 @@
+{
+  "version": "audiofix_v6_1",
+  "source": "audiofix_v6_project",
+  "status": "built_and_offline_verified_not_installed",
+  "scope": [
+    "Transmission Event MixerInput volume offset reduced by exactly 8 dB; no other event or automation edits."
+  ],
+  "transmission": {
+    "event": "transmission",
+    "event_file": "metadata/Event/{f1a4c148-e104-496d-ab2a-3fd4101b3372}.xml",
+    "mixer_input_id": "{a274aa75-9c10-4674-9a36-767c27d86239}",
+    "property": "MixerInput.volume (FMOD event input volume offset)",
+    "old_db": 1.9987679,
+    "new_db": -6.0012321,
+    "delta_db": -8.0,
+    "event_mixer_master_db_preserved": 0.0,
+    "drivetrain_speed_parameter_preserved": {
+      "minimum": 0.0,
+      "maximum": 360.0,
+      "initial": 191.428571
+    },
+    "automation_curves_preserved": 311,
+    "volume_curves_preserved": 161,
+    "pitch_curves_preserved": 150
+  },
+  "preserved": [
+    "All transmission volume/pitch automation point values and coordinates from V6",
+    "Transmission EventMixerMaster at 0 dB",
+    "engine_ext MixerInput at +2.998768 dB and EventMixerMaster at -2 dB",
+    "all V6 samples, assets, loops, routes and other 513 package payload files"
+  ],
+  "runtime_tested": false,
+  "offline_validation": {
+    "metadata_xml_files": 808,
+    "objects": 145561,
+    "duplicate_ids": 0,
+    "automation_curves_all_metadata": 3707,
+    "automation_point_refs_all_metadata": 136430,
+    "automation_curves_event_metadata": 3703,
+    "automation_point_refs_event_metadata": 136422,
+    "missing_automation_points": 0,
+    "non_increasing_curves": 0,
+    "bad_point_positions": 0,
+    "transmission": {
+      "file": "D:\\Codex\\2026-12-10\\new-chat-10\\work\\sf25_audiofix_v6_1_project\\metadata\\Event\\{f1a4c148-e104-496d-ab2a-3fd4101b3372}.xml",
+      "mixer_input_id": "{a274aa75-9c10-4674-9a36-767c27d86239}",
+      "mixer_input_volume_db": -6.0012321,
+      "event_master_volume_db": 0.0
+    },
+    "engine_ext": {
+      "file": "D:\\Codex\\2026-12-10\\new-chat-10\\work\\sf25_audiofix_v6_1_project\\metadata\\Event\\{bb0e4d6d-b7f8-4cd6-bbe9-eb6ffe455c28}.xml",
+      "mixer_input_id": "{b366b3d7-bb06-410b-a277-3e2144ea25fc}",
+      "mixer_input_volume_db": 2.998768,
+      "event_master_volume_db": -2.0
+    },
+    "project_changed_files_vs_v6": [
+      "metadata/Event/{f1a4c148-e104-496d-ab2a-3fd4101b3372}.xml"
+    ],
+    "result": "PASS"
+  },
+  "package_validation": {
+    "payload_files": 514,
+    "roundtrip_files": 514,
+    "v6_reference_files": 514,
+    "roundtrip_mismatches": [],
+    "roundtrip_mismatch_count": 0,
+    "changed_files_vs_v6": [
+      "content/cars/us_ferrari_sf_25/sfx/master_bank.bank"
+    ],
+    "changed_file_count_vs_v6": 1,
+    "strings_bank_preserved": true,
+    "bank_sha256_v6": "dd8ecfc500377568f9bbca105aabfefd35a5e58f9895ac627d0b09e6713553ff",
+    "bank_sha256_v6_1": "63049303b0408cbebbbeb345a466d3a09bc176094249b0aa2a6bf0c239bb87d7",
+    "result": "PASS"
+  },
+  "quality_audit": {
+    "v6_check_car_summary": "514 files, 1560 references, 32 errors, 5 warnings",
+    "v6_1_check_car_summary": "514 files, 1560 references, 32 errors, 5 warnings",
+    "check_car_diagnostics_identical_except_package_path": true,
+    "errors": 32,
+    "warnings": 5,
+    "bank_bytes_v6": 66194848,
+    "bank_bytes_v6_1": 66194848,
+    "differing_bank_byte_positions": 4,
+    "bank_sha256_v6": "dd8ecfc500377568f9bbca105aabfefd35a5e58f9895ac627d0b09e6713553ff",
+    "bank_sha256_v6_1": "63049303b0408cbebbbeb345a466d3a09bc176094249b0aa2a6bf0c239bb87d7",
+    "result": "PASS"
+  }
+}

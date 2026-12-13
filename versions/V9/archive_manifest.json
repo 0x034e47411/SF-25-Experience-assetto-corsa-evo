@@ -1,0 +1,360 @@
+﻿{
+    "version":  "V9",
+    "base_version":  "V8.8",
+    "archived_at_local":  "2026-12-13T16:14:27.5442113+08:00",
+    "package":  {
+                    "file":  "SF25_Experience_audiofix_v9_preview.kspkg",
+                    "bytes":  619620843,
+                    "sha256":  "19CB7BA575BAA82FF4019BF22B30B1846412CF45D106287F8B24F3B950A19C39",
+                    "source_last_write_time_utc":  "2026-12-13T07:55:41.6405038Z",
+                    "archive_last_write_time_utc":  "2026-12-13T07:55:41.6405038Z",
+                    "timestamp_identical":  true
+                },
+    "base":  {
+                 "file":  "V8.8/SF25_Experience_audiofix_v8_8_preview.kspkg",
+                 "bytes":  619661611,
+                 "sha256":  "04853E6EE8C3E74712A51388A603A74FA9B0EC95B658E3F7A20C16DA96D0CCA4"
+             },
+    "changes":  {
+                    "scope":  "Exact semantic AutomationCurve deduplication in engine_int and engine_ext Event metadata",
+                    "engine_int":  {
+                                       "curves":  "3097-\u003e723",
+                                       "curves_removed":  2374,
+                                       "points":  "97214-\u003e32807",
+                                       "unreferenced_points_removed":  64407,
+                                       "automators":  1590,
+                                       "shared_curve_objects":  250
+                                   },
+                    "engine_ext":  {
+                                       "curves":  "278-\u003e104",
+                                       "curves_removed":  174,
+                                       "points":  "11048-\u003e4630",
+                                       "unreferenced_points_removed":  6418,
+                                       "automators":  212,
+                                       "shared_curve_objects":  100
+                                   },
+                    "source_metadata_changed_files":  2,
+                    "compiled_metadata_changed_files":  2,
+                    "runtime_parameters_changed":  0,
+                    "assets_changed":  0
+                },
+    "verification":  {
+                         "source_assets":  688,
+                         "source_asset_hash_mismatches":  0,
+                         "decoded_pcm_files":  687,
+                         "decoded_pcm_hash_mismatches":  0,
+                         "automator_semantics_identical":  true,
+                         "non_automation_objects_identical":  true,
+                         "payload_files":  516,
+                         "payload_changed_file":  "content\\cars\\us_ferrari_sf_25\\sfx\\master_bank.bank",
+                         "strings_bank_sha256":  "23AA91E2DDB9838769E3E718281C0BB9D0A7C3DFAA3B71D536564247AB0269CC",
+                         "aceconv_roundtrip_files":  516,
+                         "aceconv_roundtrip_added":  0,
+                         "aceconv_roundtrip_removed":  0,
+                         "aceconv_roundtrip_hash_mismatches":  0,
+                         "bank_only_pack_exit":  0,
+                         "fmod_decompile_exit":  0,
+                         "conflicting_duplicate_definitions":  0,
+                         "curves_unique_after_decompile":  true
+                     },
+    "files":  [
+                  {
+                      "file":  "analyze_v9_curve_dedup.ps1",
+                      "bytes":  5733,
+                      "sha256":  "F6D82FACF5D56DFC3206020E2442C3D0BD1A3C5E0326339889F63CB8F46F2501",
+                      "source_last_write_time_utc":  "2026-12-13T05:14:48.3848326Z",
+                      "archive_last_write_time_utc":  "2026-12-13T05:14:48.3848326Z",
+                      "timestamp_identical":  true
+                  },
+                  {
+                      "file":  "archive_sf25_audiofix_v9.ps1",
+                      "bytes":  17487,
+                      "sha256":  "93746219A5916F85783E20D3E5F016EE6180BECC9A0696BD64CDC62000DFBECA",
+                      "source_last_write_time_utc":  "2026-12-13T08:14:18.4488881Z",
+                      "archive_last_write_time_utc":  "2026-12-13T08:14:18.4488881Z",
+                      "timestamp_identical":  true
+                  },
+                  {
+                      "file":  "bank_decompile.log",
+                      "bytes":  966,
+                      "sha256":  "A847D4E913045496B30EAD5FA2825C81113C415CF28FF47055ED638E82389A13",
+                      "source_last_write_time_utc":  "2026-12-13T07:55:50.1371056Z",
+                      "archive_last_write_time_utc":  "2026-12-13T07:55:50.1371056Z",
+                      "timestamp_identical":  true
+                  },
+                  {
+                      "file":  "bank_only_pack.log",
+                      "bytes":  138,
+                      "sha256":  "520145B6EA7CCA6F0D810571137CC214138D3A87E783C5ED172539440633B9E8",
+                      "source_last_write_time_utc":  "2026-12-13T07:55:44.7762438Z",
+                      "archive_last_write_time_utc":  "2026-12-13T07:55:44.7762438Z",
+                      "timestamp_identical":  true
+                  },
+                  {
+                      "file":  "build_log.txt",
+                      "bytes":  716,
+                      "sha256":  "488CCDA1DBE0516F89FCF87EB64523CC2AE9211D5354AD865195FECABBDDBDEE",
+                      "source_last_write_time_utc":  "2026-12-13T07:57:01.9231416Z",
+                      "archive_last_write_time_utc":  "2026-12-13T07:57:01.9231416Z",
+                      "timestamp_identical":  true
+                  },
+                  {
+                      "file":  "build_manifest.json",
+                      "bytes":  7661,
+                      "sha256":  "352BCD0DEAD91316048F1CAB5B4730287E5753E5F3487745A7E365443F38871F",
+                      "source_last_write_time_utc":  "2026-12-13T07:57:01.9076133Z",
+                      "archive_last_write_time_utc":  "2026-12-13T07:57:01.9076133Z",
+                      "timestamp_identical":  true
+                  },
+                  {
+                      "file":  "build_sf25_audiofix_v9.ps1",
+                      "bytes":  38144,
+                      "sha256":  "D4BC2086980FAB146541C9DCF5401E233A0CF6AFDF37AFFCF639DE1FA5A1EE7D",
+                      "source_last_write_time_utc":  "2026-12-13T07:51:51.5023921Z",
+                      "archive_last_write_time_utc":  "2026-12-13T07:51:51.5023921Z",
+                      "timestamp_identical":  true
+                  },
+                  {
+                      "file":  "changes.json",
+                      "bytes":  541,
+                      "sha256":  "CA0BCD2330F0C15C30CD766B607BFAF145476CD255A73FAE27D6DCE51F11375D",
+                      "source_last_write_time_utc":  "2026-12-13T07:57:01.9086107Z",
+                      "archive_last_write_time_utc":  "2026-12-13T07:57:01.9086107Z",
+                      "timestamp_identical":  true
+                  },
+                  {
+                      "file":  "compiled_metadata_diff.csv",
+                      "bytes":  429,
+                      "sha256":  "2EAA7999A607ABE099AF862B690EE15036EF91809D9F589E485E3F70BC690F6B",
+                      "source_last_write_time_utc":  "2026-12-13T07:55:50.9843070Z",
+                      "archive_last_write_time_utc":  "2026-12-13T07:55:50.9843070Z",
+                      "timestamp_identical":  true
+                  },
+                  {
+                      "file":  "engine_ext_event_decompiled_v8_8.xml",
+                      "bytes":  3475753,
+                      "sha256":  "89B3B8C228B157A4F9FC7210C993C0790D3DC048AC99F36CEBB84379C8F598E8",
+                      "source_last_write_time_utc":  "2026-12-13T04:32:19.5434719Z",
+                      "archive_last_write_time_utc":  "2026-12-13T04:32:19.5434719Z",
+                      "timestamp_identical":  true
+                  },
+                  {
+                      "file":  "engine_ext_event_decompiled_v9.xml",
+                      "bytes":  3475753,
+                      "sha256":  "5C0208B165C98ABAF0B6FCB0FC859223B41522E8D326C7D46840EAAAB1BAB13A",
+                      "source_last_write_time_utc":  "2026-12-13T07:55:49.5209054Z",
+                      "archive_last_write_time_utc":  "2026-12-13T07:55:49.5209054Z",
+                      "timestamp_identical":  true
+                  },
+                  {
+                      "file":  "engine_ext_event_source_v8_8.xml",
+                      "bytes":  3582311,
+                      "sha256":  "EB44B8239C191AE51264C9733973E41F962DD8741DFC6FBEDFE0086BED6A2ACB",
+                      "source_last_write_time_utc":  "2026-12-12T03:53:52.4948120Z",
+                      "archive_last_write_time_utc":  "2026-12-12T03:53:52.4948120Z",
+                      "timestamp_identical":  true
+                  },
+                  {
+                      "file":  "engine_ext_event_source_v9.xml",
+                      "bytes":  1624891,
+                      "sha256":  "6A147B7E24D08B4494EF0C7343400D909B732E20D9E3C536EFD089BAA9AF0C03",
+                      "source_last_write_time_utc":  "2026-12-13T07:09:23.7359421Z",
+                      "archive_last_write_time_utc":  "2026-12-13T07:09:23.7359421Z",
+                      "timestamp_identical":  true
+                  },
+                  {
+                      "file":  "engine_int_event_decompiled_v8_8.xml",
+                      "bytes":  30787346,
+                      "sha256":  "E3DC6CB0D3307F8B3D9759BD4B276252FB7FC8C999C8B3ED98E14E35CE1B61FD",
+                      "source_last_write_time_utc":  "2026-12-13T04:32:19.5845755Z",
+                      "archive_last_write_time_utc":  "2026-12-13T04:32:19.5845755Z",
+                      "timestamp_identical":  true
+                  },
+                  {
+                      "file":  "engine_int_event_decompiled_v9.xml",
+                      "bytes":  30787346,
+                      "sha256":  "349B9BDA6187F47551890C944159BBFE86A2C8BA0FBCEE438809B721299308CE",
+                      "source_last_write_time_utc":  "2026-12-13T07:55:49.5634811Z",
+                      "archive_last_write_time_utc":  "2026-12-13T07:55:49.5634811Z",
+                      "timestamp_identical":  true
+                  },
+                  {
+                      "file":  "engine_int_event_source_v8_8.xml",
+                      "bytes":  31726359,
+                      "sha256":  "CE21141CEC2119FB525A67F2ED49D02023328787768BCA2388E1148FA2AA7052",
+                      "source_last_write_time_utc":  "2026-12-12T02:35:03.5382905Z",
+                      "archive_last_write_time_utc":  "2026-12-12T02:35:03.5382905Z",
+                      "timestamp_identical":  true
+                  },
+                  {
+                      "file":  "engine_int_event_source_v9.xml",
+                      "bytes":  11874878,
+                      "sha256":  "552024407D8FAEAF4C75912445961BB40875A122711562A383F2FB16FE2CB8FC",
+                      "source_last_write_time_utc":  "2026-12-13T07:08:48.6214482Z",
+                      "archive_last_write_time_utc":  "2026-12-13T07:08:48.6214482Z",
+                      "timestamp_identical":  true
+                  },
+                  {
+                      "file":  "fmodbank_build.log",
+                      "bytes":  178,
+                      "sha256":  "82EDA1DAF89D71C76ABC31B2B1028E63A7D209E648D22A0ACFA99C2161A696CD",
+                      "source_last_write_time_utc":  "2026-12-13T07:55:39.4267778Z",
+                      "archive_last_write_time_utc":  "2026-12-13T07:55:39.4267778Z",
+                      "timestamp_identical":  true
+                  },
+                  {
+                      "file":  "master_bank.bank",
+                      "bytes":  66213920,
+                      "sha256":  "AD97404AB85C98C5F420621DD23E15DF92F5260A4BE7D1F51A190775A40153F7",
+                      "source_last_write_time_utc":  "2026-12-13T07:55:39.4237707Z",
+                      "archive_last_write_time_utc":  "2026-12-13T07:55:39.4237707Z",
+                      "timestamp_identical":  true
+                  },
+                  {
+                      "file":  "master_bank.fspro",
+                      "bytes":  88,
+                      "sha256":  "11CE29B579A0D8EB6EB54FD5DC73C4FB9F043291229D139DE42B81299CA25F04",
+                      "source_last_write_time_utc":  "2026-12-10T13:19:03.5329615Z",
+                      "archive_last_write_time_utc":  "2026-12-10T13:19:03.5329615Z",
+                      "timestamp_identical":  true
+                  },
+                  {
+                      "file":  "master_bank.strings.bank",
+                      "bytes":  4534,
+                      "sha256":  "23AA91E2DDB9838769E3E718281C0BB9D0A7C3DFAA3B71D536564247AB0269CC",
+                      "source_last_write_time_utc":  "2026-12-11T13:29:41.8887175Z",
+                      "archive_last_write_time_utc":  "2026-12-11T13:29:41.8887175Z",
+                      "timestamp_identical":  true
+                  },
+                  {
+                      "file":  "pack.log",
+                      "bytes":  188,
+                      "sha256":  "1CC7277EC936AA8974C0D6F101256D067F6DEDEC2A1A38CDA3C8623806D7182A",
+                      "source_last_write_time_utc":  "2026-12-13T07:55:41.6438830Z",
+                      "archive_last_write_time_utc":  "2026-12-13T07:55:41.6438830Z",
+                      "timestamp_identical":  true
+                  },
+                  {
+                      "file":  "payload_file_hashes.csv",
+                      "bytes":  77507,
+                      "sha256":  "B2799B3CACA622A0231336F161D2E5A608806ADE68049D74FAD2236D9ECAA3AB",
+                      "source_last_write_time_utc":  "2026-12-13T07:55:40.8596237Z",
+                      "archive_last_write_time_utc":  "2026-12-13T07:55:40.8596237Z",
+                      "timestamp_identical":  true
+                  },
+                  {
+                      "file":  "README.md",
+                      "bytes":  657,
+                      "sha256":  "D32BC19999C8DBDBC9E8CF21BECA9BBABBAB1846BA6DF55EA65CA7D2E178F357",
+                      "source_last_write_time_utc":  "2026-12-13T07:57:01.9171582Z",
+                      "archive_last_write_time_utc":  "2026-12-13T07:57:01.9171582Z",
+                      "timestamp_identical":  true
+                  },
+                  {
+                      "file":  "resume_sf25_audiofix_v9_after_dedup.ps1",
+                      "bytes":  36329,
+                      "sha256":  "BF8C9328D9443E59EF5A5373469B0BB88F5A12420DD90435E2EA0C62B0146D05",
+                      "source_last_write_time_utc":  "2026-12-13T07:55:04.6979428Z",
+                      "archive_last_write_time_utc":  "2026-12-13T07:55:04.6979428Z",
+                      "timestamp_identical":  true
+                  },
+                  {
+                      "file":  "roundtrip_file_hashes.csv",
+                      "bytes":  114497,
+                      "sha256":  "563742E6BAA71F4387A97262617D8F20FE39CFFFA4B092E4339229129DA7C020",
+                      "source_last_write_time_utc":  "2026-12-13T07:55:44.3506165Z",
+                      "archive_last_write_time_utc":  "2026-12-13T07:55:44.3506165Z",
+                      "timestamp_identical":  true
+                  },
+                  {
+                      "file":  "roundtrip_report.json",
+                      "bytes":  377,
+                      "sha256":  "40435079F0C8B65CC05CC862AFA8F78506A1B570BB64C6C2ABCEB32DFA8363B4",
+                      "source_last_write_time_utc":  "2026-12-13T07:55:44.4052756Z",
+                      "archive_last_write_time_utc":  "2026-12-13T07:55:44.4052756Z",
+                      "timestamp_identical":  true
+                  },
+                  {
+                      "file":  "SF25_Experience_audiofix_v9_preview.kspkg",
+                      "bytes":  619620843,
+                      "sha256":  "19CB7BA575BAA82FF4019BF22B30B1846412CF45D106287F8B24F3B950A19C39",
+                      "source_last_write_time_utc":  "2026-12-13T07:55:41.6405038Z",
+                      "archive_last_write_time_utc":  "2026-12-13T07:55:41.6405038Z",
+                      "timestamp_identical":  true
+                  },
+                  {
+                      "file":  "source_metadata_diff.csv",
+                      "bytes":  429,
+                      "sha256":  "380731AE167EB6E708BFC5197C7723A4CA700A6B59F57AA3245844B28930491A",
+                      "source_last_write_time_utc":  "2026-12-13T07:55:18.7218746Z",
+                      "archive_last_write_time_utc":  "2026-12-13T07:55:18.7218746Z",
+                      "timestamp_identical":  true
+                  },
+                  {
+                      "file":  "unpack.log",
+                      "bytes":  158,
+                      "sha256":  "B2CF8D3F26E057BF139BE89228A04414946FCB8446DD1125807F724540BFDF9E",
+                      "source_last_write_time_utc":  "2026-12-13T07:55:43.2107458Z",
+                      "archive_last_write_time_utc":  "2026-12-13T07:55:43.2107458Z",
+                      "timestamp_identical":  true
+                  },
+                  {
+                      "file":  "v9_background_build_20261213_155510.stderr.log",
+                      "bytes":  0,
+                      "sha256":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+                      "source_last_write_time_utc":  "2026-12-13T07:55:10.6636945Z",
+                      "archive_last_write_time_utc":  "2026-12-13T07:55:10.6636945Z",
+                      "timestamp_identical":  true
+                  },
+                  {
+                      "file":  "v9_background_build_20261213_155510.stdout.log",
+                      "bytes":  749,
+                      "sha256":  "1CA8F5D09202A718D2FDB51E95998A2B44191AC186EB11A39CCD573DD30248CE",
+                      "source_last_write_time_utc":  "2026-12-13T07:57:02.3075915Z",
+                      "archive_last_write_time_utc":  "2026-12-13T07:57:02.3075915Z",
+                      "timestamp_identical":  true
+                  },
+                  {
+                      "file":  "v9_bank_only.kspkg",
+                      "bytes":  133327318,
+                      "sha256":  "48695E0D4A383AEDB91564E69CCEBEE665CDD0A59DBA41EDDDBE6331722BC58E",
+                      "source_last_write_time_utc":  "2026-12-13T07:55:44.7731876Z",
+                      "archive_last_write_time_utc":  "2026-12-13T07:55:44.7731876Z",
+                      "timestamp_identical":  true
+                  },
+                  {
+                      "file":  "V9_curve_dedup_summary.csv",
+                      "bytes":  631,
+                      "sha256":  "2EBD52D7BD0BCE559942EEAE452EA5EFB7DD72E2133EF69402D4E00F60AAE6E9",
+                      "source_last_write_time_utc":  "2026-12-13T07:09:26.7774477Z",
+                      "archive_last_write_time_utc":  "2026-12-13T07:09:26.7774477Z",
+                      "timestamp_identical":  true
+                  },
+                  {
+                      "file":  "V9_gate_table_zh-TW.md",
+                      "bytes":  1385,
+                      "sha256":  "F47D1846481CF27393312ECD47D445C4960AA41A7F84C3CA970B097D0A007F6F",
+                      "source_last_write_time_utc":  "2026-12-13T07:57:01.9161579Z",
+                      "archive_last_write_time_utc":  "2026-12-13T07:57:01.9161579Z",
+                      "timestamp_identical":  true
+                  },
+                  {
+                      "file":  "V9_manifest.json",
+                      "bytes":  7661,
+                      "sha256":  "352BCD0DEAD91316048F1CAB5B4730287E5753E5F3487745A7E365443F38871F",
+                      "source_last_write_time_utc":  "2026-12-13T07:57:01.9066156Z",
+                      "archive_last_write_time_utc":  "2026-12-13T07:57:01.9066156Z",
+                      "timestamp_identical":  true
+                  },
+                  {
+                      "file":  "V9_verified_report_zh-TW.md",
+                      "bytes":  2898,
+                      "sha256":  "44C2A6657F756C8CDB05831CF376150727645D562AC8F3755922BCD592A059BD",
+                      "source_last_write_time_utc":  "2026-12-13T07:57:01.9145947Z",
+                      "archive_last_write_time_utc":  "2026-12-13T07:57:01.9145947Z",
+                      "timestamp_identical":  true
+                  }
+              ],
+    "installed":  false,
+    "runtime_auditioned":  false
+}

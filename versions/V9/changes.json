@@ -1,0 +1,16 @@
+﻿{
+    "version":  "V9",
+    "base_version":  "V8.8",
+    "change":  "Exact semantic AutomationCurve deduplication",
+    "curves_before":  3375,
+    "curves_after":  827,
+    "curves_removed":  2548,
+    "points_before":  108262,
+    "points_after":  37437,
+    "points_removed":  70825,
+    "automators_preserved":  1802,
+    "event_metadata_reduction_bytes":  21808901,
+    "package_sha256":  "19CB7BA575BAA82FF4019BF22B30B1846412CF45D106287F8B24F3B950A19C39",
+    "installed":  false,
+    "runtime_auditioned":  false
+}

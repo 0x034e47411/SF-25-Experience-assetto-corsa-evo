@@ -1,0 +1,39 @@
+{
+    "version":  "V7.0",
+    "package_file":  "SF25_Experience_audiofix_v7_0_preview.kspkg",
+    "package_sha256":  "F3DADCEDC62B92129A85EE689287525843CA8FAA4CD62AAC17F69A7DC951D157",
+    "package_bytes":  619602315,
+    "extracted_payload_root":  "D:\\Codex\\2026-12-10\\new-chat-10\\work\\sf25_audiofix_v7_0_roundtrip",
+    "source_payload_root":  "D:\\Codex\\2026-12-10\\new-chat-10\\work\\sf25_audiofix_v7_0_project\\_package_payload",
+    "package_roundtrip":  {
+                              "source_payload_files":  516,
+                              "extracted_files":  516,
+                              "added":  0,
+                              "removed":  0,
+                              "sha256_mismatches":  0,
+                              "result":  "PASS"
+                          },
+    "comparison_to_v6_6_primary":  {
+                                       "baseline_package_sha256":  "B262BA110CC8E4DE3F0CDB55E19451B69911387E75C0790ACF6EB34E066C68D8",
+                                       "baseline_files":  516,
+                                       "v7_files":  516,
+                                       "added":  0,
+                                       "removed":  0,
+                                       "changed":  1,
+                                       "changed_file":  "content/cars/us_ferrari_sf_25/sfx/master_bank.bank",
+                                       "result":  "PASS"
+                                   },
+    "check_car":  {
+                      "v7_0_errors":  32,
+                      "v7_0_warnings":  5,
+                      "v6_6_errors":  32,
+                      "v6_6_warnings":  5,
+                      "diagnostic_lines":  37,
+                      "diagnostics_identical":  true,
+                      "exit_code":  2,
+                      "note":  "離線檢查非零錯誤通過；診斷逐行與 V6.6 相同，沒有新增項目。"
+                  },
+    "verified_at":  "2026-12-11",
+    "installed":  false,
+    "runtime_audio_tested":  false
+}

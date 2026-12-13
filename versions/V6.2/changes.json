@@ -1,0 +1,20 @@
+﻿{
+    "version":  "v6_2",
+    "base_version":  "v6_1",
+    "date":  "2026-12-11",
+    "change":  "Transmission MixerInput.volume offset restored toward V6 original",
+    "event":  "event:/evo_cars/us_ferrari_sf_25/gearbox",
+    "mixer_input_id":  "{a274aa75-9c10-4674-9a36-767c27d86239}",
+    "v6_original_db":  1.9987679,
+    "v6_1_db":  -6.0012321,
+    "v6_2_db":  -2.0012321,
+    "delta_from_v6_1_db":  4,
+    "delta_from_v6_original_db":  -4,
+    "other_events_modified":  false,
+    "build_tool":  "ACECM aceconv 1.7.1 fmodbank",
+    "aceconv_bank_vorbis":  0.8,
+    "bank_sha256":  "691D4AE6B8E27AE29077318A89B99BF34F874EDF283BF87B8F532118C1172B1F",
+    "package":  "Ferrari_SF25_Sound_Edition_audiofix_v6_2_preview.kspkg",
+    "package_sha256":  "984966D3B6070EA3D41EEA778F9F3FE38C021CFC41FC016A0B1201B787664C25",
+    "verification":  "metadata diff V6.1 vs V6.2: 808 files, exactly 1 differing file (target Event XML), only Transmission MixerInput.volume changed; payload master_bank.bank hash matches rebuilt bank"
+}

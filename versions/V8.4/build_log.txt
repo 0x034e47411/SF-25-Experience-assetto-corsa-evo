@@ -1,0 +1,14 @@
+﻿Ferrari SF-25 Sound Edition V8.4 Preview
+Base V8.3 SHA256: 71517EDC5E4A819AE347F6B2D857FD844BD092CA899D546C35A7EA44ED6D35F7
+Package: D:\Codex\2026-12-10\new-chat-10\work\SF25_Experience_audiofix_v8_4_preview.kspkg
+Bytes: 619661611
+SHA256: FA434D5D7F20AF35D063F9F97235581349F7C83B7AD420785A35E870A37DDB09
+Bank SHA256: 42EF5B1391AEAEB939D3E008AB85408F7B595B500BACA50E8F63F11C6F8BFBBE
+Master fade: 70:-80,110:-20,150:0,300:0,330:-3,360:-9,390:-18,410:-30.
+Source metadata changes: 1 (Transmission Event only)
+Compiled metadata changes: 1 (Transmission Event only)
+Decoded PCM: 687 files; SHA-256 mismatches=0
+check-car: 2/2; diagnostic_diff=0
+Roundtrip: 516; missing=0; extra=0; sha_mismatch=0
+Installed=false
+Runtime auditioned=false

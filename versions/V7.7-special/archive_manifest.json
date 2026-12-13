@@ -1,0 +1,10 @@
+﻿{
+ "version":"V7.7-special","archive_date":"2026-12-12","archive_root":"D:\\SF-25 Experience\\versions\\V7.7-special",
+ "packages":[{"file":"SF25_Experience_audiofix_v7_7_special_int_preview.kspkg","bytes":619667019,"sha256":"3BF423EAF87927E0CB91B2C6A229B1CC6B8A0768D12AA8BBB645EA407DAF7CAA","source_archive_hash_match":true,"source_archive_timestamp_match":true,"last_write_time_utc":"2026-12-12T04:23:41.2554883Z"}],
+ "master_bank":{"bytes":66260096,"sha256":"4FFD4C5DEF4EB94EC0FF16B13C99D26D6385284ED044EDB554588638A432E7F5"},
+ "strings_bank":{"sha256":"23AA91E2DDB9838769E3E718281C0BB9D0A7C3DFAA3B71D536564247AB0269CC","matches_v7_7":true},
+ "package_copy_verification":"PASS","roundtrip":"PASS: 516 files; 0 missing; 0 extra; 0 SHA-256 mismatches","check_car":"32 errors / 5 warnings; same diagnostic set as V7.7; exit code 2",
+ "independent_fmod_decompile":"PASS: 6 events; EXT master -80 dB; INT SpatialiserEffect matches Transmission",
+ "payload_diff_vs_v7_7":"Only content/cars/us_ferrari_sf_25/sfx/master_bank.bank changed; other 515 files and strings bank are identical",
+ "installed":false,"runtime_auditioned":false
+}

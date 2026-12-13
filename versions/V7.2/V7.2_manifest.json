@@ -1,0 +1,153 @@
+﻿{
+    "version":  "V7.2",
+    "base_project":  "V7.1",
+    "date":  "2026-12-12",
+    "transmission":  {
+                         "parameter":  "drivetrain_speed",
+                         "range":  "60..360",
+                         "initial_value":  150,
+                         "restored_curves":  311,
+                         "volume_curves":  161,
+                         "pitch_curves":  150,
+                         "restored_points":  27625,
+                         "max_point_error":  0,
+                         "mixer_input_db":  -0.5,
+                         "master_volume":  [
+                                               {
+                                                   "db":  -80,
+                                                   "speed":  60
+                                               },
+                                               {
+                                                   "db":  0,
+                                                   "speed":  75
+                                               }
+                                           ],
+                         "gate_speeds":  [
+                                             60,
+                                             65,
+                                             70,
+                                             75,
+                                             100,
+                                             200,
+                                             360
+                                         ],
+                         "failures":  0,
+                         "result":  "PASS"
+                     },
+    "engine_int":  {
+                       "sha256":  "6A9909B50937AE3684FEC20555875C19F470F07A3FE0AAAF7F46F5A6D7510D7C",
+                       "byte_identical":  true,
+                       "minus5_db_preserved":  true,
+                       "result":  "PASS"
+                   },
+    "gearbox":  {
+                    "status":  "PASS",
+                    "reason":  "Bank verified: both MultiSounds use Shuffle mode, four 25% entries, -3 dB parent gain, and compiled condition payload; project XML confirms exact Lgrl bounds.",
+                    "gear_up":  "Lgrl 0.5..1.5",
+                    "gear_dn":  "Lgrl -1.5..-0.5",
+                    "samples":  [
+                                    141,
+                                    157,
+                                    188,
+                                    265
+                                ],
+                    "weights":  "25% each",
+                    "parent_volume_db":  -3,
+                    "bank_verification":  {
+                                              "result":  "PASS",
+                                              "compiled_bank_sha256":  "CE6B46222DBCAEC2FDD29F7EDC9F0EB148B68D10545EA71D5D79575114915F16",
+                                              "binary_verification":  {
+                                                                          "result":  "PASS",
+                                                                          "multisounds":  {
+                                                                                              "e1114a56-0671-439c-8db1-255def67f71b":  {
+                                                                                                                                           "play_mode":  2,
+                                                                                                                                           "max_playback_count":  1,
+                                                                                                                                           "weights":  [
+                                                                                                                                                           25.0,
+                                                                                                                                                           25.0,
+                                                                                                                                                           25.0,
+                                                                                                                                                           25.0
+                                                                                                                                                       ],
+                                                                                                                                           "parent_volume_db":  -3.0,
+                                                                                                                                           "instrument_bytes":  202
+                                                                                                                                       },
+                                                                                              "2eb71a9c-a5e7-4c60-ac44-39b2ddb5d4d3":  {
+                                                                                                                                           "play_mode":  2,
+                                                                                                                                           "max_playback_count":  1,
+                                                                                                                                           "weights":  [
+                                                                                                                                                           25.0,
+                                                                                                                                                           25.0,
+                                                                                                                                                           25.0,
+                                                                                                                                                           25.0
+                                                                                                                                                       ],
+                                                                                                                                           "parent_volume_db":  -3.0,
+                                                                                                                                           "instrument_bytes":  202
+                                                                                                                                       }
+                                                                                          }
+                                                                      },
+                                              "metadata_conditions":  [
+                                                                          {
+                                                                              "instrument":  "gear_up",
+                                                                              "parent_guid":  "{2eb71a9c-a5e7-4c60-ac44-39b2ddb5d4d3}",
+                                                                              "parent_gain_db":  -3,
+                                                                              "condition_guid":  "{8e6310c1-e5ac-41b9-afc1-5f32aa738c67}",
+                                                                              "parameter_guid":  "{b9b6c228-5f0e-4546-8154-87644dfc914e}",
+                                                                              "parameter":  "Lgrl",
+                                                                              "minimum":  0.5,
+                                                                              "maximum":  1.5,
+                                                                              "samples":  [
+                                                                                              141,
+                                                                                              157,
+                                                                                              188,
+                                                                                              265
+                                                                                          ]
+                                                                          },
+                                                                          {
+                                                                              "instrument":  "gear_dn",
+                                                                              "parent_guid":  "{e1114a56-0671-439c-8db1-255def67f71b}",
+                                                                              "parent_gain_db":  -3,
+                                                                              "condition_guid":  "{9ea3f186-517d-49f5-a67b-07c660a7d32e}",
+                                                                              "parameter_guid":  "{b9b6c228-5f0e-4546-8154-87644dfc914e}",
+                                                                              "parameter":  "Lgrl",
+                                                                              "minimum":  -1.5,
+                                                                              "maximum":  -0.5,
+                                                                              "samples":  [
+                                                                                              141,
+                                                                                              157,
+                                                                                              188,
+                                                                                              265
+                                                                                          ]
+                                                                          }
+                                                                      ],
+                                              "binary_parameter_bounds_decompiled":  false,
+                                              "notes":  "Bank parser verifies play_mode=2, max_playback_count=1, four 25% entries, parent -3 dB and 202-byte compiled instrument condition blocks. Exact Lgrl min/max are verified in source FMOD metadata; numeric bounds were not independently decompiled from the condition bytecode."
+                                          }
+                },
+    "check_car":  {
+                      "baseline_errors":  32,
+                      "baseline_warnings":  5,
+                      "v7_2_errors":  32,
+                      "v7_2_warnings":  5,
+                      "diagnostic_differences":  0,
+                      "result":  "PASS"
+                  },
+    "roundtrip":  {
+                      "files":  516,
+                      "missing":  0,
+                      "extra":  0,
+                      "sha256_mismatches":  0,
+                      "result":  "PASS"
+                  },
+    "package":  {
+                    "path":  "D:\\Codex\\2026-12-10\\new-chat-10\\work\\SF25_Experience_audiofix_v7_2_preview.kspkg",
+                    "bytes":  619660459,
+                    "sha256":  "DC3696816928A4F7CF0F845C55E94B69C62164A09306EA8602A2984E4569EB18",
+                    "bank_sha256":  "CE6B46222DBCAEC2FDD29F7EDC9F0EB148B68D10545EA71D5D79575114915F16"
+                },
+    "source_v7_1":  {
+                        "file_count":  2047,
+                        "unchanged_failures":  0,
+                        "timestamps_manually_modified":  false
+                    },
+    "installed":  false
+}

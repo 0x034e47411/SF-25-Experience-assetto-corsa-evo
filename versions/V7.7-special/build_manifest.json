@@ -1,0 +1,14 @@
+﻿{
+  "version": "V7.7-special", "build_date": "2026-12-12", "base_version": "V7.7", "variant": "INT only engine mode",
+  "source_project": "work\\sf25_audiofix_v7_7_special_int_project",
+  "build_tool": "ACECM bundled aceconv.exe", "build_tool_binary_version": "Not exposed by PE version resource or --version; not asserted", "aceconv_bank_vorbis": "0.8",
+  "packages": [{"filename":"SF25_Experience_audiofix_v7_7_special_int_preview.kspkg","source_relative_path":"work\\SF25_Experience_audiofix_v7_7_special_int_preview.kspkg","bytes":619667019,"sha256":"3BF423EAF87927E0CB91B2C6A229B1CC6B8A0768D12AA8BBB645EA407DAF7CAA","source_archive_sha256_match":true,"timestamp_source_archive_match":true,"last_write_time_utc":"2026-12-12T04:23:41.2554883Z"}],
+  "master_bank": {"bytes":66260096,"sha256":"4FFD4C5DEF4EB94EC0FF16B13C99D26D6385284ED044EDB554588638A432E7F5"},
+  "strings_bank": {"sha256":"23AA91E2DDB9838769E3E718281C0BB9D0A7C3DFAA3B71D536564247AB0269CC","matches_v7_7":true},
+  "changes": {
+    "engine_ext": {"event_id":"{bb0e4d6d-b7f8-4cd6-bbe9-eb6ffe455c28}","strategy":"Safe soft mute","EventMixerMaster_volume_db":-80,"event_id_and_event_metadata_preserved":true},
+    "engine_int": {"event_id":"{fcb4f89f-996d-4946-b2b9-a81b26367090}","new_spatializer_id":"{13e9c5c5-d3da-4d2c-9ee5-00ed1ebd9529}","effect_chain_order":["SpatialiserEffect","MixerBusFader","ChannelMixEffect"],"spatializer_matches_transmission":true,"spatializer_parameters":{"stereoPosition":"0","surroundPanDirection":"0","surroundPanExtent":"360","surroundPanRotation":"0","userLFELevel":"-3","stereoSeparation":"60","stereoAxis":"0","minimumDistance":"5","maximumDistance":"30","soundSize":"2","minimumExtent":"40","stereoToSurroundUserPanMode":"1","distanceRolloffType":"3","extentMode":"1","LFEUpmixEnabled":"true","overrideRange":"false"}}
+  },
+  "validation": {"fmodbank_build_exit_code":0,"check_car":{"errors":32,"warnings":5,"exit_code":2,"diagnostics_identical_to_v7_7":true},"roundtrip":{"files":516,"missing":0,"extra":0,"sha256_mismatches":0,"result":"PASS"},"payload_diff_vs_v7_7":["content/cars/us_ferrari_sf_25/sfx/master_bank.bank"],"strings_bank_unchanged":true,"independent_fmod_decompile":"PASS: 6 events; compiled engine_ext master -80 dB; engine_int master effect chain contains a SpatialiserEffect matching Transmission"},
+  "installed":false,"runtime_auditioned":false
+}

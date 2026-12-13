@@ -1,0 +1,83 @@
+{
+  "status": "built_and_offline_verified_install_not_executed_runtime_test_pending",
+  "package": {
+    "path": "D:\\Codex\\2026-12-10\\new-chat-10\\work\\Ferrari_SF25_Sound_Edition_audiofix_v6_1_preview.kspkg",
+    "bytes": 619601035,
+    "sha256": "d29f43977cc6ddf87d26801409facde87903945072f9535658605e6e9aef3bfe",
+    "payload_files": 514
+  },
+  "bank": {
+    "bytes": 66194848,
+    "sha256": "63049303b0408cbebbbeb345a466d3a09bc176094249b0aa2a6bf0c239bb87d7",
+    "v6_sha256": "dd8ecfc500377568f9bbca105aabfefd35a5e58f9895ac627d0b09e6713553ff",
+    "differing_byte_positions_vs_v6": 4
+  },
+  "strings_bank": {
+    "bytes": 4534,
+    "sha256": "c667f5186a976e1acd182639b6d233caae52096d40bd61e61688b91ec26a8417",
+    "preserved_from_v6": true
+  },
+  "offline_validation": {
+    "metadata_xml_files": 808,
+    "objects": 145561,
+    "duplicate_ids": 0,
+    "automation_curves_all_metadata": 3707,
+    "automation_point_refs_all_metadata": 136430,
+    "automation_curves_event_metadata": 3703,
+    "automation_point_refs_event_metadata": 136422,
+    "missing_automation_points": 0,
+    "non_increasing_curves": 0,
+    "bad_point_positions": 0,
+    "transmission": {
+      "file": "D:\\Codex\\2026-12-10\\new-chat-10\\work\\sf25_audiofix_v6_1_project\\metadata\\Event\\{f1a4c148-e104-496d-ab2a-3fd4101b3372}.xml",
+      "mixer_input_id": "{a274aa75-9c10-4674-9a36-767c27d86239}",
+      "mixer_input_volume_db": -6.0012321,
+      "event_master_volume_db": 0.0
+    },
+    "engine_ext": {
+      "file": "D:\\Codex\\2026-12-10\\new-chat-10\\work\\sf25_audiofix_v6_1_project\\metadata\\Event\\{bb0e4d6d-b7f8-4cd6-bbe9-eb6ffe455c28}.xml",
+      "mixer_input_id": "{b366b3d7-bb06-410b-a277-3e2144ea25fc}",
+      "mixer_input_volume_db": 2.998768,
+      "event_master_volume_db": -2.0
+    },
+    "project_changed_files_vs_v6": [
+      "metadata/Event/{f1a4c148-e104-496d-ab2a-3fd4101b3372}.xml"
+    ],
+    "result": "PASS"
+  },
+  "package_validation": {
+    "payload_files": 514,
+    "roundtrip_files": 514,
+    "v6_reference_files": 514,
+    "roundtrip_mismatches": [],
+    "roundtrip_mismatch_count": 0,
+    "changed_files_vs_v6": [
+      "content/cars/us_ferrari_sf_25/sfx/master_bank.bank"
+    ],
+    "changed_file_count_vs_v6": 1,
+    "strings_bank_preserved": true,
+    "bank_sha256_v6": "dd8ecfc500377568f9bbca105aabfefd35a5e58f9895ac627d0b09e6713553ff",
+    "bank_sha256_v6_1": "63049303b0408cbebbbeb345a466d3a09bc176094249b0aa2a6bf0c239bb87d7",
+    "result": "PASS"
+  },
+  "check_car": {
+    "summary": "D:\\Codex\\2026-12-10\\new-chat-10\\work\\Ferrari_SF25_Sound_Edition_audiofix_v6_1_preview.kspkg: 514 files, 1560 references, 32 errors, 5 warnings",
+    "diagnostics_identical_to_v6": true,
+    "errors": 32,
+    "warnings": 5,
+    "exit_code": 2
+  },
+  "installation": {
+    "status": "NOT_EXECUTED",
+    "active_package_path": "C:\\Users\\zhuan\\Saved Games\\ACE\\mods\\Ferrari_SF25_Sound_Edition.kspkg",
+    "active_package_sha256_after_attempts": "beba94de90cfaa111159cb01809cb2117f3e8d3783e0dab880b79fd2e4c6ce10",
+    "active_package_still_v6": true,
+    "rollback_backup_path": "D:\\Codex\\2026-12-10\\new-chat-10\\work\\backup\\Ferrari_SF25_Sound_Edition.V6_pre_V6.1_rollback_20261211_0142.kspkg",
+    "rollback_backup_created": false,
+    "default_sandbox_result": "CreateProcess rejected the install command: Rejected(... blocked by policy).",
+    "escalation_result": "approval policy is Never; reject command \u2014 escalated permissions cannot be requested when approval policy is Never.",
+    "install_script_executed": false,
+    "runtime_listening_test": false
+  },
+  "runtime_listening_test": false
+}

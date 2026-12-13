@@ -1,0 +1,8 @@
+﻿{
+ "version":"V7.7","archive_date":"2026-12-12","archive_root":"D:\\SF-25 Experience\\versions\\V7.7",
+ "packages":[{"file":"SF25_Experience_audiofix_v7_7_preview.kspkg","bytes":619666699,"sha256":"8FE095C49D0CD56B55547844C0D0D002AA4C88E1D07647CFD7F840739DC472DE","source_archive_hash_match":true,"source_archive_timestamp_match":true,"last_write_time_utc":"2026-12-12T04:09:18.0428080Z"}],
+ "master_bank":{"bytes":66259776,"sha256":"7EF69D401671EE73DE0B3AB460B623CD77BEA8018C5CC1C96B93277309D4CBCE"},
+ "strings_bank":{"bytes":4534,"sha256":"23AA91E2DDB9838769E3E718281C0BB9D0A7C3DFAA3B71D536564247AB0269CC"},
+ "package_copy_verification":"PASS","roundtrip":"PASS: 516 files; 0 missing; 0 extra; 0 SHA-256 mismatches","check_car":"32 errors / 5 warnings; same diagnostic set as V7.6; exit code 2",
+ "installed":false,"runtime_auditioned":false
+}

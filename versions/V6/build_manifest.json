@@ -1,0 +1,86 @@
+{
+  "status": "installed_v6_runtime_listening_test_pending",
+  "package": {
+    "path": "D:\\Codex\\2026-12-10\\new-chat-10\\work\\Ferrari_SF25_Sound_Edition_audiofix_v6_final_preview.kspkg",
+    "bytes": 619601035,
+    "sha256": "beba94de90cfaa111159cb01809cb2117f3e8d3783e0dab880b79fd2e4c6ce10",
+    "payload_files": 514
+  },
+  "installed": {
+    "path": "C:\\Users\\zhuan\\Saved Games\\ACE\\mods\\Ferrari_SF25_Sound_Edition.kspkg",
+    "bytes": 619601035,
+    "sha256": "beba94de90cfaa111159cb01809cb2117f3e8d3783e0dab880b79fd2e4c6ce10",
+    "matches_candidate": true
+  },
+  "rollback": {
+    "path": "D:\\Codex\\2026-12-10\\new-chat-10\\work\\backup\\Ferrari_SF25_Sound_Edition.V5_pre_V6_rollback_20261211_0129.kspkg",
+    "bytes": 619601035,
+    "sha256": "70e341fdafe4f09bf6356a290b097c1450d7b95f9c8e732bb1453d36bcade25f",
+    "exact_pre_v6_copy": true
+  },
+  "retained_active_v5_mesh": {
+    "path": "content/cars/us_ferrari_sf_25/meshes/ferrari_sf25_interior.mesh",
+    "sha256": "a4052f81a40e36b611d8a9c830aac6cc49a4330f0ae86b8bffcc55b66135b80f"
+  },
+  "bank": {
+    "bytes": 66194848,
+    "sha256": "dd8ecfc500377568f9bbca105aabfefd35a5e58f9895ac627d0b09e6713553ff"
+  },
+  "strings_bank": {
+    "bytes": 4534,
+    "sha256": "c667f5186a976e1acd182639b6d233caae52096d40bd61e61688b91ec26a8417",
+    "preserved_from_v5": true
+  },
+  "package_unpack_roundtrip_match": true,
+  "only_package_file_changed_vs_preinstall_active_package": "content/cars/us_ferrari_sf_25/sfx/master_bank.bank",
+  "offline_validation": {
+    "metadata_xml_files": 808,
+    "event_xml_files": 7,
+    "objects": 145561,
+    "duplicate_ids": 0,
+    "automation_curves_all_metadata": 3707,
+    "automation_point_refs_all_metadata": 136430,
+    "automation_curves_event_metadata": 3703,
+    "automation_point_refs_event_metadata": 136422,
+    "missing_automation_points": 0,
+    "non_increasing_curves": 0,
+    "bad_point_positions": 0,
+    "transmission": {
+      "drivetrain_speed_curves": 311,
+      "curve_types": {
+        "volume": 161,
+        "pitch": 150
+      },
+      "automation_points": 27625,
+      "parameter_min": 0.0,
+      "parameter_max": 360.0,
+      "parameter_initial": 191.428571,
+      "coordinate_domain": [
+        65,
+        360
+      ],
+      "all_curve_domains_valid": true,
+      "all_volume_edges_at_minus80db": true,
+      "endpoint_errors": [],
+      "event_master_gain_db": 0.0
+    },
+    "engine_ext": {
+      "mixer_input_count": 1,
+      "mixer_input_gain_db": [
+        2.998768
+      ]
+    },
+    "result": "PASS"
+  },
+  "aceconv_check_car": {
+    "files": 514,
+    "references": 1560,
+    "errors": 32,
+    "warnings": 5,
+    "diagnostics_identical_to_v5": true,
+    "exit_code": 2,
+    "classification": "same pre-existing camera, inline physics and setup-limit diagnostics as V5"
+  },
+  "runtime_listening_test": false,
+  "install_process_check": "no Assetto Corsa EVO game process detected before installation"
+}

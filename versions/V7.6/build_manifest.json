@@ -1,0 +1,18 @@
+﻿{
+  "version": "V7.6", "build_date": "2026-12-12", "base_version": "V7.5",
+  "source_project": "work\\sf25_audiofix_v7_6_project",
+  "build_tool": "ACECM bundled aceconv.exe", "build_tool_binary_version": "Not exposed by PE version resource or --version; not asserted", "aceconv_bank_vorbis": "0.8",
+  "packages": [
+    {"filename":"SF25_Experience_audiofix_v7_6_final.kspkg","source_relative_path":"work\\SF25_Experience_audiofix_v7_6_final.kspkg","bytes":619661739,"sha256":"8BEC67239C9DF9612723E6928F05DCDE9726405A3611AACEE6C72E1AB36D5E31","source_archive_sha256_match":true,"timestamp_source_archive_match":true,"last_write_time_utc":"2026-12-12T03:54:53.0650443Z"},
+    {"filename":"SF25_Experience_audiofix_v7_6_preview.kspkg","source_relative_path":"work\\SF25_Experience_audiofix_v7_6_preview.kspkg","bytes":619661739,"sha256":"8BEC67239C9DF9612723E6928F05DCDE9726405A3611AACEE6C72E1AB36D5E31","source_archive_sha256_match":true,"timestamp_source_archive_match":true,"last_write_time_utc":"2026-12-12T03:54:53.0650443Z"}
+  ],
+  "master_bank": {"bytes":66254816,"sha256":"1C4401BD4D9BA49C61D3A7C98D09DDF293A3F8011572DC51A4197A4778EFBCF3"},
+  "strings_bank": {"bytes":4534,"sha256":"23AA91E2DDB9838769E3E718281C0BB9D0A7C3DFAA3B71D536564247AB0269CC"},
+  "changes": {
+    "engine_ext": {"high_layer_offset_semitones":-7,"high_layer_curve_count":2,"cone_angle_curve_count":50,"cone_angle_compensation_semitones":1.67,"points_clamped_to_compiler_minimum":8,"compiler_minimum_semitones":-24,"source_audio_assets_changed":false},
+    "gearbox": {"parameter":"drivetrain_speed","condition_minimum":0,"condition_maximum":55,"condition_count":2,"multisounds":2,"sounds_per_multisound":4,"shuffle":2,"weights":[25,25,25,25],"parent_gain_db":3},
+    "transmission": {"MixerInput_volume_db_from":0,"MixerInput_volume_db_to":-0.3}
+  },
+  "validation": {"check_car":{"errors":32,"warnings":5,"exit_code":2,"diagnostics_identical_to_v7_5":true},"roundtrip":{"files":516,"missing":0,"extra":0,"sha256_mismatches":0,"result":"PASS"}},
+  "installed":false,"runtime_auditioned":false
+}

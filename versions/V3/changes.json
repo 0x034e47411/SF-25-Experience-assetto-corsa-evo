@@ -1,0 +1,2307 @@
+{
+  "version": "audiofix_v3",
+  "project": "D:\\Codex\\2026-12-10\\new-chat-10\\work\\sf25_audiofix_v3_project",
+  "transmission_master_gain_db": {
+    "v1": 4.0,
+    "v3": 2.0,
+    "additional_delta_db": -2.0
+  },
+  "transmission_existing_eq": {
+    "highGain_db": -3.0,
+    "highCrossover_hz": 5000.0
+  },
+  "transmission_existing_spatializer_id": "{5fcc2c94-9a6b-4d0f-aa97-3b3a00a723ac}",
+  "engine_int_mixer_input_gain_db_preserved": 4.7269325,
+  "loop_crossfade": {
+    "method": "20 ms tail-to-head overlap crossfade; merges overlap into loop and shortens source by 20 ms",
+    "sample_rate_hz": 48000,
+    "format": "stereo PCM16 WAV",
+    "seam_threshold_normalized": 0.03,
+    "crossfade_ms": 20.0,
+    "eligible_loop_assets_processed": 137,
+    "AudioFile_metadata_entries_updated": 137,
+    "median_seam_step_before_normalized": 0.042446396855097095,
+    "median_seam_step_after_normalized": 0.027371069339628618,
+    "boundary_validation": {
+      "method": "Compared each new loop wrap sample step against the original WAV natural adjacent-frame step distribution; offline waveform metric, not subjective listening.",
+      "median_wrap_step_before_normalized": 0.042446396855097095,
+      "median_wrap_step_after_normalized": 0.027371069339628618,
+      "median_reduction_percent": 35.52,
+      "p95_wrap_step_before_normalized": 0.0759981141989702,
+      "p95_wrap_step_after_normalized": 0.06527602242556986,
+      "p95_reduction_percent": 14.11,
+      "new_wrap_step_within_original_source_p99": 135,
+      "samples_evaluated": 137
+    }
+  },
+  "loop_asset_audit": [
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzz_2.wav",
+      "parameters": [
+        "rpms"
+      ],
+      "references_in_engine_int": 2,
+      "global_references_all_looped": 2,
+      "original_frames": 48303,
+      "new_frames": 47343,
+      "duration_before_s": 1.0063125,
+      "duration_after_s": 0.9863125,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.0927890011632321,
+      "seam_step_after_normalized": 0.007721007576808663,
+      "sha256_after": "2254f3ea47d3c52732d6c2498b67e6f9b3a264d24b89c376cc62c8584fb98bd6"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz.wav",
+      "parameters": [
+        "rpms"
+      ],
+      "references_in_engine_int": 2,
+      "global_references_all_looped": 2,
+      "original_frames": 176525,
+      "new_frames": 175565,
+      "duration_before_s": 3.677604166666667,
+      "duration_after_s": 3.6576041666666668,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.05834726304959086,
+      "seam_step_after_normalized": 0.03427125382189596,
+      "sha256_after": "e1626bf0953106f80091a72299ae38e42d203a5e5bdc451fba14761dbeb1f78c"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_10.wav",
+      "parameters": [
+        "rpms"
+      ],
+      "references_in_engine_int": 2,
+      "global_references_all_looped": 2,
+      "original_frames": 158124,
+      "new_frames": 157164,
+      "duration_before_s": 3.29425,
+      "duration_after_s": 3.27425,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.04036834273725699,
+      "seam_step_after_normalized": 0.020981362076119947,
+      "sha256_after": "758295f91df33f2fc059b7082edf84713670f4b5fec57a14e178bb6650c43531"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_12.wav",
+      "parameters": [
+        "rpms"
+      ],
+      "references_in_engine_int": 2,
+      "global_references_all_looped": 2,
+      "original_frames": 169464,
+      "new_frames": 168504,
+      "duration_before_s": 3.5305,
+      "duration_after_s": 3.5105,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.0403068357561729,
+      "seam_step_after_normalized": 0.04558395638038629,
+      "sha256_after": "9406c85309602612fe8dacb97cd9ff78fac5aac58b5f383910579a171c9d902f"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_2.wav",
+      "parameters": [
+        "rpms"
+      ],
+      "references_in_engine_int": 2,
+      "global_references_all_looped": 2,
+      "original_frames": 158068,
+      "new_frames": 157108,
+      "duration_before_s": 3.293083333333333,
+      "duration_after_s": 3.273083333333333,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.0317480512400178,
+      "seam_step_after_normalized": 0.026621003098309018,
+      "sha256_after": "be7e267cdd91557119b7d8278ef3cae618dc2246053e2e23a182a21be867b08f"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_3.wav",
+      "parameters": [
+        "rpms"
+      ],
+      "references_in_engine_int": 2,
+      "global_references_all_looped": 2,
+      "original_frames": 172111,
+      "new_frames": 171151,
+      "duration_before_s": 3.5856458333333334,
+      "duration_after_s": 3.5656458333333334,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.035104421983501645,
+      "seam_step_after_normalized": 0.01356883044981158,
+      "sha256_after": "7b7d3c178a25ddd34266c721146bca718c7fc9b5facf0282ecdc06c72bf4d89f"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_4.wav",
+      "parameters": [
+        "rpms"
+      ],
+      "references_in_engine_int": 2,
+      "global_references_all_looped": 2,
+      "original_frames": 157928,
+      "new_frames": 156968,
+      "duration_before_s": 3.2901666666666665,
+      "duration_after_s": 3.270166666666667,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.03846244068761052,
+      "seam_step_after_normalized": 0.023658505179827035,
+      "sha256_after": "fc2c71bca490ea057d54adf39a85ed644b3168433fe4006586f9c9a9fd724efb"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz.wav",
+      "parameters": [
+        "rpms"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 164238,
+      "new_frames": 163278,
+      "duration_before_s": 3.421625,
+      "duration_after_s": 3.401625,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.08364810268420243,
+      "seam_step_after_normalized": 0.016691971483397745,
+      "sha256_after": "df0c409cb9b212abd882a6938ebd3c976fae9f577a59f11f28395f4e0a6a7c62"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_11.wav",
+      "parameters": [
+        "rpms"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 160784,
+      "new_frames": 159824,
+      "duration_before_s": 3.349666666666667,
+      "duration_after_s": 3.3296666666666668,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.053207202732702394,
+      "seam_step_after_normalized": 0.030734170961502702,
+      "sha256_after": "1ddff37f603a78f2fc2cc299a9c99276013a87f60569a8284bacf0d3d56103e0"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_13.wav",
+      "parameters": [
+        "rpms"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 148654,
+      "new_frames": 147694,
+      "duration_before_s": 3.0969583333333333,
+      "duration_after_s": 3.0769583333333332,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.0347159952964473,
+      "seam_step_after_normalized": 0.06108052665505023,
+      "sha256_after": "44a3dd2b4464de74b5eafa3deb9bd0330ea1a1ede2e3b929391378f43206b380"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_14.wav",
+      "parameters": [
+        "rpms"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 224172,
+      "new_frames": 223212,
+      "duration_before_s": 4.67025,
+      "duration_after_s": 4.65025,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.04105163310600298,
+      "seam_step_after_normalized": 0.03553698265847689,
+      "sha256_after": "aa5001bcdce325f6f1519d437b1927bdee5ede1f2a969824a17b85b31849316f"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_15.wav",
+      "parameters": [
+        "rpms"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 164680,
+      "new_frames": 163720,
+      "duration_before_s": 3.430833333333333,
+      "duration_after_s": 3.410833333333333,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.030301388788421188,
+      "seam_step_after_normalized": 0.05267182808802939,
+      "sha256_after": "3f363e832a61076c6eeff295c1f85114cd00c00d8225f373f7016b3570ea5dae"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_2.wav",
+      "parameters": [
+        "rpms"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 159960,
+      "new_frames": 159000,
+      "duration_before_s": 3.3325,
+      "duration_after_s": 3.3125,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.049758066534590875,
+      "seam_step_after_normalized": 0.04193365097930372,
+      "sha256_after": "b674cc1555ab5ca800d663d5566799f9a53080b3d689b5ce0892a7a0c6445ccc"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_5.wav",
+      "parameters": [
+        "rpms"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 165360,
+      "new_frames": 164400,
+      "duration_before_s": 3.445,
+      "duration_after_s": 3.425,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.030735080023408967,
+      "seam_step_after_normalized": 0.03965797732358675,
+      "sha256_after": "c24f0c6e3d7878371e758bad9fb0061fcba7a5159bd0349efe8040b016186c2c"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_6.wav",
+      "parameters": [
+        "rpms"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 153700,
+      "new_frames": 152740,
+      "duration_before_s": 3.2020833333333334,
+      "duration_after_s": 3.1820833333333334,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.031104838464414378,
+      "seam_step_after_normalized": 0.02387375917505721,
+      "sha256_after": "7879bed90db0e907f524daa74657ed4452f9cb7e071644c4cbb74597ad7a1c03"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_9.wav",
+      "parameters": [
+        "rpms"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 154085,
+      "new_frames": 153125,
+      "duration_before_s": 3.2101041666666665,
+      "duration_after_s": 3.1901041666666665,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.06749398969674293,
+      "seam_step_after_normalized": 0.058607902407165964,
+      "sha256_after": "091d51f7619986040791cfe8e08c1bce55d53790a719560b5df238f1cd52f3fb"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_12.wav",
+      "parameters": [
+        "Lgo1",
+        "rpms"
+      ],
+      "references_in_engine_int": 2,
+      "global_references_all_looped": 2,
+      "original_frames": 158068,
+      "new_frames": 157108,
+      "duration_before_s": 3.293083333333333,
+      "duration_after_s": 3.273083333333333,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.0317480512400178,
+      "seam_step_after_normalized": 0.026621003098309018,
+      "sha256_after": "be7e267cdd91557119b7d8278ef3cae618dc2246053e2e23a182a21be867b08f"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_3.wav",
+      "parameters": [
+        "Lgi4",
+        "Lgi7",
+        "Lvs5",
+        "Lvs6",
+        "Lvs8",
+        "rpms"
+      ],
+      "references_in_engine_int": 11,
+      "global_references_all_looped": 11,
+      "original_frames": 158124,
+      "new_frames": 157164,
+      "duration_before_s": 3.29425,
+      "duration_after_s": 3.27425,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.04036834273725699,
+      "seam_step_after_normalized": 0.020981362076119947,
+      "sha256_after": "758295f91df33f2fc059b7082edf84713670f4b5fec57a14e178bb6650c43531"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_4.wav",
+      "parameters": [
+        "rpms"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 176525,
+      "new_frames": 175565,
+      "duration_before_s": 3.677604166666667,
+      "duration_after_s": 3.6576041666666668,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.05834726304959086,
+      "seam_step_after_normalized": 0.03427125382189596,
+      "sha256_after": "e1626bf0953106f80091a72299ae38e42d203a5e5bdc451fba14761dbeb1f78c"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_5.wav",
+      "parameters": [
+        "Lgi7",
+        "Lgo1",
+        "Lvs6",
+        "Lvs8",
+        "rpms"
+      ],
+      "references_in_engine_int": 8,
+      "global_references_all_looped": 8,
+      "original_frames": 157928,
+      "new_frames": 156968,
+      "duration_before_s": 3.2901666666666665,
+      "duration_after_s": 3.270166666666667,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.03846244068761052,
+      "seam_step_after_normalized": 0.023658505179827035,
+      "sha256_after": "fc2c71bca490ea057d54adf39a85ed644b3168433fe4006586f9c9a9fd724efb"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_7.wav",
+      "parameters": [
+        "rpms"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 172111,
+      "new_frames": 171151,
+      "duration_before_s": 3.5856458333333334,
+      "duration_after_s": 3.5656458333333334,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.035104421983501645,
+      "seam_step_after_normalized": 0.01356883044981158,
+      "sha256_after": "7b7d3c178a25ddd34266c721146bca718c7fc9b5facf0282ecdc06c72bf4d89f"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_9.wav",
+      "parameters": [
+        "rpms"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 169464,
+      "new_frames": 168504,
+      "duration_before_s": 3.5305,
+      "duration_after_s": 3.5105,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.0403068357561729,
+      "seam_step_after_normalized": 0.04558395638038629,
+      "sha256_after": "9406c85309602612fe8dacb97cd9ff78fac5aac58b5f383910579a171c9d902f"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz.wav",
+      "parameters": [
+        "Lgi2",
+        "Lgi4",
+        "Lgi5",
+        "Lgi7",
+        "Lgi8",
+        "Lgo6",
+        "rpms"
+      ],
+      "references_in_engine_int": 9,
+      "global_references_all_looped": 9,
+      "original_frames": 157762,
+      "new_frames": 156802,
+      "duration_before_s": 3.2867083333333333,
+      "duration_after_s": 3.2667083333333333,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.04444081384036468,
+      "seam_step_after_normalized": 0.039014238107556394,
+      "sha256_after": "b7d91bcbcfe9907217a565a4778b800dbef62759b40960e68a7f734cee485edb"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_13.wav",
+      "parameters": [
+        "rpms"
+      ],
+      "references_in_engine_int": 2,
+      "global_references_all_looped": 2,
+      "original_frames": 151494,
+      "new_frames": 150534,
+      "duration_before_s": 3.156125,
+      "duration_after_s": 3.136125,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.037447257005171944,
+      "seam_step_after_normalized": 0.053994039561990705,
+      "sha256_after": "e69797c66da99811fe84722ed8640abc24f8c3125016207bd40f3f4165bc4b6b"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_14.wav",
+      "parameters": [
+        "rpms"
+      ],
+      "references_in_engine_int": 2,
+      "global_references_all_looped": 2,
+      "original_frames": 185428,
+      "new_frames": 184468,
+      "duration_before_s": 3.8630833333333334,
+      "duration_after_s": 3.8430833333333334,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.05921486039082494,
+      "seam_step_after_normalized": 0.024409656127016007,
+      "sha256_after": "afb34160b87278705df6dad1fa70671ed58a60c598af13eb2062ebd064553f0c"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_15.wav",
+      "parameters": [
+        "rpms"
+      ],
+      "references_in_engine_int": 2,
+      "global_references_all_looped": 2,
+      "original_frames": 157762,
+      "new_frames": 156802,
+      "duration_before_s": 3.2867083333333333,
+      "duration_after_s": 3.2667083333333333,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.03823454304117644,
+      "seam_step_after_normalized": 0.029557814432414217,
+      "sha256_after": "9cbaaf7d45f47e3a95aac142770d3f0c71f9ddaf66fa6c9a0943e30562400118"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_16.wav",
+      "parameters": [
+        "rpms"
+      ],
+      "references_in_engine_int": 2,
+      "global_references_all_looped": 2,
+      "original_frames": 144108,
+      "new_frames": 143148,
+      "duration_before_s": 3.00225,
+      "duration_after_s": 2.98225,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.03251783635760219,
+      "seam_step_after_normalized": 0.029706632572586256,
+      "sha256_after": "17c6856014ffb3481f0c541f9d2d3e75c8c0bfec6b243e97263cd5a491cb1b97"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_22.wav",
+      "parameters": [
+        "Lgi2",
+        "Lgo1",
+        "rpms"
+      ],
+      "references_in_engine_int": 4,
+      "global_references_all_looped": 4,
+      "original_frames": 181452,
+      "new_frames": 180492,
+      "duration_before_s": 3.78025,
+      "duration_after_s": 3.76025,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.04376762282140151,
+      "seam_step_after_normalized": 0.04624294285158115,
+      "sha256_after": "18a1249e1aec8750b4265ae4a98a30119c54f94e39b8367e7c53c5f4664c643f"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_24.wav",
+      "parameters": [
+        "rpms"
+      ],
+      "references_in_engine_int": 2,
+      "global_references_all_looped": 2,
+      "original_frames": 183165,
+      "new_frames": 182205,
+      "duration_before_s": 3.8159375,
+      "duration_after_s": 3.7959375,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.03126127814387927,
+      "seam_step_after_normalized": 0.0961548062709869,
+      "sha256_after": "730745caeb7944a768796181f16df504722c39bbba943a287923740601751758"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_25.wav",
+      "parameters": [
+        "Lgi5",
+        "Lgi7",
+        "Lgi8",
+        "Lgo6",
+        "rpms"
+      ],
+      "references_in_engine_int": 6,
+      "global_references_all_looped": 6,
+      "original_frames": 144108,
+      "new_frames": 143148,
+      "duration_before_s": 3.00225,
+      "duration_after_s": 2.98225,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.03792495204935708,
+      "seam_step_after_normalized": 0.03576505221503595,
+      "sha256_after": "2dde96cd7f5ae87d85ab4c55accc8b2b9eb27bfba5dee8800c299f4f5da8d8bb"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_27.wav",
+      "parameters": [
+        "Lgi2",
+        "Lgo1",
+        "rpms"
+      ],
+      "references_in_engine_int": 4,
+      "global_references_all_looped": 4,
+      "original_frames": 179391,
+      "new_frames": 178431,
+      "duration_before_s": 3.7373125,
+      "duration_after_s": 3.7173125,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.0683584553792949,
+      "seam_step_after_normalized": 0.04635146960080879,
+      "sha256_after": "190df0a90e0b2506065bc7df6b2abb44f4d0dad4e563effb34a114b7ac7c02cd"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_28.wav",
+      "parameters": [
+        "rpms"
+      ],
+      "references_in_engine_int": 2,
+      "global_references_all_looped": 2,
+      "original_frames": 183165,
+      "new_frames": 182205,
+      "duration_before_s": 3.8159375,
+      "duration_after_s": 3.7959375,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.03010453513798821,
+      "seam_step_after_normalized": 0.10456430762786892,
+      "sha256_after": "58ec647136edc1383ffd8fa1ca66ba9c900b34597ec2665084120a5d23b4a9b8"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_29.wav",
+      "parameters": [
+        "Lgi8",
+        "rpms"
+      ],
+      "references_in_engine_int": 3,
+      "global_references_all_looped": 3,
+      "original_frames": 153700,
+      "new_frames": 152740,
+      "duration_before_s": 3.2020833333333334,
+      "duration_after_s": 3.1820833333333334,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.031104838464414378,
+      "seam_step_after_normalized": 0.02387375917505721,
+      "sha256_after": "7879bed90db0e907f524daa74657ed4452f9cb7e071644c4cbb74597ad7a1c03"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_3.wav",
+      "parameters": [
+        "rpms"
+      ],
+      "references_in_engine_int": 2,
+      "global_references_all_looped": 2,
+      "original_frames": 178099,
+      "new_frames": 177139,
+      "duration_before_s": 3.710395833333333,
+      "duration_after_s": 3.6903958333333335,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.03387341196835302,
+      "seam_step_after_normalized": 0.016851230764859813,
+      "sha256_after": "7847d5e0546e5a1bb8435a78023d9ea18222be9d6baa672665b18b89d1a4eae0"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_30.wav",
+      "parameters": [
+        "rpms"
+      ],
+      "references_in_engine_int": 2,
+      "global_references_all_looped": 2,
+      "original_frames": 181452,
+      "new_frames": 180492,
+      "duration_before_s": 3.78025,
+      "duration_after_s": 3.76025,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.04629436132628153,
+      "seam_step_after_normalized": 0.04314016699141973,
+      "sha256_after": "049bfed673e5b5117d026aa124c2787bf042192e39d544d00c645d9083b273f1"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_32.wav",
+      "parameters": [
+        "Lgi7",
+        "Lgi8",
+        "Lgo6",
+        "rpms"
+      ],
+      "references_in_engine_int": 5,
+      "global_references_all_looped": 5,
+      "original_frames": 165360,
+      "new_frames": 164400,
+      "duration_before_s": 3.445,
+      "duration_after_s": 3.425,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.030735080023408967,
+      "seam_step_after_normalized": 0.03965797732358675,
+      "sha256_after": "c24f0c6e3d7878371e758bad9fb0061fcba7a5159bd0349efe8040b016186c2c"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_34.wav",
+      "parameters": [
+        "Lgi2",
+        "Lgi7",
+        "Lgi8",
+        "Lgo1",
+        "rpms"
+      ],
+      "references_in_engine_int": 6,
+      "global_references_all_looped": 6,
+      "original_frames": 154085,
+      "new_frames": 153125,
+      "duration_before_s": 3.2101041666666665,
+      "duration_after_s": 3.1901041666666665,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.06749398969674293,
+      "seam_step_after_normalized": 0.058607902407165964,
+      "sha256_after": "091d51f7619986040791cfe8e08c1bce55d53790a719560b5df238f1cd52f3fb"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_36.wav",
+      "parameters": [
+        "Lgi8",
+        "rpms"
+      ],
+      "references_in_engine_int": 3,
+      "global_references_all_looped": 3,
+      "original_frames": 159960,
+      "new_frames": 159000,
+      "duration_before_s": 3.3325,
+      "duration_after_s": 3.3125,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.049758066534590875,
+      "seam_step_after_normalized": 0.04193365097930372,
+      "sha256_after": "b674cc1555ab5ca800d663d5566799f9a53080b3d689b5ce0892a7a0c6445ccc"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_38.wav",
+      "parameters": [
+        "Lgi7",
+        "Lgi8",
+        "rpms"
+      ],
+      "references_in_engine_int": 4,
+      "global_references_all_looped": 4,
+      "original_frames": 151494,
+      "new_frames": 150534,
+      "duration_before_s": 3.156125,
+      "duration_after_s": 3.136125,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.04826222555711853,
+      "seam_step_after_normalized": 0.06952872807504681,
+      "sha256_after": "eac6b7f791997b3c9b5496ca3e4607ebd9160b8769acedefee8e987851c6e552"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_39.wav",
+      "parameters": [
+        "Lgi2",
+        "Lgi8",
+        "Lgo1",
+        "rpms"
+      ],
+      "references_in_engine_int": 5,
+      "global_references_all_looped": 5,
+      "original_frames": 160784,
+      "new_frames": 159824,
+      "duration_before_s": 3.349666666666667,
+      "duration_after_s": 3.3296666666666668,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.053207202732702394,
+      "seam_step_after_normalized": 0.030734170961502702,
+      "sha256_after": "1ddff37f603a78f2fc2cc299a9c99276013a87f60569a8284bacf0d3d56103e0"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_4.wav",
+      "parameters": [
+        "rpms"
+      ],
+      "references_in_engine_int": 2,
+      "global_references_all_looped": 2,
+      "original_frames": 179391,
+      "new_frames": 178431,
+      "duration_before_s": 3.7373125,
+      "duration_after_s": 3.7173125,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.056217031950406615,
+      "seam_step_after_normalized": 0.04005288839047846,
+      "sha256_after": "48904ac43659c4c78aee12f5f77e068fc931649efcead6d1189a30d1ef6c1840"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_42.wav",
+      "parameters": [
+        "Lgi8",
+        "rpms"
+      ],
+      "references_in_engine_int": 3,
+      "global_references_all_looped": 3,
+      "original_frames": 164238,
+      "new_frames": 163278,
+      "duration_before_s": 3.421625,
+      "duration_after_s": 3.401625,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.08364810268420243,
+      "seam_step_after_normalized": 0.016691971483397745,
+      "sha256_after": "df0c409cb9b212abd882a6938ebd3c976fae9f577a59f11f28395f4e0a6a7c62"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_5.wav",
+      "parameters": [
+        "Lgi2",
+        "Lgo1",
+        "rpms"
+      ],
+      "references_in_engine_int": 4,
+      "global_references_all_looped": 4,
+      "original_frames": 185428,
+      "new_frames": 184468,
+      "duration_before_s": 3.8630833333333334,
+      "duration_after_s": 3.8430833333333334,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.0669732987491808,
+      "seam_step_after_normalized": 0.016150056891592105,
+      "sha256_after": "d2d659473fe556f36dda52617bf7fe3c6ec49b170a51312d7526be4ed3fa2e30"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_6.wav",
+      "parameters": [
+        "Lgi8",
+        "Lgo1",
+        "rpms"
+      ],
+      "references_in_engine_int": 4,
+      "global_references_all_looped": 4,
+      "original_frames": 164680,
+      "new_frames": 163720,
+      "duration_before_s": 3.430833333333333,
+      "duration_after_s": 3.410833333333333,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.030301388788421188,
+      "seam_step_after_normalized": 0.05267182808802939,
+      "sha256_after": "3f363e832a61076c6eeff295c1f85114cd00c00d8225f373f7016b3570ea5dae"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_7.wav",
+      "parameters": [
+        "Lgi8",
+        "Lgo1",
+        "rpms"
+      ],
+      "references_in_engine_int": 4,
+      "global_references_all_looped": 4,
+      "original_frames": 148654,
+      "new_frames": 147694,
+      "duration_before_s": 3.0969583333333333,
+      "duration_after_s": 3.0769583333333332,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.0347159952964473,
+      "seam_step_after_normalized": 0.06108052665505023,
+      "sha256_after": "44a3dd2b4464de74b5eafa3deb9bd0330ea1a1ede2e3b929391378f43206b380"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_8.wav",
+      "parameters": [
+        "Lgi2",
+        "Lgi4",
+        "Lgi5",
+        "Lgi7",
+        "Lgi8",
+        "Lgo1",
+        "Lgo6",
+        "rpms"
+      ],
+      "references_in_engine_int": 9,
+      "global_references_all_looped": 9,
+      "original_frames": 224172,
+      "new_frames": 223212,
+      "duration_before_s": 4.67025,
+      "duration_after_s": 4.65025,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.04105163310600298,
+      "seam_step_after_normalized": 0.03553698265847689,
+      "sha256_after": "aa5001bcdce325f6f1519d437b1927bdee5ede1f2a969824a17b85b31849316f"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_9.wav",
+      "parameters": [
+        "Lgi2",
+        "Lgi5",
+        "Lgi7",
+        "Lgi8",
+        "Lgo6",
+        "rpms"
+      ],
+      "references_in_engine_int": 7,
+      "global_references_all_looped": 7,
+      "original_frames": 145626,
+      "new_frames": 144666,
+      "duration_before_s": 3.033875,
+      "duration_after_s": 3.013875,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.03847907198550244,
+      "seam_step_after_normalized": 0.011274582839700396,
+      "sha256_after": "294795d222cc7c185290d1ef256e2f8089745dfe1efb5e18737c4e619af5ca04"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_14.wav",
+      "parameters": [
+        "Lvs6"
+      ],
+      "references_in_engine_int": 2,
+      "global_references_all_looped": 2,
+      "original_frames": 99481,
+      "new_frames": 98521,
+      "duration_before_s": 2.0725208333333334,
+      "duration_after_s": 2.0525208333333333,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.05625960016449758,
+      "seam_step_after_normalized": 0.030312313221818106,
+      "sha256_after": "329ce37dcc126b95034d648db458e97465f81c0c40da621091d6926d106ea2f8"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_21.wav",
+      "parameters": [
+        "Lvs5"
+      ],
+      "references_in_engine_int": 2,
+      "global_references_all_looped": 2,
+      "original_frames": 302041,
+      "new_frames": 301081,
+      "duration_before_s": 6.292520833333334,
+      "duration_after_s": 6.272520833333333,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.03323912071847325,
+      "seam_step_after_normalized": 0.05613181526768924,
+      "sha256_after": "a0b43dced86e58edada04f423fb1bf8b38d5c35897f6321c901c2dbd453a01c9"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_22.wav",
+      "parameters": [
+        "Lgi4"
+      ],
+      "references_in_engine_int": 2,
+      "global_references_all_looped": 2,
+      "original_frames": 214161,
+      "new_frames": 213201,
+      "duration_before_s": 4.4616875,
+      "duration_after_s": 4.4416875,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.04364446871937481,
+      "seam_step_after_normalized": 0.024361668633514442,
+      "sha256_after": "4bc4b463a2ce76abcd02e5f49963d723235d0250ec7c7f503376e6d1ff8baafb"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_23.wav",
+      "parameters": [
+        "Lvs3"
+      ],
+      "references_in_engine_int": 2,
+      "global_references_all_looped": 2,
+      "original_frames": 85592,
+      "new_frames": 84632,
+      "duration_before_s": 1.7831666666666666,
+      "duration_after_s": 1.7631666666666668,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.04222664694552663,
+      "seam_step_after_normalized": 0.03337547505590688,
+      "sha256_after": "ddb11317607998f943638ed51e3e4c9e79fbb2c58f28793ff0b62a54983b373f"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_27.wav",
+      "parameters": [
+        "Lvs8"
+      ],
+      "references_in_engine_int": 2,
+      "global_references_all_looped": 2,
+      "original_frames": 95502,
+      "new_frames": 94542,
+      "duration_before_s": 1.989625,
+      "duration_after_s": 1.969625,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.052317890853968534,
+      "seam_step_after_normalized": 0.02534982263857589,
+      "sha256_after": "4ef1490730410fad16012cde3e251927ea69ab6a6b17c4294ac02c4df609d9fc"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_30.wav",
+      "parameters": [
+        "Lvs3"
+      ],
+      "references_in_engine_int": 2,
+      "global_references_all_looped": 2,
+      "original_frames": 48850,
+      "new_frames": 47890,
+      "duration_before_s": 1.0177083333333334,
+      "duration_after_s": 0.9977083333333333,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.06357427558954983,
+      "seam_step_after_normalized": 0.009233168786237565,
+      "sha256_after": "7f02802207c0fb2788390b3e8c961eb6115b108d0b814c1f38ac3a04a930788c"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_31.wav",
+      "parameters": [
+        "Lvs6"
+      ],
+      "references_in_engine_int": 2,
+      "global_references_all_looped": 2,
+      "original_frames": 81317,
+      "new_frames": 80357,
+      "duration_before_s": 1.6941041666666667,
+      "duration_after_s": 1.6741041666666667,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.03819006355284352,
+      "seam_step_after_normalized": 0.001083696344272748,
+      "sha256_after": "95e7da5dfb883293836e199c17b0e642fd194dab965ceae3808683d960b43c1a"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_32.wav",
+      "parameters": [
+        "Lvs6"
+      ],
+      "references_in_engine_int": 2,
+      "global_references_all_looped": 2,
+      "original_frames": 80634,
+      "new_frames": 79674,
+      "duration_before_s": 1.679875,
+      "duration_after_s": 1.659875,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.034537337897110484,
+      "seam_step_after_normalized": 0.010154102171689283,
+      "sha256_after": "f9eea7d8ad83d070e0bf1af5f4a7fc04a0efaf3fce80d9a13957da4c1caa7da1"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_33.wav",
+      "parameters": [
+        "Lgi2"
+      ],
+      "references_in_engine_int": 2,
+      "global_references_all_looped": 2,
+      "original_frames": 204216,
+      "new_frames": 203256,
+      "duration_before_s": 4.2545,
+      "duration_after_s": 4.2345,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.03158581130148572,
+      "seam_step_after_normalized": 0.015680334339190118,
+      "sha256_after": "3b315a70da4f73318c3b056d582a1b45d29fcfa6f5b3c9b512333619e18ba8e4"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_37.wav",
+      "parameters": [
+        "Lgi4"
+      ],
+      "references_in_engine_int": 2,
+      "global_references_all_looped": 2,
+      "original_frames": 383828,
+      "new_frames": 382868,
+      "duration_before_s": 7.996416666666667,
+      "duration_after_s": 7.976416666666666,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.0516218613168068,
+      "seam_step_after_normalized": 0.022390607937675198,
+      "sha256_after": "5c09424be4583a70b5f29cd3c69f99468b6030810aacf042fd9876802362119b"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_40.wav",
+      "parameters": [
+        "Lvs5"
+      ],
+      "references_in_engine_int": 2,
+      "global_references_all_looped": 2,
+      "original_frames": 93475,
+      "new_frames": 92515,
+      "duration_before_s": 1.9473958333333334,
+      "duration_after_s": 1.9273958333333334,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.032307292505699164,
+      "seam_step_after_normalized": 0.01748846286852344,
+      "sha256_after": "e4828325a3c5a4ab3ccb15b64cf18eb616f5b4a7db79f1e8f2b5e83405bfe686"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_42.wav",
+      "parameters": [
+        "Lgi4"
+      ],
+      "references_in_engine_int": 2,
+      "global_references_all_looped": 2,
+      "original_frames": 60324,
+      "new_frames": 59364,
+      "duration_before_s": 1.25675,
+      "duration_after_s": 1.23675,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.03225188272085379,
+      "seam_step_after_normalized": 0.05545709850277376,
+      "sha256_after": "1d86021a1311a906b0ca37e6b1c27b877f1274711dbedd794dadcff38b710bd1"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_44.wav",
+      "parameters": [
+        "Lgo1"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 141239,
+      "new_frames": 140279,
+      "duration_before_s": 2.9424791666666668,
+      "duration_after_s": 2.9224791666666667,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.03156084197948843,
+      "seam_step_after_normalized": 0.02667969487247393,
+      "sha256_after": "f1b6b022e2cd00a43e95fc6fa860084985f36f13a117a10a5c6a580dd53128fc"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_46.wav",
+      "parameters": [
+        "Lgi4"
+      ],
+      "references_in_engine_int": 2,
+      "global_references_all_looped": 2,
+      "original_frames": 76429,
+      "new_frames": 75469,
+      "duration_before_s": 1.5922708333333333,
+      "duration_after_s": 1.5722708333333333,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.04444119105522078,
+      "seam_step_after_normalized": 0.006916457478010261,
+      "sha256_after": "0200074979abe549b154f7ed29920ecb2b5734b4a2d818f91da080a0968b981e"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_5.wav",
+      "parameters": [
+        "Lvs3"
+      ],
+      "references_in_engine_int": 2,
+      "global_references_all_looped": 2,
+      "original_frames": 350243,
+      "new_frames": 349283,
+      "duration_before_s": 7.296729166666666,
+      "duration_after_s": 7.276729166666667,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.03156910336224365,
+      "seam_step_after_normalized": 0.0076353126460679465,
+      "sha256_after": "5b8158d70542d1284f2c6963ee38516fbf027667bdc780c85271299a3c72630d"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_58.wav",
+      "parameters": [
+        "Lgi2"
+      ],
+      "references_in_engine_int": 2,
+      "global_references_all_looped": 2,
+      "original_frames": 183559,
+      "new_frames": 182599,
+      "duration_before_s": 3.824145833333333,
+      "duration_after_s": 3.804145833333333,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.03092358403834449,
+      "seam_step_after_normalized": 0.01481992164221086,
+      "sha256_after": "29a4212cdf7b296f92ad0615fe9210800aa6d7919e05ce83cabe19ff0acc8731"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_59.wav",
+      "parameters": [
+        "Lgi4"
+      ],
+      "references_in_engine_int": 2,
+      "global_references_all_looped": 2,
+      "original_frames": 170761,
+      "new_frames": 169801,
+      "duration_before_s": 3.5575208333333332,
+      "duration_after_s": 3.5375208333333332,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.041859105388745634,
+      "seam_step_after_normalized": 0.007517985395587315,
+      "sha256_after": "63fd721ca94f9f0e7c6304b054bb0c7d8992fcb84a04d869a44d5b17c9cbe1ea"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_6.wav",
+      "parameters": [
+        "Lgi2"
+      ],
+      "references_in_engine_int": 2,
+      "global_references_all_looped": 2,
+      "original_frames": 203449,
+      "new_frames": 202489,
+      "duration_before_s": 4.238520833333333,
+      "duration_after_s": 4.218520833333334,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.030678060094549636,
+      "seam_step_after_normalized": 0.04210458174409204,
+      "sha256_after": "ae6b87d91ee16cad881fd47170ae81a6e55c13490199a0502d9238f1961eabbe"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_62.wav",
+      "parameters": [
+        "Lgi4"
+      ],
+      "references_in_engine_int": 2,
+      "global_references_all_looped": 2,
+      "original_frames": 345487,
+      "new_frames": 344527,
+      "duration_before_s": 7.1976458333333335,
+      "duration_after_s": 7.177645833333333,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.04673852524333031,
+      "seam_step_after_normalized": 0.043074272371595855,
+      "sha256_after": "0814c005ef336d6404c32a671f0f7ecb866ef9e2ef983386be8dc372ecf94128"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_63.wav",
+      "parameters": [
+        "Lvs8"
+      ],
+      "references_in_engine_int": 2,
+      "global_references_all_looped": 2,
+      "original_frames": 151091,
+      "new_frames": 150131,
+      "duration_before_s": 3.1477291666666667,
+      "duration_after_s": 3.1277291666666667,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.05843390277765788,
+      "seam_step_after_normalized": 0.013221122168122868,
+      "sha256_after": "d84a7349541dea47884421a1c8934a619dc548ab7c880be6d596e6ebda0abe84"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_65.wav",
+      "parameters": [
+        "Lgi2"
+      ],
+      "references_in_engine_int": 2,
+      "global_references_all_looped": 2,
+      "original_frames": 307017,
+      "new_frames": 306057,
+      "duration_before_s": 6.3961875,
+      "duration_after_s": 6.3761875,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.034937029394382105,
+      "seam_step_after_normalized": 0.02456071675357502,
+      "sha256_after": "fa540fab8ebf2087df731ef6fa84de67146be400d4fa72576664a8afbab43893"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_66.wav",
+      "parameters": [
+        "Lvs3"
+      ],
+      "references_in_engine_int": 2,
+      "global_references_all_looped": 2,
+      "original_frames": 192453,
+      "new_frames": 191493,
+      "duration_before_s": 4.0094375,
+      "duration_after_s": 3.9894375,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.04407441989156652,
+      "seam_step_after_normalized": 0.033511872092564385,
+      "sha256_after": "ee4ce7b7748674994d3384c8298d4e629b373e51f16a9d8a03fd4632d1a68c5a"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_8.wav",
+      "parameters": [
+        "Lvs8"
+      ],
+      "references_in_engine_int": 2,
+      "global_references_all_looped": 2,
+      "original_frames": 127334,
+      "new_frames": 126374,
+      "duration_before_s": 2.652791666666667,
+      "duration_after_s": 2.632791666666667,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.03672771192308793,
+      "seam_step_after_normalized": 0.01637346989275064,
+      "sha256_after": "06e2ac8b785d8561958c376bc29782f573696f6148e942e92e77bbf7bedf39c9"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz.wav",
+      "parameters": [
+        "Lgi8"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 480098,
+      "new_frames": 479138,
+      "duration_before_s": 10.002041666666667,
+      "duration_after_s": 9.982041666666667,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.03802899236098224,
+      "seam_step_after_normalized": 0.06527602242556986,
+      "sha256_after": "a249c1010656dfea4f88c3f10f08c7feaefeb24c9a9644d6d9cf2dd9926f52cf"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_10.wav",
+      "parameters": [
+        "Lgo1"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 48451,
+      "new_frames": 47491,
+      "duration_before_s": 1.0093958333333333,
+      "duration_after_s": 0.9893958333333334,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.05922437497703267,
+      "seam_step_after_normalized": 0.04833275328759471,
+      "sha256_after": "de55a005c1d7d21844726e83ca2134c6d5c3cf6d9200d5d0c48f4bc487bbfbf1"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_103.wav",
+      "parameters": [
+        "Lgo6"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 214675,
+      "new_frames": 213715,
+      "duration_before_s": 4.472395833333334,
+      "duration_after_s": 4.452395833333333,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.04131021744443119,
+      "seam_step_after_normalized": 0.05930111987986773,
+      "sha256_after": "b470f9b81d6561d0695ae2a25e7a435bd3167f707e6577fb4dee0b093158f5c3"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_105.wav",
+      "parameters": [
+        "Lgo6"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 384487,
+      "new_frames": 383527,
+      "duration_before_s": 8.010145833333333,
+      "duration_after_s": 7.990145833333333,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.03140899325958509,
+      "seam_step_after_normalized": 0.0047966022227510985,
+      "sha256_after": "afe3800ea21266fa085b5b415b5593478827f16d6651b8d1e14a7f87ddbcac22"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_108.wav",
+      "parameters": [
+        "Lgi4"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 187720,
+      "new_frames": 186760,
+      "duration_before_s": 3.910833333333333,
+      "duration_after_s": 3.890833333333333,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.051164665151050406,
+      "seam_step_after_normalized": 0.020051720954460967,
+      "sha256_after": "b60207fc6fda7c2da89c4cdf8973083226feb752e20164aebf842bc570c7a69f"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_109.wav",
+      "parameters": [
+        "Lgi5"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 119057,
+      "new_frames": 118097,
+      "duration_before_s": 2.480354166666667,
+      "duration_after_s": 2.460354166666667,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.04452665246687422,
+      "seam_step_after_normalized": 0.011319347795933257,
+      "sha256_after": "159be7b3f4def81a433a4c99b115a4ff77aed93045938dda116577a4bfc8c9cb"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_14.wav",
+      "parameters": [
+        "Lgi7"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 480016,
+      "new_frames": 479056,
+      "duration_before_s": 10.000333333333334,
+      "duration_after_s": 9.980333333333334,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.03128915062843132,
+      "seam_step_after_normalized": 0.07100648266158438,
+      "sha256_after": "16dc2568c06905b268c2ca9b8f811bbe112c29952982f5cafa6982923cefdce4"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_15.wav",
+      "parameters": [
+        "Lgi5"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 384105,
+      "new_frames": 383145,
+      "duration_before_s": 8.0021875,
+      "duration_after_s": 7.9821875,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.05556661039291453,
+      "seam_step_after_normalized": 0.0569559887504886,
+      "sha256_after": "bbc37239d854ecec6ea5b8decb13e3521360134fc2849d12eb16220f28b223b0"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_17.wav",
+      "parameters": [
+        "Lgi8"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 480023,
+      "new_frames": 479063,
+      "duration_before_s": 10.000479166666667,
+      "duration_after_s": 9.980479166666667,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.04032359554567109,
+      "seam_step_after_normalized": 0.0467049873295973,
+      "sha256_after": "92b32097538e86791adf49d42246868f39a6672be67452d586041611c4093257"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_2.wav",
+      "parameters": [
+        "Lgi7"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 479983,
+      "new_frames": 479023,
+      "duration_before_s": 9.999645833333334,
+      "duration_after_s": 9.979645833333333,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.06303756471405929,
+      "seam_step_after_normalized": 0.02014504605519978,
+      "sha256_after": "eb941fbce6d987c568efc928b602c821a2bbbc28621485e45d0869a90a72f0e1"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_20.wav",
+      "parameters": [
+        "Lgi2"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 146269,
+      "new_frames": 145309,
+      "duration_before_s": 3.047270833333333,
+      "duration_after_s": 3.027270833333333,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.05057955999934277,
+      "seam_step_after_normalized": 0.035898129521025335,
+      "sha256_after": "9b6a121691ef2084e085e77a39b2176410851f3b1a315b28f7f081ffd1b7a1fe"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_21.wav",
+      "parameters": [
+        "rpms"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 384094,
+      "new_frames": 383134,
+      "duration_before_s": 8.001958333333333,
+      "duration_after_s": 7.981958333333333,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.044434956120994865,
+      "seam_step_after_normalized": 0.04849600373658066,
+      "sha256_after": "e38012369b491c8ce0504393c4f613be997b882ea23daa5238458533dadba15e"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_22.wav",
+      "parameters": [
+        "Lgi2"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 138102,
+      "new_frames": 137142,
+      "duration_before_s": 2.877125,
+      "duration_after_s": 2.857125,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.04124487659035985,
+      "seam_step_after_normalized": 0.019908784791781046,
+      "sha256_after": "0adef66e71e5d4d2158c42aff0bdc09dcd26035162254944c90ad29bb45cf245"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_23.wav",
+      "parameters": [
+        "Lgi2"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 240173,
+      "new_frames": 239213,
+      "duration_before_s": 5.003604166666666,
+      "duration_after_s": 4.983604166666667,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.05122871590806814,
+      "seam_step_after_normalized": 0.040805916323811545,
+      "sha256_after": "bd393928846c8b56aa1ef9ec6d8a71c5a10c622a091ff7c0a7d603d89e0fed5d"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_26.wav",
+      "parameters": [
+        "Lgo1"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 25662,
+      "new_frames": 24702,
+      "duration_before_s": 0.534625,
+      "duration_after_s": 0.514625,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.04005818956860318,
+      "seam_step_after_normalized": 0.005443432651734204,
+      "sha256_after": "23f3f3e06be570ce141af724fc2742952f62976f75c1d14c3b58c6a846560642"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_27.wav",
+      "parameters": [
+        "rpms"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 103726,
+      "new_frames": 102766,
+      "duration_before_s": 2.1609583333333333,
+      "duration_after_s": 2.1409583333333333,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.034303631171389154,
+      "seam_step_after_normalized": 0.030873926570703574,
+      "sha256_after": "903c7393ebbddc142a3adde517240abda2318502694d21963c5d60515a8234ba"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_28.wav",
+      "parameters": [
+        "Lgi5"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 384130,
+      "new_frames": 383170,
+      "duration_before_s": 8.002708333333333,
+      "duration_after_s": 7.982708333333333,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.04707073037369622,
+      "seam_step_after_normalized": 0.014199367034431674,
+      "sha256_after": "1bc6bae792abcb2bf999b821a06a1cef4e70688485ce74333d8afa3e63ed4f27"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_29.wav",
+      "parameters": [
+        "Lgi2"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 237001,
+      "new_frames": 236041,
+      "duration_before_s": 4.937520833333333,
+      "duration_after_s": 4.917520833333334,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.07818605897949236,
+      "seam_step_after_normalized": 0.017631793216219382,
+      "sha256_after": "bf0488ec07aebce248623c2ae5c5597825de450f95bcc2edb5cdc6ac019dc5f9"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_30.wav",
+      "parameters": [
+        "Lgi5"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 384190,
+      "new_frames": 383230,
+      "duration_before_s": 8.003958333333333,
+      "duration_after_s": 7.983958333333334,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.04923871029186844,
+      "seam_step_after_normalized": 0.02664843430822438,
+      "sha256_after": "7efbf34e1268e92cb8cc711290b798069715b3337c7ec0a380987ff54b76b793"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_31.wav",
+      "parameters": [
+        "Lgi4"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 383780,
+      "new_frames": 382820,
+      "duration_before_s": 7.995416666666666,
+      "duration_after_s": 7.975416666666667,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.061225449509974064,
+      "seam_step_after_normalized": 0.02071792954910444,
+      "sha256_after": "c04e2f68a7b315bc63c577835299e0332fe289c3c29526eee8dacd21c24371af"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_32.wav",
+      "parameters": [
+        "Lgo1"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 81375,
+      "new_frames": 80415,
+      "duration_before_s": 1.6953125,
+      "duration_after_s": 1.6753125,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.030266561034837658,
+      "seam_step_after_normalized": 0.002798646610866791,
+      "sha256_after": "13b1ceb594965bc18118956b891b0e6df44eb0150fc34196a44988dd0d3ff525"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_33.wav",
+      "parameters": [
+        "Lgi2"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 85704,
+      "new_frames": 84744,
+      "duration_before_s": 1.7855,
+      "duration_after_s": 1.7655,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.03097716077152262,
+      "seam_step_after_normalized": 0.018068493902884737,
+      "sha256_after": "6aafffea2c9eebe41fc02153d605f662376da53457efb161b9fc30c522422e35"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_34.wav",
+      "parameters": [
+        "rpms"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 349266,
+      "new_frames": 348306,
+      "duration_before_s": 7.276375,
+      "duration_after_s": 7.256375,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.06058557873047215,
+      "seam_step_after_normalized": 0.016017077542936877,
+      "sha256_after": "7f69ec90f405bbe63af6f00352942a59dda5f8c6da3b4a4bdce6c6e45e993551"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_38.wav",
+      "parameters": [
+        "Lgi5"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 383543,
+      "new_frames": 382583,
+      "duration_before_s": 7.990479166666667,
+      "duration_after_s": 7.970479166666666,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.04506796426486221,
+      "seam_step_after_normalized": 0.011136700135439246,
+      "sha256_after": "0221388a58a4532df20edcd8f0cb01c5032f4de5ddc45b02df85c01526745df2"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_39.wav",
+      "parameters": [
+        "Lgi5"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 138824,
+      "new_frames": 137864,
+      "duration_before_s": 2.8921666666666668,
+      "duration_after_s": 2.8721666666666668,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.06428871716026335,
+      "seam_step_after_normalized": 0.04324832907106005,
+      "sha256_after": "fdea8fb729ada0b2a2b3c83c376feb3f8b436dca95230e008808b2c6dccd6d63"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_40.wav",
+      "parameters": [
+        "Lgi2"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 259141,
+      "new_frames": 258181,
+      "duration_before_s": 5.398770833333334,
+      "duration_after_s": 5.378770833333333,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.041698135969411354,
+      "seam_step_after_normalized": 0.03190510263350861,
+      "sha256_after": "4032afbd0bb8bc87776240a9264800d28b200921a9b9b44680320fe9d42ddd53"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_41.wav",
+      "parameters": [
+        "Lgi5"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 343972,
+      "new_frames": 343012,
+      "duration_before_s": 7.166083333333333,
+      "duration_after_s": 7.146083333333333,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.053135029813687756,
+      "seam_step_after_normalized": 0.06594797793522951,
+      "sha256_after": "348cc58c306721aa81028c423fc571a921c361d250bed8ced29db07ec4e8b9e6"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_45.wav",
+      "parameters": [
+        "Lgi2"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 146269,
+      "new_frames": 145309,
+      "duration_before_s": 3.047270833333333,
+      "duration_after_s": 3.027270833333333,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.051165675377394304,
+      "seam_step_after_normalized": 0.04493624001409154,
+      "sha256_after": "aa42472caea63e45fbab00bbf67d76c4a123b76be468c63ad1a53bdd52586484"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_46.wav",
+      "parameters": [
+        "Lgi4"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 383380,
+      "new_frames": 382420,
+      "duration_before_s": 7.9870833333333335,
+      "duration_after_s": 7.967083333333333,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.05681006803070441,
+      "seam_step_after_normalized": 0.058285578306209215,
+      "sha256_after": "bb97d1fef7219d58667821fe6adee38ef9053b2e32b93fe715b38ac40720f63b"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_48.wav",
+      "parameters": [
+        "Lgi5"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 384414,
+      "new_frames": 383454,
+      "duration_before_s": 8.008625,
+      "duration_after_s": 7.988625,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.03510285667480567,
+      "seam_step_after_normalized": 0.07155472103051055,
+      "sha256_after": "5f5dfc2a4275d69faf6b5a60b49c6351ca588b5cc6b1b72404042add228b973f"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_49.wav",
+      "parameters": [
+        "Lgo6"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 82004,
+      "new_frames": 81044,
+      "duration_before_s": 1.7084166666666667,
+      "duration_after_s": 1.6884166666666667,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.0486282262209904,
+      "seam_step_after_normalized": 0.015250547090472638,
+      "sha256_after": "13f3bac203605180504c2ef3c896235f5dd2d106be05de11751e06c6ec08c2df"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_5.wav",
+      "parameters": [
+        "Lgi4"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 287487,
+      "new_frames": 286527,
+      "duration_before_s": 5.9893125,
+      "duration_after_s": 5.9693125,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.0384529234792923,
+      "seam_step_after_normalized": 0.005190231735746749,
+      "sha256_after": "f9972279935a40a51eee2e469c8e3643f994258058a9a6ec4bba005496d304f1"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_50.wav",
+      "parameters": [
+        "Lgi5"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 383532,
+      "new_frames": 382572,
+      "duration_before_s": 7.99025,
+      "duration_after_s": 7.97025,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.04480822325559881,
+      "seam_step_after_normalized": 0.019518323435353212,
+      "sha256_after": "04a1dffdf9cd46771d4622dececd3c0824730eac7b91f9eef00e10a4b57973e4"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_53.wav",
+      "parameters": [
+        "Lgo6"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 143462,
+      "new_frames": 142502,
+      "duration_before_s": 2.9887916666666667,
+      "duration_after_s": 2.9687916666666667,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.04689840884623239,
+      "seam_step_after_normalized": 0.024127132416649346,
+      "sha256_after": "b52cf847960d3ce7175f08f4f8b7e7ab29e768ce3198b5ad1e03082bdbaa3b4d"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_54.wav",
+      "parameters": [
+        "Lgi7"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 383527,
+      "new_frames": 382567,
+      "duration_before_s": 7.990145833333333,
+      "duration_after_s": 7.9701458333333335,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.06065845206870693,
+      "seam_step_after_normalized": 0.011574050508139602,
+      "sha256_after": "bba25872aee8039d6f0cb9b182f8fa7dbdc713dd7706a00d01ee005a88bfb46c"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_58.wav",
+      "parameters": [
+        "rpms"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 383832,
+      "new_frames": 382872,
+      "duration_before_s": 7.9965,
+      "duration_after_s": 7.9765,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.04255342248150248,
+      "seam_step_after_normalized": 0.038624139666620545,
+      "sha256_after": "842cd7b96af7f0278011efff7672d25af10e8093bacf6ff1c9cd71f5864717d2"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_59.wav",
+      "parameters": [
+        "Lgi5"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 384234,
+      "new_frames": 383274,
+      "duration_before_s": 8.004875,
+      "duration_after_s": 7.984875,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.04289729505972298,
+      "seam_step_after_normalized": 0.005299173357213926,
+      "sha256_after": "aa81aa3fde5ac3d92e4e76f375c87514a1047077b02b2199937fa726e807c34b"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_6.wav",
+      "parameters": [
+        "Lgi4"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 319413,
+      "new_frames": 318453,
+      "duration_before_s": 6.6544375,
+      "duration_after_s": 6.6344375,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.03340037044709461,
+      "seam_step_after_normalized": 0.0075340724895413755,
+      "sha256_after": "f5cc560165cd65eb55b655af57dc21f41fea33e176acb02da56bbc968da12f65"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_60.wav",
+      "parameters": [
+        "Lgi2"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 259141,
+      "new_frames": 258181,
+      "duration_before_s": 5.398770833333334,
+      "duration_after_s": 5.378770833333333,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.04408770908742005,
+      "seam_step_after_normalized": 0.024801649072736687,
+      "sha256_after": "d79ac72f59d2928c32d25dcf7568d0320a5abae4dd6049e5180113f69ee09b6a"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_61.wav",
+      "parameters": [
+        "Lgo6"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 383706,
+      "new_frames": 382746,
+      "duration_before_s": 7.993875,
+      "duration_after_s": 7.973875,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.042446396855097095,
+      "seam_step_after_normalized": 0.05891872725402856,
+      "sha256_after": "ac344bf8c4cff0c88962f27f0c693808d8ac858b7b6959ab5e8cf988e9113c32"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_63.wav",
+      "parameters": [
+        "Lgo6"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 111299,
+      "new_frames": 110339,
+      "duration_before_s": 2.3187291666666665,
+      "duration_after_s": 2.2987291666666665,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.037453212955962004,
+      "seam_step_after_normalized": 0.06236814209356707,
+      "sha256_after": "b41a574eadfd93517728cb08b8418550d39ee699ed29b9bab2c5d6fbdeea562f"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_67.wav",
+      "parameters": [
+        "Lgi8"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 479841,
+      "new_frames": 478881,
+      "duration_before_s": 9.9966875,
+      "duration_after_s": 9.9766875,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.05698870711651537,
+      "seam_step_after_normalized": 0.043198545413258994,
+      "sha256_after": "66c0ba21db3cc0de4f6ee6a943cc4cc58762824fde7d1dc95209179051713770"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_68.wav",
+      "parameters": [
+        "Lgo1"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 111650,
+      "new_frames": 110690,
+      "duration_before_s": 2.326041666666667,
+      "duration_after_s": 2.3060416666666668,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.04529903515997168,
+      "seam_step_after_normalized": 0.01468812017957627,
+      "sha256_after": "eef4a69c0f4b414f58c1c18fca5166ae8485b5e2b65aa99d3460af73b34b619d"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_69.wav",
+      "parameters": [
+        "rpms"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 252146,
+      "new_frames": 251186,
+      "duration_before_s": 5.253041666666666,
+      "duration_after_s": 5.233041666666667,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.03911901200879153,
+      "seam_step_after_normalized": 0.009459464729521179,
+      "sha256_after": "00c963fd757c380baf926cc7661c00a315324a84ea9122f6667c01764a02dcbb"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_7.wav",
+      "parameters": [
+        "Lgi7"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 480031,
+      "new_frames": 479071,
+      "duration_before_s": 10.000645833333333,
+      "duration_after_s": 9.980645833333334,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.0759981141989702,
+      "seam_step_after_normalized": 0.0334477389782455,
+      "sha256_after": "81f540fbedd0a3cbb43614bbd14a74a93df55bf7707566f743ee03aab42e0d1e"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_70.wav",
+      "parameters": [
+        "Lgo1"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 48303,
+      "new_frames": 47343,
+      "duration_before_s": 1.0063125,
+      "duration_after_s": 0.9863125,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.09455187903485794,
+      "seam_step_after_normalized": 0.007725228189598018,
+      "sha256_after": "722437dfbc5eb82eb000de9df93db3ed9f78e4c4eb3afc3d00e419943946ce5e"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_71.wav",
+      "parameters": [
+        "Lgi4"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 383632,
+      "new_frames": 382672,
+      "duration_before_s": 7.992333333333334,
+      "duration_after_s": 7.972333333333333,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.030121467993668084,
+      "seam_step_after_normalized": 0.06295557429713097,
+      "sha256_after": "8b4e33a55722d5a82c1a219b402798386c54bdfa360d01c9860b21e4e7192353"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_72.wav",
+      "parameters": [
+        "rpms"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 384466,
+      "new_frames": 383506,
+      "duration_before_s": 8.009708333333334,
+      "duration_after_s": 7.989708333333334,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.03407255822600279,
+      "seam_step_after_normalized": 0.01836390033709722,
+      "sha256_after": "22acdd4d62ebd7dd3bb2506cbe301084e590eae7b0a80cb17da3b897876aa2c8"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_73.wav",
+      "parameters": [
+        "rpms"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 150204,
+      "new_frames": 149244,
+      "duration_before_s": 3.12925,
+      "duration_after_s": 3.10925,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.07509483089018355,
+      "seam_step_after_normalized": 0.025029251747522293,
+      "sha256_after": "9d5c2c80899c75889cd6c8b311b823a9c0c2365f36ffdfb6c987fc6640bdf0ba"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_76.wav",
+      "parameters": [
+        "Lgi4"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 383880,
+      "new_frames": 382920,
+      "duration_before_s": 7.9975,
+      "duration_after_s": 7.9775,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.08343888157511525,
+      "seam_step_after_normalized": 0.06694937636520855,
+      "sha256_after": "b3aa8056d89d9178ad48130ab11c2d89c6a220a7f31021250263df5b21e35889"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_77.wav",
+      "parameters": [
+        "Lgo6"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 144500,
+      "new_frames": 143540,
+      "duration_before_s": 3.0104166666666665,
+      "duration_after_s": 2.9904166666666665,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.05396395821661095,
+      "seam_step_after_normalized": 0.02484245203934123,
+      "sha256_after": "5aafb11da1ca4e91c31e1c425bd856f37cc205060ff1198096092c8c7815dd97"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_79.wav",
+      "parameters": [
+        "Lgi5"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 160961,
+      "new_frames": 160001,
+      "duration_before_s": 3.3533541666666666,
+      "duration_after_s": 3.3333541666666666,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.055927073529913385,
+      "seam_step_after_normalized": 0.010797962697028093,
+      "sha256_after": "84ffd71bb4e575ec2b734b8a6880154f730debe7d81264d2595d2cdb6781c509"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_8.wav",
+      "parameters": [
+        "Lgo1"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 79597,
+      "new_frames": 78637,
+      "duration_before_s": 1.6582708333333334,
+      "duration_after_s": 1.6382708333333333,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.04606153040969236,
+      "seam_step_after_normalized": 0.050308789847982774,
+      "sha256_after": "f06abe53ae30c6434540b096d3ff26fceb299a751cecbdc7d8eca1eaf8786e08"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_82.wav",
+      "parameters": [
+        "Lgi2"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 64073,
+      "new_frames": 63113,
+      "duration_before_s": 1.3348541666666667,
+      "duration_after_s": 1.3148541666666667,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.030694084899269967,
+      "seam_step_after_normalized": 0.01947215199176318,
+      "sha256_after": "7f2973eb3776fdf800ee640c56c44d235a157859351d6c8098d007e19d123e06"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_83.wav",
+      "parameters": [
+        "Lgo6"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 384407,
+      "new_frames": 383447,
+      "duration_before_s": 8.008479166666667,
+      "duration_after_s": 7.988479166666667,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.04935541592992531,
+      "seam_step_after_normalized": 0.04316403703990893,
+      "sha256_after": "b6b853bacfb3c757401bd464ae76540f8c57ac979acb18041f7e59ef3370e7b4"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_84.wav",
+      "parameters": [
+        "Lgi4"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 177735,
+      "new_frames": 176775,
+      "duration_before_s": 3.7028125,
+      "duration_after_s": 3.6828125,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.07813220586923622,
+      "seam_step_after_normalized": 0.009288630396078452,
+      "sha256_after": "a23c1baba6fa8c890b65c43554bd925099990b2e5918df26f551186cc97e6c1c"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_85.wav",
+      "parameters": [
+        "Lgo6"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 384106,
+      "new_frames": 383146,
+      "duration_before_s": 8.002208333333334,
+      "duration_after_s": 7.982208333333333,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.039175074011903774,
+      "seam_step_after_normalized": 0.02273313777873618,
+      "sha256_after": "2b2133057c98e596340834d6c7580ebc99403ee4607d3943b882ef0305c4d412"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_87.wav",
+      "parameters": [
+        "Lgi7"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 290381,
+      "new_frames": 289421,
+      "duration_before_s": 6.049604166666667,
+      "duration_after_s": 6.029604166666667,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.047652130652447694,
+      "seam_step_after_normalized": 0.04784954806388939,
+      "sha256_after": "77e51a44b8d720a6e2dd400c9bf42c1e20e0f049aee0783128137020a270713d"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_88.wav",
+      "parameters": [
+        "rpms"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 95021,
+      "new_frames": 94061,
+      "duration_before_s": 1.9796041666666666,
+      "duration_after_s": 1.9596041666666666,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.03758120486511941,
+      "seam_step_after_normalized": 0.021009307961312288,
+      "sha256_after": "9ab74a2ad23126ec3a0d1c0597942ab3b13b27d0d6a5af7b16aa85ee05953f82"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_9.wav",
+      "parameters": [
+        "rpms"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 273762,
+      "new_frames": 272802,
+      "duration_before_s": 5.703375,
+      "duration_after_s": 5.683375,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.05288878546126098,
+      "seam_step_after_normalized": 0.021136700207362503,
+      "sha256_after": "7ea4d487019ddaaba65453908e44f3f5f4c9112aebb7d17b707180e811193dc0"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_90.wav",
+      "parameters": [
+        "Lgo6"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 304412,
+      "new_frames": 303452,
+      "duration_before_s": 6.341916666666667,
+      "duration_after_s": 6.321916666666667,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.034589921379325345,
+      "seam_step_after_normalized": 0.03993530320079068,
+      "sha256_after": "a7309dcf393efeaf7d11105154bca7f8a6c9058e9e0db6a30e1a4986fe189b17"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_93.wav",
+      "parameters": [
+        "Lgi7"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 192255,
+      "new_frames": 191295,
+      "duration_before_s": 4.0053125,
+      "duration_after_s": 3.9853125,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.03103624191929972,
+      "seam_step_after_normalized": 0.04929632779042884,
+      "sha256_after": "3bff8f360753ac3cdb0f19172ecc3bf611cf143864c16bd19c7e437566b834d6"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_95.wav",
+      "parameters": [
+        "Lgi2"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 67308,
+      "new_frames": 66348,
+      "duration_before_s": 1.40225,
+      "duration_after_s": 1.38225,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.03253827914958543,
+      "seam_step_after_normalized": 0.027371069339628618,
+      "sha256_after": "faba36fb0cb5551b893495fbd002d2f0f3f9c2cca85e2f0ee2b0cdb97fcb9199"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_96.wav",
+      "parameters": [
+        "Lgi4"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 383537,
+      "new_frames": 382577,
+      "duration_before_s": 7.990354166666667,
+      "duration_after_s": 7.970354166666667,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.031005679152558165,
+      "seam_step_after_normalized": 0.05642967568515832,
+      "sha256_after": "f0fef205dfeb73f51a0dbcf0aa55a44adb4a777f18e1076c14626b5c2617dfb5"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_97.wav",
+      "parameters": [
+        "rpms"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 383687,
+      "new_frames": 382727,
+      "duration_before_s": 7.993479166666667,
+      "duration_after_s": 7.9734791666666665,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.04364734936845114,
+      "seam_step_after_normalized": 0.033639010169591727,
+      "sha256_after": "1e485d14bcb2f9be5f355420e3c6d2f3bb613facae11300de1672242594d52f7"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz_98.wav",
+      "parameters": [
+        "Lgi2"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 240410,
+      "new_frames": 239450,
+      "duration_before_s": 5.008541666666667,
+      "duration_after_s": 4.988541666666666,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.03277015280830399,
+      "seam_step_after_normalized": 0.01619365184199134,
+      "sha256_after": "cf903c08c265d24c9f29209e33832eca72696d72699745e8050941a844dc87ef"
+    },
+    {
+      "assetPath": "master_bank/evo_cars_us_ferrari_sf_25_engine_int/zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz.wav",
+      "parameters": [
+        "rpms"
+      ],
+      "references_in_engine_int": 1,
+      "global_references_all_looped": 1,
+      "original_frames": 181452,
+      "new_frames": 180492,
+      "duration_before_s": 3.78025,
+      "duration_after_s": 3.76025,
+      "duration_reduction_ms": 20.0,
+      "seam_step_before_normalized": 0.04376762282140151,
+      "seam_step_after_normalized": 0.04624294285158115,
+      "sha256_after": "18a1249e1aec8750b4265ae4a98a30119c54f94e39b8367e7c53c5f4664c643f"
+    }
+  ],
+  "changed_transmission_event_file": "D:\\Codex\\2026-12-10\\new-chat-10\\work\\sf25_audiofix_v3_project\\metadata\\Event\\{f1a4c148-e104-496d-ab2a-3fd4101b3372}.xml",
+  "verification": {
+    "all_processed_samples_were_referenced_by_engine_int_gear_or_rpm_loop_groups": true,
+    "all_known_project_references_to_processed_samples_were_looping": true,
+    "all_processed_wavs_remain_stereo_pcm16_48khz": true,
+    "loop_flags_and_fmod_rpm_automation_curves_unchanged": true,
+    "engine_int_mixer_gain_unchanged_from_v1": true,
+    "transmission_eq_and_spatializer_retained": true
+  },
+  "runtime_audio_audition": "not performed; requires in-game listening",
+  "package": {
+    "filename": "Ferrari_SF25_Sound_Edition_audiofix_v3.kspkg",
+    "size_bytes": 618442187,
+    "sha256": "EC5C1737729404DD1F8C98DEF9ECD0E9DAD933B117D5781EA9405E79CDD74063",
+    "strings_bank_sha256": "C667F5186A976E1ACD182639B6D233CAAE52096D40BD61E61688B91EC26A8417",
+    "master_bank_sha256": "ED536279EECD88B939DF0938FDB0F495339A0864539E071771C456024874E47B",
+    "packed_file_count": 514,
+    "roundtrip_file_count": 514
+  }
+}

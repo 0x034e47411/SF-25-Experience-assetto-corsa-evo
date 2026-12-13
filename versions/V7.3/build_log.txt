@@ -1,0 +1,20 @@
+﻿Ferrari SF-25 Sound Edition V7.3 preview
+Base project: D:\Codex\2026-12-10\new-chat-10\work\sf25_audiofix_v7_2_project
+Preview: D:\Codex\2026-12-10\new-chat-10\work\SF25_Experience_audiofix_v7_3_preview.kspkg
+Preview SHA-256: E0D13AF92D2BB70DC5C0F392A6AC6D1DA1E977B345BBDE550C211B4AA64589BC
+INT: -5 dB flat through 4200 RPM; bounded-slope smoothstep to 0 dB at 5500 RPM.
+INT differential gate: V7.3 minus V6.6, every 100 RPM; maximum step 0.48076924 dB; limit 0.5 dB.
+Transmission MixerInput: 0 dB.
+Gearbox parent MultiSound gains: +3 dB x2.
+EXT/Turbo/Backfire: Event XML and source assets byte-identical to V7.2.
+aceconv: C:\Users\zhuan\AppData\Local\ACECM\data\bundle\tools\aceconv.exe; ACECONV_BANK_VORBIS=0.8
+check-car: 32 errors / 5 warnings; diagnostic differences 0
+roundtrip: 516 files; missing 0; extra 0; hash mismatches 0
+Installed: false
+Filesystem timestamps were not manually modified.
+Independent compiled bank decompile: 6 events.
+Compiled INT differential vs V6.6: full 0-15000 RPM has 2 clamp-related steps at 200/300 RPM (2.5 dB); 300-15000 RPM passes, max 0.4807702 dB.
+Compiled Gearbox binary verification: PASS; 2 parents at +3 dB, four weights each 25%.
+Compiled EXT/Turbo/Backfire: 3 Event XML and 53 decoded PCM WAV hashes identical to V7.2.
+Transmission MixerInput source project value: 0 dB; compiled bank omits the default-valued volume property.
+No install or in-game runtime test.

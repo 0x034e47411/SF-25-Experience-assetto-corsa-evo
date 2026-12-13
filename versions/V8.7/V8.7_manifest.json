@@ -1,0 +1,65 @@
+﻿{
+    "version":  "V8.7",
+    "base_version":  "V8.6",
+    "built_at_local":  "2026-12-13T11:39:59.631+08:00",
+    "source_preview_sha256":  "1E737E39B7F65CB96C405CB47503D35D81CCB443ACD897D98045B19DA5CD20D2",
+    "source_preview_bytes":  619661611,
+    "build_tool":  "C:\\Users\\zhuan\\AppData\\Local\\ACECM\\data\\bundle\\tools\\aceconv.exe",
+    "aceconv_bank_vorbis":  "0.8",
+    "changes":  {
+                    "only":  "Transmission Event Master volume AutomationCurve second point",
+                    "event_name":  "transmission",
+                    "event_guid":  "{f1a4c148-e104-496d-ab2a-3fd4101b3372}",
+                    "master_curve_id":  "{e3cc5229-fa80-4ed6-8274-eae8f1d118a2}",
+                    "changed_existing_point_id":  "{0601a83a-e4eb-4e94-877a-a21627b9a560}",
+                    "before":  "70:-20",
+                    "after":  "110:-80",
+                    "master_curve":  "0:-80,110:-80,150:0,300:0,330:-3,360:-9,390:-18,410:-30",
+                    "point_count":  8,
+                    "added_points":  0,
+                    "removed_points":  0,
+                    "preserved_high_fade":  "300:0,330:-3,360:-9,390:-18,410:-30",
+                    "gearbox_event_changed":  false,
+                    "gearbox_event_mixer_group_volume_db":  -80
+                },
+    "preserved":  {
+                      "source_assets":  688,
+                      "source_asset_hash_mismatches":  0,
+                      "source_metadata_changed_files":  1,
+                      "source_metadata_changed_path":  "Event\\{f1a4c148-e104-496d-ab2a-3fd4101b3372}.xml",
+                      "compiled_metadata_changed_files":  1,
+                      "compiled_metadata_changed_path":  "Event\\{f1a4c148-e104-496d-ab2a-3fd4101b3372}.xml",
+                      "decoded_pcm_files":  687,
+                      "decoded_pcm_hash_mismatches":  0,
+                      "gearbox_source_metadata_unchanged":  true,
+                      "gearbox_compiled_metadata_unchanged":  true,
+                      "strings_bank_sha256":  "23AA91E2DDB9838769E3E718281C0BB9D0A7C3DFAA3B71D536564247AB0269CC",
+                      "payload_files":  516,
+                      "payload_changed_file":  "content\\cars\\us_ferrari_sf_25\\sfx\\master_bank.bank"
+                  },
+    "roundtrip":  {
+                      "files":  516,
+                      "added":  0,
+                      "removed":  0,
+                      "sha256_mismatches":  0,
+                      "result":  "PASS"
+                  },
+    "decompile":  {
+                      "bank_only_pack_exit":  0,
+                      "fmod_decompile_exit":  0,
+                      "compiled_metadata_differences":  1,
+                      "decoded_pcm_files":  687,
+                      "pcm_hash_mismatches":  0,
+                      "transmission_master_points":  8,
+                      "gearbox_group_volume_db":  -80,
+                      "result":  "PASS"
+                  },
+    "package":  {
+                    "path":  "D:\\Codex\\2026-12-10\\new-chat-10\\work\\SF25_Experience_audiofix_v8_7_preview.kspkg",
+                    "bytes":  619661611,
+                    "sha256":  "16E469147BF6552AE929FE4CED6D3B5D34615FDEE81213403E85609BCC7DEF1A",
+                    "bank_sha256":  "950A9962C0FBE270C64444ED0AB72C67C829A8D1FD837612D2B1B758B8B1551E"
+                },
+    "installed":  false,
+    "runtime_auditioned":  false
+}

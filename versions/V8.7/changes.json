@@ -1,0 +1,38 @@
+﻿{
+    "version":  "V8.7",
+    "base_version":  "V8.6",
+    "scope":  "Transmission Event Master volume AutomationCurve second point only",
+    "event_guid":  "{f1a4c148-e104-496d-ab2a-3fd4101b3372}",
+    "master_curve_id":  "{e3cc5229-fa80-4ed6-8274-eae8f1d118a2}",
+    "changed_point_id":  "{0601a83a-e4eb-4e94-877a-a21627b9a560}",
+    "before":  [
+                   "0:-80",
+                   "70:-20",
+                   "150:0",
+                   "300:0",
+                   "330:-3",
+                   "360:-9",
+                   "390:-18",
+                   "410:-30"
+               ],
+    "after":  [
+                  "0:-80",
+                  "110:-80",
+                  "150:0",
+                  "300:0",
+                  "330:-3",
+                  "360:-9",
+                  "390:-18",
+                  "410:-30"
+              ],
+    "gearbox":  {
+                    "group_volume_db":  -80,
+                    "event_preserved":  true,
+                    "changed":  false
+                },
+    "other_changes":  [
+
+                      ],
+    "installed":  false,
+    "runtime_auditioned":  false
+}

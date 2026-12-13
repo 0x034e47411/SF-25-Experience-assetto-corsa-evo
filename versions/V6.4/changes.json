@@ -1,0 +1,106 @@
+{
+    "version":  "v6_4",
+    "date":  "2026-12-11",
+    "base_version":  "v6_3",
+    "car_id":  "us_ferrari_sf_25",
+    "car_id_changed":  false,
+    "display_name":  {
+                         "value":  "SF25 Experience",
+                         "unchanged_from_v6_3":  true
+                     },
+    "user_reported_v6_3_in_game_observation":  {
+                                                   "display_name_and_livery_names_correct":  true,
+                                                   "transmission_at_db":  -0.0012321,
+                                                   "perceived_loudness":  "Almost inaudible, similar to prior -2 dB and -6 dB trials",
+                                                   "hypothesis":  "Negative MixerInput volume offsets may not play correctly; unverified hypothesis, not a confirmed FMOD behavior."
+                                               },
+    "audio_change":  {
+                         "event":  "event:/evo_cars/us_ferrari_sf_25/transmission",
+                         "event_guid":  "{f1a4c148-e104-496d-ab2a-3fd4101b3372}",
+                         "mixer_input_id":  "{a274aa75-9c10-4674-9a36-767c27d86239}",
+                         "parameter":  "MixerInput.volume",
+                         "old_db":  -0.0012321,
+                         "new_db":  1,
+                         "delta_db":  1.0012321,
+                         "only_target_parameter_changed":  true,
+                         "speed_automation_unchanged":  true,
+                         "timbre_automation_unchanged":  true,
+                         "all_other_event_xml_content_unchanged":  true
+                     },
+    "unchanged":  {
+                      "car_id":  "us_ferrari_sf_25",
+                      "car_display_name":  "SF25 Experience",
+                      "english_livery_localization_file":  "uiresources/localization/en.cars.loc",
+                      "english_livery_localization_sha256":  "30363F3FBF88A59A222E7B97C8F381B5F1F76040817DF2A5B269EED97A008044",
+                      "chinese_livery_localization_file":  "uiresources/localization/cn.cars.loc",
+                      "chinese_livery_localization_sha256":  "23E4AC219D007EA85EA165E5447B5A04C80B2F7345B1B78B28E777A717461125",
+                      "car_content_sha256":  "73F0F631DC4D3DE3FC887E1E1E81E97E329371B8D756105B5270B9F64434FE66",
+                      "transmission_speed_automation":  true,
+                      "transmission_timbre":  true
+                  },
+    "bank_build":  {
+                       "tool":  "ACECM aceconv 1.7.1 fmodbank",
+                       "aceconv_path":  "C:\\Users\\zhuan\\AppData\\Local\\ACECM\\data\\bundle\\tools\\aceconv.exe",
+                       "environment":  "ACECONV_BANK_VORBIS=0.8",
+                       "output":  "work\\sf25_audiofix_v6_4_project\\_bank\\master_bank_template.bank",
+                       "bytes":  66194848,
+                       "sha256":  "D4B4DA14CBB312AD2362AEABE3734866F3AB11B7A7DE01DF7994214F86C43AB6",
+                       "v6_3_bank_sha256":  "6C25F4C9C7CC838C008CB0AEA766311DBA326214DE018A33397EA87DE1CCDF2C",
+                       "diff_vs_v6_3":  {
+                                            "differing_bytes":  4,
+                                            "offsets":  [
+                                                            "0x1B8",
+                                                            "0x1B9",
+                                                            "0x1BA",
+                                                            "0x1BB"
+                                                        ],
+                                            "float32_offset":  "0x1B8",
+                                            "old_float32":  -0.0012321,
+                                            "new_float32":  1
+                                        },
+                       "strings_bank":  {
+                                            "sha256":  "706623AC0D8F6D6A52F08F8B3521B2C1956609141D1E8E8CF1474162DC2908F1",
+                                            "unchanged_from_v6_3":  true
+                                        }
+                   },
+    "package":  {
+                    "file":  "work\\SF25_Experience_audiofix_v6_4_preview.kspkg",
+                    "bytes":  619601771,
+                    "sha256":  "132A90C8CEEA9A58B0ED033D876E6DC3E041142402F355E485220000D42AD450",
+                    "payload_files":  516,
+                    "installed":  false
+                },
+    "verification":  {
+                         "fmod_project_diff":  {
+                                                   "v6_3_files":  1512,
+                                                   "v6_4_files_before_change_record":  1512,
+                                                   "added":  0,
+                                                   "removed":  0,
+                                                   "changed":  [
+                                                                   "metadata/Event/{f1a4c148-e104-496d-ab2a-3fd4101b3372}.xml"
+                                                               ],
+                                                   "event_xml_only_numeric_replacement":  true,
+                                                   "only_transmission_mixerinput_volume_changed":  true
+                                               },
+                         "payload_diff":  {
+                                              "v6_3_files":  516,
+                                              "v6_4_files":  516,
+                                              "added":  0,
+                                              "removed":  0,
+                                              "changed":  [
+                                                              "content/cars/us_ferrari_sf_25/sfx/master_bank.bank"
+                                                          ]
+                                          },
+                         "package_roundtrip":  {
+                                                   "unpacked_files":  516,
+                                                   "missing":  0,
+                                                   "extra":  0,
+                                                   "sha256_mismatches":  0,
+                                                   "matched":  true,
+                                                   "verification_directory":  "work\\sf25_audiofix_v6_4_roundtrip_check"
+                                               },
+                         "v6_3_source_package_unchanged":  true,
+                         "installation_performed":  false,
+                         "v6_4_in_game_playback_tested":  false
+                     }
+}

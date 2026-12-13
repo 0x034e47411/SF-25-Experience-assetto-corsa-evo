@@ -1,0 +1,80 @@
+{
+  "status": "built_preview_not_installed",
+  "package": {
+    "path": "D:\\Codex\\2026-12-10\\new-chat-10\\work\\Ferrari_SF25_Sound_Edition_audiofix_v5_preview.kspkg",
+    "bytes": 619601035,
+    "sha256": "8a2e7484a4f61b13b426863ef0f6f57d6cf45f1931ff10ac7cbee3d916f9e3c5",
+    "packed_files": 514
+  },
+  "project": {
+    "path": "D:\\Codex\\2026-12-10\\new-chat-10\\work\\sf25_audiofix_v5_project",
+    "changed_existing_files_vs_v4": [
+      "metadata\\Event\\{bb0e4d6d-b7f8-4cd6-bbe9-eb6ffe455c28}.xml"
+    ],
+    "added_files_vs_v4": [
+      "Ferrari_SF25_Sound_Edition_audiofix_v5_README.txt",
+      "audiofix_v5_changes.json",
+      "audiofix_v5_offline_validation.json"
+    ],
+    "removed_files_vs_v4": []
+  },
+  "payload": {
+    "changed_files_vs_v4": [
+      "content\\cars\\us_ferrari_sf_25\\sfx\\master_bank.bank"
+    ],
+    "added_files": [],
+    "removed_files": [],
+    "file_count": 514
+  },
+  "bank_build": {
+    "tool": "ACECM aceconv 1.7.1 fmodbank",
+    "environment": "ACECONV_BANK_VORBIS=0.8",
+    "bytes": 66194848,
+    "sha256": "4803ee2b737b868aa7d8b32e8d2d38bc2f3bb4428b2d41e550f5a92707eba91c",
+    "package_unpack_roundtrip_match": true
+  },
+  "strings_bank": {
+    "bytes": 4534,
+    "sha256": "c667f5186a976e1acd182639b6d233caae52096d40bd61e61688b91ec26a8417",
+    "preserved_from_v4": true,
+    "package_unpack_roundtrip_match": true
+  },
+  "offline_validation": {
+    "metadata_xml_files": 808,
+    "event_xml_files": 7,
+    "objects": 145561,
+    "duplicate_ids": 0,
+    "automation_curves": 3703,
+    "automation_point_refs": 136422,
+    "missing_automation_points": 0,
+    "non_increasing_curve_positions": 0,
+    "bad_point_positions": 0,
+    "edited_curves_verified": 3,
+    "engine_ext_event_distance_range": [
+      6,
+      400
+    ],
+    "spatializer_override_range": false,
+    "result": "PASS"
+  },
+  "aceconv_check_car": {
+    "v3_v4_v5_identical_diagnostics": true,
+    "with_and_without_content_kspkg_identical": true,
+    "files": 514,
+    "references": 1560,
+    "errors": 32,
+    "warnings": 5,
+    "exit_code": 2,
+    "classification": "pre-existing V3/V4 baseline issues involving missing Bonnet camera, inline physics mismatch and setup limits; V5 introduced no new checker diagnostics"
+  },
+  "active_installed_v4": {
+    "path": "C:\\Users\\zhuan\\Saved Games\\ACE\\mods\\Ferrari_SF25_Sound_Edition.kspkg",
+    "sha256": "6e065e9913ec237685f4ea9a7065346620325cf7176f01cdba14148dac58dc53",
+    "unchanged": true
+  },
+  "runtime_listening_test": false,
+  "installed_v5": false,
+  "tool_limitation": {
+    "fmod_decompile_direct_custom_bank": "Not verified; aceconv fmod-decompile resolves the bank argument under content\\sfx and rejected an absolute custom bank path. Build was instead checked by package pack/unpack SHA-256 round-trip and V3/V4/V5 check-car diagnostic comparison."
+  }
+}

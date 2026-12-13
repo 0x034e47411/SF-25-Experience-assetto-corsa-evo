@@ -1,0 +1,101 @@
+﻿{
+    "version":  "V7.1",
+    "base_version":  "V6.6",
+    "date":  "2026-12-12",
+    "transmission":  {
+                         "event_guid":  "{f1a4c148-e104-496d-ab2a-3fd4101b3372}",
+                         "parameter":  "drivetrain_speed",
+                         "range_before":  "60-360",
+                         "range_after":  "0-390",
+                         "initial_value":  150,
+                         "all_curves_shifted":  311,
+                         "volume_curves":  161,
+                         "pitch_curves":  150,
+                         "original_points_shifted":  27625,
+                         "volume_points_muted":  452,
+                         "volume_anchor_points_added":  483,
+                         "mixer_input_before_db":  -1,
+                         "mixer_input_after_db":  -0.5,
+                         "gate_speeds":  [
+                                             0,
+                                             30,
+                                             60,
+                                             89,
+                                             90,
+                                             95,
+                                             100,
+                                             120,
+                                             150,
+                                             200,
+                                             300,
+                                             390,
+                                             400
+                                         ],
+                         "gate_max_error_db":  4.7395253943705029E-08,
+                         "gate_failures":  0,
+                         "gate":  "PASS"
+                     },
+    "engine_int":  {
+                       "target":  "EventMixerMaster.volume",
+                       "curve_guid":  "{d5c4630c-c4ce-46df-b0cc-8da8604d1dee}",
+                       "parameter":  "rpms",
+                       "existing_points_adjusted":  3,
+                       "points_added":  2,
+                       "flat_region":  "0-4200 RPM at -5 dB",
+                       "taper":  "4200-4700 RPM linear recovery",
+                       "gate_samples":  251,
+                       "max_step_db":  1,
+                       "zero_db_points_before_4700":  0,
+                       "gate":  "PASS"
+                   },
+    "untouched_events":  [
+                             {
+                                 "path":  "metadata\\Event\\{bb0e4d6d-b7f8-4cd6-bbe9-eb6ffe455c28}.xml",
+                                 "sha256":  "4D695B71D0FBF56AFC120F8B4E75C4B984CE4CC71E4E0DB49695A8ADFFA9C085",
+                                 "matches_v6_6":  true
+                             },
+                             {
+                                 "path":  "metadata\\Event\\{bb5ce742-b4ee-41bf-b46e-32ec99f74d92}.xml",
+                                 "sha256":  "1BCB366614D574E535C3ADBCC38F2E941E127F247AA45C2E4736C42ED8E6532D",
+                                 "matches_v6_6":  true
+                             },
+                             {
+                                 "path":  "metadata\\Event\\{6b65983c-fc2f-4bfa-ad3f-cec8e7125c0c}.xml",
+                                 "sha256":  "F437EFC24373DDFA8D7E8B29669D33DD1B3982C73818285FEE6113EED0E31D6A",
+                                 "matches_v6_6":  true
+                             },
+                             {
+                                 "path":  "metadata\\Event\\{93f0f0bf-1513-4407-b3e7-a25cd4d9e41a}.xml",
+                                 "sha256":  "FB77978781B9DE2DAE1CF7FE50D877757F888FD8ABF57FD1A25884C508683EA3",
+                                 "matches_v6_6":  true
+                             }
+                         ],
+    "v6_6_sources_unchanged":  [
+                                   {
+                                       "path":  "D:\\Codex\\2026-12-10\\new-chat-10\\work\\sf25_audiofix_v6_6_project\\metadata\\Event\\{f1a4c148-e104-496d-ab2a-3fd4101b3372}.xml",
+                                       "last_write_time_utc":  "2026-12-11T13:13:09.0957387Z",
+                                       "sha256":  "8E9A6F24AE22C815B963201C834CB561D400DAC4BB9DF6D60B396F116B8960A8",
+                                       "unchanged":  true
+                                   },
+                                   {
+                                       "path":  "D:\\Codex\\2026-12-10\\new-chat-10\\work\\sf25_audiofix_v6_6_project\\metadata\\Event\\{fcb4f89f-996d-4946-b2b9-a81b26367090}.xml",
+                                       "last_write_time_utc":  "2026-12-11T12:47:33.7521338Z",
+                                       "sha256":  "4F8F5397489A21CE845B2FA9DAD45957727A1BE3C71F049661FC9E97C390F203",
+                                       "unchanged":  true
+                                   },
+                                   {
+                                       "path":  "D:\\Codex\\2026-12-10\\new-chat-10\\work\\sf25_audiofix_v6_6_project\\metadata\\ParameterPreset\\{51f1fed2-bdf6-4367-8b5d-5b8d5d3b18eb}.xml",
+                                       "last_write_time_utc":  "2026-12-11T12:47:33.0005910Z",
+                                       "sha256":  "D026733F2BDD8450FA0C7F5C707BAEA1725430CD832F40D9D8DC9AE7CE9C2492",
+                                       "unchanged":  true
+                                   },
+                                   {
+                                       "path":  "D:\\SF-25 Experience\\versions\\V6.6\\SF25_Experience_audiofix_v6_6_preview_rebuilt.kspkg",
+                                       "last_write_time_utc":  "2026-12-11T13:29:44.4501099Z",
+                                       "sha256":  "B262BA110CC8E4DE3F0CDB55E19451B69911387E75C0790ACF6EB34E066C68D8",
+                                       "unchanged":  true
+                                   }
+                               ],
+    "installed":  false,
+    "runtime_auditioned":  false
+}

@@ -1,0 +1,85 @@
+{
+    "version":  "V6.6",
+    "built_at":  "2026-12-11T13:29:44.4501099Z",
+    "source_workspace":  "D:\\Codex\\2026-12-10\\new-chat-10",
+    "source_project":  "work\\sf25_audiofix_v6_6_project",
+    "source_payload":  "work\\sf25_audiofix_v6_6_nohorn_strings_test_payload",
+    "build_tool":  "ACECM bundled aceconv.exe",
+    "build_tool_version":  "Not exposed in this executable\u0027s PE version resource; no version is asserted here.",
+    "package_command":  "aceconv pack work\\sf25_audiofix_v6_6_nohorn_strings_test_payload work\\SF25_Experience_audiofix_v6_6_nohorn_strings_test.kspkg",
+    "package":  {
+                    "filename":  "SF25_Experience_audiofix_v6_6_preview_rebuilt.kspkg",
+                    "bytes":  619599531,
+                    "sha256":  "B262BA110CC8E4DE3F0CDB55E19451B69911387E75C0790ACF6EB34E066C68D8",
+                    "source_build_file":  "work\\SF25_Experience_audiofix_v6_6_nohorn_strings_test.kspkg"
+                },
+    "superseded_original_preview":  {
+                                        "filename":  "SF25_Experience_audiofix_v6_6_preview.kspkg",
+                                        "bytes":  619599381,
+                                        "sha256":  "99C404D0259FCF790CA26D8EA502B9307B7A1D556D0B082648FEC9E5710FF352",
+                                        "check_car":  "38 errors / 5 warnings; six missing SF-25 audio slot strings"
+                                    },
+    "fmod_bank":  {
+                      "filename":  "master_bank.bank",
+                      "bytes":  66192608,
+                      "sha256":  "89D8B27F89D6BDF1CBEB130AA86B4C71D9E58A07E4F3E2267E09128AE520355A"
+                  },
+    "fmod_strings_bank":  {
+                              "filename":  "master_bank.strings.bank",
+                              "bytes":  4534,
+                              "sha256":  "23AA91E2DDB9838769E3E718281C0BB9D0A7C3DFAA3B71D536564247AB0269CC",
+                              "base_sha256":  "C667F5186A976E1ACD182639B6D233CAAE52096D40BD61E61688B91EC26A8417",
+                              "notes":  "Based on V6.5\u0027s valid SF-25 strings bank. Three now-unreferenced Horn strings overwritten in place with equal-length placeholders, preserving all offsets and byte length."
+                          },
+    "validation":  {
+                       "project_metadata_xml_files":  803,
+                       "xml_parse_errors":  0,
+                       "metadata_objects":  145535,
+                       "duplicate_object_ids":  0,
+                       "package_payload_files":  516,
+                       "payload_diff_vs_v6_5":  {
+                                                    "added":  0,
+                                                    "removed":  0,
+                                                    "changed":  2
+                                                },
+                       "roundtrip":  {
+                                         "unpacked_files":  516,
+                                         "missing":  0,
+                                         "extra":  0,
+                                         "sha256_mismatches":  0
+                                     },
+                       "check_car":  {
+                                         "exit_code":  2,
+                                         "errors":  32,
+                                         "warnings":  5,
+                                         "diagnostics_identical_to_v6_5":  true,
+                                         "new_audio_slot_errors":  0
+                                     },
+                       "installed":  false,
+                       "runtime_auditioned":  false
+                   },
+    "canonical_project_payload":  "work\\sf25_audiofix_v6_6_project\\_package_payload",
+    "canonical_project_payload_match":  {
+                                            "files":  516,
+                                            "added":  0,
+                                            "removed":  0,
+                                            "changed":  0
+                                        },
+    "alternate_rebuilt_candidate":  {
+                                        "filename":  "SF25_Experience_audiofix_v6_6_preview_rebuilt_alternate_9594AE71.kspkg",
+                                        "archive_relative_path":  "versions/V6.6/candidates/SF25_Experience_audiofix_v6_6_preview_rebuilt_alternate_9594AE71.kspkg",
+                                        "bytes":  619599531,
+                                        "sha256":  "9594AE715509A8E3A3B3B2FF5B55D19599602E126C58B103D138BFE5E2681197",
+                                        "roundtrip_mismatches":  1,
+                                        "difference":  "ext_skin_c.texturemips byte offset 0x42B152: 0x86 -\u003e 0x8E",
+                                        "check_car":  "32 errors / 5 warnings",
+                                        "selected_as_primary":  false
+                                    },
+    "archive":  {
+                    "root":  "D:\\SF-25 Experience\\versions\\V6.6",
+                    "main_package":  "SF25_Experience_audiofix_v6_6_preview_rebuilt.kspkg",
+                    "main_package_last_write_time_utc":  "2026-12-11T13:29:44.4501099Z",
+                    "original_preview_candidate":  "candidates/SF25_Experience_audiofix_v6_6_preview_original_99C404D0.kspkg",
+                    "alternate_rebuilt_candidate":  "candidates/SF25_Experience_audiofix_v6_6_preview_rebuilt_alternate_9594AE71.kspkg"
+                }
+}

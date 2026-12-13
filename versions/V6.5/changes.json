@@ -1,0 +1,158 @@
+{
+    "version":  "audiofix_v6_5_preview",
+    "date":  "2026-12-11",
+    "base_version":  "V6.4",
+    "source_project":  "work\\sf25_audiofix_v6_4_project",
+    "scope":  [
+                  "Turbo EventMixerGroup gain: -80 dB to -6 dB",
+                  "Backfire SingleSound trigger probability: 60% to 100%",
+                  "Restore Transmission drivetrain_speed mapping and automation values from V4 while preserving V6.4 MixerInput +1 dB and EventMixerMaster 0 dB"
+              ],
+    "turbo":  {
+                  "event":  "event:/evo_cars/us_ferrari_sf_25/turbo",
+                  "event_guid":  "{bb5ce742-b4ee-41bf-b46e-32ec99f74d92}",
+                  "event_mixer_group_name":  "grp_turbos",
+                  "event_mixer_group_id":  "{f4a0c1f4-acee-4ca0-b8ee-fab3c19964f0}",
+                  "parameter":  "EventMixerGroup.volume",
+                  "old_db":  -80,
+                  "new_db":  -6,
+                  "mixer_input_db":  1.9987679,
+                  "input_plus_group_db":  -4.0012321,
+                  "evidence":  [
+                                   "The Turbo event contains a looping SingleSound of length 1 second.",
+                                   "V4 has restored Backfire EventMixerGroup to -3 dB and Gearbox EventMixerGroup to -6 dB.",
+                                   "-6 dB places continuous Turbo below the short Backfire layer and matches the established Gearbox group level; the two gain stages sum to about -4.00 dB before other routing/effects."
+                               ],
+                  "runtime_auditioned":  false
+              },
+    "backfire":  {
+                     "event":  "event:/evo_cars/us_ferrari_sf_25/backfire",
+                     "event_guid":  "{6b65983c-fc2f-4bfa-ad3f-cec8e7125c0c}",
+                     "single_sound_id":  "{98d2b9ee-876e-4397-ab82-dba8b99d926c}",
+                     "parameter":  "SingleSound.triggerProbability",
+                     "old_percent":  60,
+                     "new_percent":  100,
+                     "trigger_probability_enabled":  true,
+                     "event_mixer_group_db":  -3,
+                     "mixer_input_db":  3.9987679
+                 },
+    "transmission":  {
+                         "event":  "event:/evo_cars/us_ferrari_sf_25/transmission",
+                         "event_guid":  "{f1a4c148-e104-496d-ab2a-3fd4101b3372}",
+                         "parameter_preset_file":  "metadata\\ParameterPreset\\{51f1fed2-bdf6-4367-8b5d-5b8d5d3b18eb}.xml",
+                         "game_parameter":  "drivetrain_speed",
+                         "game_parameter_id":  "{16d083f2-76f7-4605-b2eb-52bdd8f44b31}",
+                         "minimum":  0,
+                         "maximum_old":  360,
+                         "maximum_restored":  300,
+                         "initial_value_old":  191.428571,
+                         "initial_value_restored":  150,
+                         "automation_curves":  311,
+                         "automation_points":  27625,
+                         "volume_curves":  161,
+                         "pitch_curves":  150,
+                         "automation_point_position_fields_restored_from_v4":  27625,
+                         "automation_point_boundary_value_fields_restored_from_v4":  22,
+                         "first_boundary_values_restored":  8,
+                         "last_boundary_values_restored":  14,
+                         "v4_curve_domain":  [
+                                                 0,
+                                                 350
+                                             ],
+                         "all_drivetrain_speed_point_positions_match_v4":  true,
+                         "all_drivetrain_speed_point_values_match_v4":  true,
+                         "mixer_input_id":  "{a274aa75-9c10-4674-9a36-767c27d86239}",
+                         "mixer_input_volume_db":  1,
+                         "event_mixer_master_id":  "{aca3a575-47e8-4a95-916e-775fdcb19fe0}",
+                         "event_mixer_master_volume_db":  0,
+                         "restored_fields":  [
+                                                 "GameParameter.maximum",
+                                                 "GameParameter.initialValue",
+                                                 "AutomationPoint.position for all 27,625 drivetrain_speed points",
+                                                 "AutomationPoint.value for 22 V4 volume-curve boundary points"
+                                             ],
+                         "retained_v6_4_fields":  [
+                                                      "MixerInput.volume = +1 dB",
+                                                      "EventMixerMaster.volume = 0 dB",
+                                                      "All non-drivetrain_speed event content"
+                                                  ]
+                     },
+    "unchanged":  {
+                      "horn_event":  "event:/evo_cars/us_ferrari_sf_25/horn",
+                      "horn_event_xml_byte_identical_to_v6_4":  true,
+                      "other_event_xml_unchanged":  [
+                                                        "gearbox",
+                                                        "engine_ext",
+                                                        "engine_int"
+                                                    ],
+                      "car_assets_localization_and_non_bank_payload_preserved":  true,
+                      "v6_4_source_project_modified":  false,
+                      "v6_4_preview_package_hash_before_and_after":  "132A90C8CEEA9A58B0ED033D876E6DC3E041142402F355E485220000D42AD450"
+                  },
+    "bank_build":  {
+                       "tool":  "ACECM aceconv 1.7.1 fmodbank",
+                       "environment":  "ACECONV_BANK_VORBIS=0.8",
+                       "bank_file":  "content/cars/us_ferrari_sf_25/sfx/master_bank.bank",
+                       "bank_bytes":  66194848,
+                       "bank_sha256":  "D68D55DEE12B56C55A8F6630864C13BA0B385D5B77211B2D6C2EB06E289BBC3A",
+                       "strings_bank_file":  "content/cars/us_ferrari_sf_25/sfx/master_bank.strings.bank",
+                       "strings_bank_bytes":  4534,
+                       "strings_bank_sha256":  "C667F5186A976E1ACD182639B6D233CAAE52096D40BD61E61688B91EC26A8417",
+                       "strings_bank_unchanged_from_v6_4":  true
+                   },
+    "package":  {
+                    "file":  "work\\SF25_Experience_audiofix_v6_5_preview.kspkg",
+                    "bytes":  619601771,
+                    "sha256":  "DF4A3B52398FEA1CF05664013C58508FC79F635016A0F1A017A5AF38302CBEB3",
+                    "payload_files":  516,
+                    "installed":  false
+                },
+    "verification":  {
+                         "metadata_xml_files":  808,
+                         "metadata_xml_parse_errors":  0,
+                         "metadata_objects":  145561,
+                         "duplicate_object_ids":  0,
+                         "metadata_files_changed_vs_v6_4":  [
+                                                                "Event\\{bb5ce742-b4ee-41bf-b46e-32ec99f74d92}.xml",
+                                                                "Event\\{6b65983c-fc2f-4bfa-ad3f-cec8e7125c0c}.xml",
+                                                                "Event\\{f1a4c148-e104-496d-ab2a-3fd4101b3372}.xml",
+                                                                "ParameterPreset\\{51f1fed2-bdf6-4367-8b5d-5b8d5d3b18eb}.xml"
+                                                            ],
+                         "metadata_files_added":  0,
+                         "metadata_files_removed":  0,
+                         "relationship_fields_changed":  0,
+                         "payload_diff_vs_v6_4":  {
+                                                      "changed":  [
+                                                                      "content\\cars\\us_ferrari_sf_25\\sfx\\master_bank.bank"
+                                                                  ],
+                                                      "added":  0,
+                                                      "files":  516,
+                                                      "removed":  0
+                                                  },
+                         "package_roundtrip":  {
+                                                   "unpacked_files":  516,
+                                                   "sha256_mismatches":  0,
+                                                   "verification_directory":  "work\\sf25_audiofix_v6_5_roundtrip_check",
+                                                   "matched":  true,
+                                                   "missing":  0,
+                                                   "extra":  0
+                                               },
+                         "transmission_v4_restore":  {
+                                                         "non_increasing_curves":  0,
+                                                         "value_mismatches":  0,
+                                                         "bad_bounds":  0,
+                                                         "curves":  311,
+                                                         "points":  27625,
+                                                         "position_mismatches":  0
+                                                     },
+                         "check_car":  {
+                                           "exit_code_v6_4":  2,
+                                           "errors":  32,
+                                           "warnings":  5,
+                                           "diagnostics_identical_to_v6_4":  true,
+                                           "exit_code_v6_5":  2
+                                       },
+                         "installation_performed":  false,
+                         "in_game_playback_tested":  false
+                     }
+}

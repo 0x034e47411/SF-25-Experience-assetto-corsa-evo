@@ -1,0 +1,79 @@
+{
+    "version":  "V7.0",
+    "base_version":  "V6.6",
+    "audited_at":  "2026-12-11",
+    "build_script":  "D:\\Codex\\2026-12-10\\new-chat-10\\work\\build_sf25_audiofix_v7_0.ps1",
+    "project_root":  "D:\\Codex\\2026-12-10\\new-chat-10\\work\\sf25_audiofix_v7_0_project",
+    "package_source":  "D:\\Codex\\2026-12-10\\new-chat-10\\work\\SF25_Experience_audiofix_v7_0_preview.kspkg",
+    "archive_package":  "D:\\SF-25 Experience\\versions\\V7.0\\SF25_Experience_audiofix_v7_0_preview.kspkg",
+    "build_output_note":  "本次任務開始時已存在的 V7.0 preview；其預期 SHA-256、payload、round-trip 均一致，因此未重建套件。",
+    "package":  {
+                    "file":  "SF25_Experience_audiofix_v7_0_preview.kspkg",
+                    "bytes":  619602315,
+                    "sha256":  "F3DADCEDC62B92129A85EE689287525843CA8FAA4CD62AAC17F69A7DC951D157",
+                    "source_created_utc":  "2026-12-11T15:11:39.7625381Z",
+                    "source_lastwrite_utc":  "2026-12-11T15:11:40.2330024Z",
+                    "archive_lastwrite_utc":  "2026-12-11T15:11:40.2330024Z",
+                    "archive_timestamp_preserved":  true
+                },
+    "base_package":  {
+                         "file":  "V6.6/SF25_Experience_audiofix_v6_6_preview_rebuilt.kspkg",
+                         "sha256":  "B262BA110CC8E4DE3F0CDB55E19451B69911387E75C0790ACF6EB34E066C68D8"
+                     },
+    "project_diff":  {
+                         "v6_6_project_files":  2036,
+                         "v7_0_project_files":  2037,
+                         "added":  1,
+                         "removed":  0,
+                         "changed":  4,
+                         "changed_files":  [
+                                               "_package_payload/content/cars/us_ferrari_sf_25/sfx/master_bank.bank",
+                                               "metadata/Event/{f1a4c148-e104-496d-ab2a-3fd4101b3372}.xml",
+                                               "metadata/Event/{fcb4f89f-996d-4946-b2b9-a81b26367090}.xml",
+                                               "metadata/ParameterPreset/{51f1fed2-bdf6-4367-8b5d-5b8d5d3b18eb}.xml"
+                                           ],
+                         "added_file":  "audiofix_v7_0_changes_draft.json"
+                     },
+    "payload_roundtrip":  {
+                              "payload_files":  516,
+                              "unpacked_files":  516,
+                              "added":  0,
+                              "removed":  0,
+                              "sha256_mismatches":  0,
+                              "result":  "PASS"
+                          },
+    "v6_6_primary_payload_comparison":  {
+                                            "files":  516,
+                                            "added":  0,
+                                            "removed":  0,
+                                            "changed":  1,
+                                            "changed_file":  "content/cars/us_ferrari_sf_25/sfx/master_bank.bank",
+                                            "result":  "PASS"
+                                        },
+    "engine_int_verification":  {
+                                    "curves":  2,
+                                    "nodes_checked":  36,
+                                    "errors":  0,
+                                    "maximum_absolute_error_db":  3.33333360913457E-09,
+                                    "above_4200_unchanged":  true
+                                },
+    "transmission_verification":  {
+                                      "volume_curves":  161,
+                                      "points_at_90_db":  161,
+                                      "points_at_or_below_90_not_minus80":  0,
+                                      "result":  "PASS"
+                                  },
+    "check_car":  {
+                      "v7_0_errors":  32,
+                      "v7_0_warnings":  5,
+                      "v6_6_errors":  32,
+                      "v6_6_warnings":  5,
+                      "diagnostics_identical":  true,
+                      "exit_code":  2,
+                      "result":  "BASELINE_DIAGNOSTICS_ONLY"
+                  },
+    "engine_ext_turbo_backfire_gearbox_event_xml_unchanged":  true,
+    "installed":  false,
+    "in_game_audio_tested":  false,
+    "known_limitation":  "check-car retains the same 32 errors and 5 warnings as V6.6; game playback and subjective A/B listening remain untested. V7 project directory inherited V6.6 build_manifest/roundtrip_report files; those stale workspace reports were not treated as V7 evidence. This archive contains newly generated V7.0 validation documents."
+}

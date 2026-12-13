@@ -1,0 +1,132 @@
+﻿{
+    "version":  "V7.5",
+    "base_version":  "V7.4",
+    "archive_path":  "D:\\SF-25 Experience\\versions\\V7.5",
+    "created_at_local":  "2026-12-12T11:19:25.917+08:00",
+    "base_preview_sha256":  "C07A613BDFBECE5C5DDB739F99F5634F1FC3A434D6FEFA8781534195D6F329B6",
+    "package_sha256":  "11820911A7FACEBCC07E45EC5510F56ABC5B846B9BD2A795AF95F21C52A78D65",
+    "files":  [
+                  {
+                      "file":  "bank_decompile.log",
+                      "bytes":  986,
+                      "sha256":  "5F86C520FB25D571AE1406AD13BE2E481C8858A7E6E430B9B39D76DAE29FD742"
+                  },
+                  {
+                      "file":  "bank_only_pack.log",
+                      "bytes":  142,
+                      "sha256":  "64D02F2B632D1B2BC4601B95677B38C21B01FF0FA3DA88F429AA4CCE81981041"
+                  },
+                  {
+                      "file":  "build_log.txt",
+                      "bytes":  873,
+                      "sha256":  "D3D211CA4ADDB25A5FCC62F3A49328D6751B11863AABD1B0456D4582823EB775"
+                  },
+                  {
+                      "file":  "build_sf25_audiofix_v7_5.ps1",
+                      "bytes":  35496,
+                      "sha256":  "10B60862FA3211D33A91B1E1C524E5AAD8CBA64FAB33ECB3E22F1D8FB7A175F2"
+                  },
+                  {
+                      "file":  "check-car_baseline_v7_4.txt",
+                      "bytes":  8750,
+                      "sha256":  "5DE73E2E289FA9F6549FC5DCECE7384A57D42FD8802619676D843C3FE15832FA"
+                  },
+                  {
+                      "file":  "check-car_diff.txt",
+                      "bytes":  41,
+                      "sha256":  "ED65932FBAF78C57F63A8B66A0D0EB5F6B9507A0463D41D413168D9E3A5B19E4"
+                  },
+                  {
+                      "file":  "check-car_v7_5.txt",
+                      "bytes":  8750,
+                      "sha256":  "D71737ADCC21F40E7C233CE6F6F5D6DE90F86227211346F1D8049E294F776DAA"
+                  },
+                  {
+                      "file":  "compiled_metadata_diff.csv",
+                      "bytes":  649,
+                      "sha256":  "6024BE5294D9E1B9C0C9069B789A49C5ED07E97515F003274EC63919A20529F7"
+                  },
+                  {
+                      "file":  "compiled_pcm_hashes.csv",
+                      "bytes":  118953,
+                      "sha256":  "FAB7C06FD29446A446FB26D7012CFA36ECF5B4738422EA85FB9ABE931A908061"
+                  },
+                  {
+                      "file":  "event_scope_hashes.csv",
+                      "bytes":  649,
+                      "sha256":  "3DDFC91C674B862B24662090B9DBAF77273CFDA536DD36FD608B1C406331BE4C"
+                  },
+                  {
+                      "file":  "fmodbank_build.log",
+                      "bytes":  182,
+                      "sha256":  "68CF797AC888657B743B6EE060910DC168295562765E7B5069BDE1DF9A67A543"
+                  },
+                  {
+                      "file":  "gearbox_bank_verification.json",
+                      "bytes":  1013,
+                      "sha256":  "582D0BFCE133AB94CE2F1F3A1764F0A3E556E2CD62522D7EAEEF5602FA50A1B7"
+                  },
+                  {
+                      "file":  "gearbox_bank_verification.log",
+                      "bytes":  1013,
+                      "sha256":  "582D0BFCE133AB94CE2F1F3A1764F0A3E556E2CD62522D7EAEEF5602FA50A1B7"
+                  },
+                  {
+                      "file":  "master_bank.bank",
+                      "bytes":  66254304,
+                      "sha256":  "7C032D1ED9E0E703CDDE33F61A2DC30489731F668543B63784DB6D47C6C80FDB"
+                  },
+                  {
+                      "file":  "master_bank.strings.bank",
+                      "bytes":  4534,
+                      "sha256":  "23AA91E2DDB9838769E3E718281C0BB9D0A7C3DFAA3B71D536564247AB0269CC"
+                  },
+                  {
+                      "file":  "pack.log",
+                      "bytes":  192,
+                      "sha256":  "8F84D9CAFF720AAD53E3698BEAE2DC8DE4E851B86FA4B98605D29D7E899C9498"
+                  },
+                  {
+                      "file":  "payload_file_hashes.csv",
+                      "bytes":  77507,
+                      "sha256":  "D433F625717F518FD126384DC4FE5B5DE4A83C3E065492B0B6B180244D8355E7"
+                  },
+                  {
+                      "file":  "roundtrip_report.json",
+                      "bytes":  349,
+                      "sha256":  "812E7A7BAE5C8EF49ED24A8646ABFD9D1851B246C43CDD4779C77A9161732DFB"
+                  },
+                  {
+                      "file":  "SF25_Experience_audiofix_v7_5_preview.kspkg",
+                      "bytes":  619661227,
+                      "sha256":  "11820911A7FACEBCC07E45EC5510F56ABC5B846B9BD2A795AF95F21C52A78D65"
+                  },
+                  {
+                      "file":  "transmission_v7_5_gate.csv",
+                      "bytes":  252,
+                      "sha256":  "3EE7C8D6421908BF9819DE5719A1B9BA492A53B349C429CD1925C4E92A542E0E"
+                  },
+                  {
+                      "file":  "unpack.log",
+                      "bytes":  162,
+                      "sha256":  "8F49C8946068F9D76B54CD797CCC37289C58EF5AB0C12B7518E494D585B143DD"
+                  },
+                  {
+                      "file":  "V7.5_manifest.json",
+                      "bytes":  5602,
+                      "sha256":  "A109AA75B8E7F64AB88509D9F3EAC4277D55F4CC6B9761BF3CCB519A1C3A9187"
+                  },
+                  {
+                      "file":  "V7.5_verified_report_zh-TW.md",
+                      "bytes":  1818,
+                      "sha256":  "12166E8FB0675FF6F99854A9CCC03577DAC3BCB927484D2DE5F6E0A1FC64712B"
+                  },
+                  {
+                      "file":  "verify_v7_5_gearbox_bank.py",
+                      "bytes":  4908,
+                      "sha256":  "2C7BF64136178958BE756A7890106A141273A585CAB57651B7E0F50FCE188F5C"
+                  }
+              ],
+    "timestamps_manually_modified":  false,
+    "installed":  false
+}

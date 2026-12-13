@@ -1,0 +1,21 @@
+﻿{
+    "result":  "PASS",
+    "previous_range":  "0..55",
+    "new_range":  "0..5 inclusive",
+    "condition_ids":  [
+                          "{48cb86d8-e022-462a-9f0a-dc6bd61ec843}",
+                          "{ce3a752f-4feb-4935-9fee-2d4c11a6009b}"
+                      ],
+    "gear_up":  "{2eb71a9c-a5e7-4c60-ac44-39b2ddb5d4d3}",
+    "gear_down":  "{e1114a56-0671-439c-8db1-255def67f71b}",
+    "preserved_multisounds":  2,
+    "sounds_per_multisound":  4,
+    "shuffle":  2,
+    "weights":  [
+                    25,
+                    25,
+                    25,
+                    25
+                ],
+    "parent_gain_db":  3
+}

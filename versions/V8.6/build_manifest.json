@@ -1,0 +1,64 @@
+﻿{
+    "version":  "V8.6",
+    "base_version":  "V8.5",
+    "built_at_local":  "2026-12-13T11:15:01.222+08:00",
+    "source_preview_sha256":  "0BA2501E6D1C72BB764915E7E4DBA4CD4A17105DC12AF8FCA918851712A8A053",
+    "source_preview_bytes":  619661611,
+    "build_tool":  "C:\\Users\\zhuan\\AppData\\Local\\ACECM\\data\\bundle\\tools\\aceconv.exe",
+    "aceconv_bank_vorbis":  "0.8",
+    "changes":  {
+                    "only":  "Gearbox EventMixerGroup volume",
+                    "event_name":  "gearbox",
+                    "event_guid":  "{93f0f0bf-1513-4407-b3e7-a25cd4d9e41a}",
+                    "event_mixer_group_id":  "{c1e797a9-e2c5-4b48-b550-9f1fc1563890}",
+                    "before_db":  -6,
+                    "after_db":  -80,
+                    "event_removed":  false
+                },
+    "preserved":  {
+                      "source_assets":  688,
+                      "source_metadata_changed_files":  1,
+                      "source_metadata_changed_path":  "Event\\{93f0f0bf-1513-4407-b3e7-a25cd4d9e41a}.xml",
+                      "compiled_metadata_changed_files":  1,
+                      "compiled_metadata_changed_path":  "Event\\{93f0f0bf-1513-4407-b3e7-a25cd4d9e41a}.xml",
+                      "decoded_pcm_files":  687,
+                      "decoded_pcm_hash_mismatches":  0,
+                      "gearbox_event_preserved":  true,
+                      "other_events_unchanged":  true,
+                      "strings_bank_sha256":  "23AA91E2DDB9838769E3E718281C0BB9D0A7C3DFAA3B71D536564247AB0269CC",
+                      "payload_files":  516,
+                      "payload_changed_file":  "content/cars/us_ferrari_sf_25/sfx/master_bank.bank"
+                  },
+    "check_car":  {
+                      "v8_5_exit":  2,
+                      "v8_6_exit":  2,
+                      "errors":  32,
+                      "warnings":  5,
+                      "diagnostic_differences":  0,
+                      "result":  "PASS"
+                  },
+    "roundtrip":  {
+                      "files":  516,
+                      "added":  0,
+                      "removed":  0,
+                      "sha256_mismatches":  0,
+                      "result":  "PASS"
+                  },
+    "decompile":  {
+                      "bank_only_pack_exit":  0,
+                      "fmod_decompile_exit":  0,
+                      "compiled_metadata_differences":  1,
+                      "decoded_pcm_files":  687,
+                      "pcm_hash_mismatches":  0,
+                      "gearbox_group_volume_db":  -80,
+                      "result":  "PASS"
+                  },
+    "package":  {
+                    "path":  "D:\\Codex\\2026-12-10\\new-chat-10\\work\\SF25_Experience_audiofix_v8_6_preview.kspkg",
+                    "bytes":  619661611,
+                    "sha256":  "1E737E39B7F65CB96C405CB47503D35D81CCB443ACD897D98045B19DA5CD20D2",
+                    "bank_sha256":  "F6C1D52F5481ACB2C4C91DAE1BE1935AB3DB2F4DD7397AB7192DA76C40C5D504"
+                },
+    "installed":  false,
+    "runtime_auditioned":  false
+}

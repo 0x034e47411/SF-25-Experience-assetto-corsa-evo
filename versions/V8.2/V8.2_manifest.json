@@ -1,0 +1,105 @@
+﻿{
+    "version":  "V8.2",
+    "base_version":  "V8",
+    "source_v8_preview_sha256":  "D05228948AE03765468E89AB005EB101F0B9F5B47C8943644CAB4186578F810E",
+    "built_at_local":  "2026-12-12T22:07:17.425+08:00",
+    "build_tool":  "C:\\Users\\zhuan\\AppData\\Local\\ACECM\\data\\bundle\\tools\\aceconv.exe",
+    "aceconv_bank_vorbis":  "0.8",
+    "changes":  {
+                    "only":  [
+                                 "Transmission Spatialiser extentMode 1 -\u003e 0 (AUTO)",
+                                 "Gearbox Spatialiser extentMode 1 -\u003e 0 (AUTO)"
+                             ],
+                    "other_source_metadata_changes":  0
+                },
+    "transmission":  {
+                         "mapping":  "V8 unchanged",
+                         "preset_minimum":  110,
+                         "preset_maximum":  410,
+                         "initial_value":  150,
+                         "curves":  312,
+                         "volume_curves":  162,
+                         "pitch_curves":  150,
+                         "control_points":  27627,
+                         "mixer_input_db":  -0.3,
+                         "leak":  "110:-80 dB to 125:0 dB",
+                         "spatialiser":  "AUTO",
+                         "compiled_gate":  "PASS"
+                     },
+    "gearbox":  {
+                    "mode":  "UNCONDITIONAL",
+                    "conditions":  0,
+                    "trigger_conditions":  0,
+                    "speed_proxy_removed":  true,
+                    "multisounds":  2,
+                    "sounds_each":  4,
+                    "shuffle_mode":  2,
+                    "max_playback_count":  1,
+                    "weights_per_sound":  [
+                                              25,
+                                              25,
+                                              25,
+                                              25
+                                          ],
+                    "parent_volume_db":  3,
+                    "spatialiser":  "AUTO",
+                    "compiled_gate":  "PASS"
+                },
+    "preserved":  {
+                      "engine_ext_source_sha256":  "EB44B8239C191AE51264C9733973E41F962DD8741DFC6FBEDFE0086BED6A2ACB",
+                      "engine_int_source_sha256":  "CE21141CEC2119FB525A67F2ED49D02023328787768BCA2388E1148FA2AA7052",
+                      "engine_ext_compiled_sha256":  "89B3B8C228B157A4F9FC7210C993C0790D3DC048AC99F36CEBB84379C8F598E8",
+                      "engine_int_compiled_sha256":  "E3DC6CB0D3307F8B3D9759BD4B276252FB7FC8C999C8B3ED98E14E35CE1B61FD",
+                      "source_assets":  688,
+                      "decoded_pcm_files":  687,
+                      "decoded_pcm_differences":  0,
+                      "int_unchanged":  "PASS"
+                  },
+    "payload":  {
+                    "files":  516,
+                    "changed_vs_v8":  [
+                                          "content\\cars\\us_ferrari_sf_25\\sfx\\master_bank.bank"
+                                      ],
+                    "bank_sha256":  "79B3602D44A90B37827CEDF7AAFA71C9E6040F92065C9FC8FC794466BC475FC9",
+                    "strings_bank_sha256":  "23AA91E2DDB9838769E3E718281C0BB9D0A7C3DFAA3B71D536564247AB0269CC",
+                    "strings_bank_unchanged":  true
+                },
+    "compiled_bank":  {
+                          "independent_decompile":  "PASS",
+                          "transmission_v8_mapping":  "PASS",
+                          "gearbox_unconditional":  "PASS",
+                          "transmission_spatialiser":  "AUTO",
+                          "gearbox_spatialiser":  "AUTO",
+                          "ext_unchanged":  "PASS",
+                          "int_unchanged":  "PASS",
+                          "pcm":  "PASS",
+                          "compiled_metadata_changes":  [
+                                                            "Event\\{f1a4c148-e104-496d-ab2a-3fd4101b3372}.xml",
+                                                            "Event\\{93f0f0bf-1513-4407-b3e7-a25cd4d9e41a}.xml"
+                                                        ]
+                      },
+    "check_car":  {
+                      "v8_exit":  2,
+                      "v8_2_exit":  2,
+                      "v8_errors":  32,
+                      "v8_warnings":  5,
+                      "v8_2_errors":  32,
+                      "v8_2_warnings":  5,
+                      "diagnostic_differences":  0,
+                      "result":  "PASS"
+                  },
+    "roundtrip":  {
+                      "files":  516,
+                      "missing":  0,
+                      "extra":  0,
+                      "sha256_mismatches":  0,
+                      "result":  "PASS"
+                  },
+    "package":  {
+                    "path":  "D:\\Codex\\2026-12-10\\new-chat-10\\work\\SF25_Experience_audiofix_v8_2_preview.kspkg",
+                    "bytes":  619661515,
+                    "sha256":  "B7D91FFE5CBF089647C504B509FF43922163A5137B7B8171553466A5CB995AB2"
+                },
+    "installed":  false,
+    "runtime_auditioned":  false
+}

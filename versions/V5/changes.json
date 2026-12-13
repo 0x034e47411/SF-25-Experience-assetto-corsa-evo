@@ -1,0 +1,377 @@
+{
+  "version": "audiofix_v5_preview",
+  "source": "audiofix_v4_project",
+  "scope": "engine_ext distance-dependent ThreeEQ highGain automation only",
+  "event": {
+    "name": "engine_ext",
+    "file": "D:\\Codex\\2026-12-10\\new-chat-10\\work\\sf25_audiofix_v5_project\\metadata\\Event\\{bb0e4d6d-b7f8-4cd6-bbe9-eb6ffe455c28}.xml",
+    "minimum_distance": 6.0,
+    "maximum_distance": 400.0,
+    "spatializer_override_range": false
+  },
+  "edits": [
+    {
+      "effect_id": "{cdef9505-f789-4e98-9420-394ac35592c4}",
+      "curve_id": "{4b1732fb-b834-4a66-a081-88615a632769}",
+      "high_crossover_hz": 2500,
+      "distance_parameter": 0,
+      "old_high_gain_db": -0.5,
+      "new_high_gain_db": -0.5,
+      "delta_db": 0.0
+    },
+    {
+      "effect_id": "{cdef9505-f789-4e98-9420-394ac35592c4}",
+      "curve_id": "{4b1732fb-b834-4a66-a081-88615a632769}",
+      "high_crossover_hz": 2500,
+      "distance_parameter": 4,
+      "old_high_gain_db": -0.5,
+      "new_high_gain_db": -0.5,
+      "delta_db": 0.0
+    },
+    {
+      "effect_id": "{cdef9505-f789-4e98-9420-394ac35592c4}",
+      "curve_id": "{4b1732fb-b834-4a66-a081-88615a632769}",
+      "high_crossover_hz": 2500,
+      "distance_parameter": 8,
+      "old_high_gain_db": -3.0,
+      "new_high_gain_db": -1.5,
+      "delta_db": 1.5
+    },
+    {
+      "effect_id": "{cdef9505-f789-4e98-9420-394ac35592c4}",
+      "curve_id": "{4b1732fb-b834-4a66-a081-88615a632769}",
+      "high_crossover_hz": 2500,
+      "distance_parameter": 16,
+      "old_high_gain_db": -4.0,
+      "new_high_gain_db": -2.5,
+      "delta_db": 1.5
+    },
+    {
+      "effect_id": "{cdef9505-f789-4e98-9420-394ac35592c4}",
+      "curve_id": "{4b1732fb-b834-4a66-a081-88615a632769}",
+      "high_crossover_hz": 2500,
+      "distance_parameter": 32,
+      "old_high_gain_db": -5.0,
+      "new_high_gain_db": -3.5,
+      "delta_db": 1.5
+    },
+    {
+      "effect_id": "{cdef9505-f789-4e98-9420-394ac35592c4}",
+      "curve_id": "{4b1732fb-b834-4a66-a081-88615a632769}",
+      "high_crossover_hz": 2500,
+      "distance_parameter": 64,
+      "old_high_gain_db": -6.0,
+      "new_high_gain_db": -4.5,
+      "delta_db": 1.5
+    },
+    {
+      "effect_id": "{cdef9505-f789-4e98-9420-394ac35592c4}",
+      "curve_id": "{4b1732fb-b834-4a66-a081-88615a632769}",
+      "high_crossover_hz": 2500,
+      "distance_parameter": 128,
+      "old_high_gain_db": -7.0,
+      "new_high_gain_db": -5.5,
+      "delta_db": 1.5
+    },
+    {
+      "effect_id": "{cdef9505-f789-4e98-9420-394ac35592c4}",
+      "curve_id": "{4b1732fb-b834-4a66-a081-88615a632769}",
+      "high_crossover_hz": 2500,
+      "distance_parameter": 256,
+      "old_high_gain_db": -8.0,
+      "new_high_gain_db": -7.0,
+      "delta_db": 1.0
+    },
+    {
+      "effect_id": "{cdef9505-f789-4e98-9420-394ac35592c4}",
+      "curve_id": "{4b1732fb-b834-4a66-a081-88615a632769}",
+      "high_crossover_hz": 2500,
+      "distance_parameter": 400,
+      "old_high_gain_db": -8.0,
+      "new_high_gain_db": -7.0,
+      "delta_db": 1.0
+    },
+    {
+      "effect_id": "{fcc8e792-bdf2-4500-bccd-fb27ea5f05eb}",
+      "curve_id": "{1484b73a-f29e-413b-ae30-f20583fa9505}",
+      "high_crossover_hz": 5000,
+      "distance_parameter": 0,
+      "old_high_gain_db": -1.0,
+      "new_high_gain_db": -1.0,
+      "delta_db": 0.0
+    },
+    {
+      "effect_id": "{fcc8e792-bdf2-4500-bccd-fb27ea5f05eb}",
+      "curve_id": "{1484b73a-f29e-413b-ae30-f20583fa9505}",
+      "high_crossover_hz": 5000,
+      "distance_parameter": 4,
+      "old_high_gain_db": -1.0,
+      "new_high_gain_db": -1.0,
+      "delta_db": 0.0
+    },
+    {
+      "effect_id": "{fcc8e792-bdf2-4500-bccd-fb27ea5f05eb}",
+      "curve_id": "{1484b73a-f29e-413b-ae30-f20583fa9505}",
+      "high_crossover_hz": 5000,
+      "distance_parameter": 8,
+      "old_high_gain_db": -8.0,
+      "new_high_gain_db": -3.0,
+      "delta_db": 5.0
+    },
+    {
+      "effect_id": "{fcc8e792-bdf2-4500-bccd-fb27ea5f05eb}",
+      "curve_id": "{1484b73a-f29e-413b-ae30-f20583fa9505}",
+      "high_crossover_hz": 5000,
+      "distance_parameter": 16,
+      "old_high_gain_db": -10.0,
+      "new_high_gain_db": -4.5,
+      "delta_db": 5.5
+    },
+    {
+      "effect_id": "{fcc8e792-bdf2-4500-bccd-fb27ea5f05eb}",
+      "curve_id": "{1484b73a-f29e-413b-ae30-f20583fa9505}",
+      "high_crossover_hz": 5000,
+      "distance_parameter": 32,
+      "old_high_gain_db": -12.0,
+      "new_high_gain_db": -6.0,
+      "delta_db": 6.0
+    },
+    {
+      "effect_id": "{fcc8e792-bdf2-4500-bccd-fb27ea5f05eb}",
+      "curve_id": "{1484b73a-f29e-413b-ae30-f20583fa9505}",
+      "high_crossover_hz": 5000,
+      "distance_parameter": 64,
+      "old_high_gain_db": -14.0,
+      "new_high_gain_db": -8.0,
+      "delta_db": 6.0
+    },
+    {
+      "effect_id": "{fcc8e792-bdf2-4500-bccd-fb27ea5f05eb}",
+      "curve_id": "{1484b73a-f29e-413b-ae30-f20583fa9505}",
+      "high_crossover_hz": 5000,
+      "distance_parameter": 128,
+      "old_high_gain_db": -16.0,
+      "new_high_gain_db": -10.0,
+      "delta_db": 6.0
+    },
+    {
+      "effect_id": "{fcc8e792-bdf2-4500-bccd-fb27ea5f05eb}",
+      "curve_id": "{1484b73a-f29e-413b-ae30-f20583fa9505}",
+      "high_crossover_hz": 5000,
+      "distance_parameter": 256,
+      "old_high_gain_db": -18.0,
+      "new_high_gain_db": -12.0,
+      "delta_db": 6.0
+    },
+    {
+      "effect_id": "{fcc8e792-bdf2-4500-bccd-fb27ea5f05eb}",
+      "curve_id": "{1484b73a-f29e-413b-ae30-f20583fa9505}",
+      "high_crossover_hz": 5000,
+      "distance_parameter": 400,
+      "old_high_gain_db": -18.0,
+      "new_high_gain_db": -12.0,
+      "delta_db": 6.0
+    },
+    {
+      "effect_id": "{d1366e03-6e76-4569-8b6b-704ca49c622f}",
+      "curve_id": "{893ba020-96d5-4339-a931-30bbbcaec652}",
+      "high_crossover_hz": 10000,
+      "distance_parameter": 0,
+      "old_high_gain_db": -2.0,
+      "new_high_gain_db": -2.0,
+      "delta_db": 0.0
+    },
+    {
+      "effect_id": "{d1366e03-6e76-4569-8b6b-704ca49c622f}",
+      "curve_id": "{893ba020-96d5-4339-a931-30bbbcaec652}",
+      "high_crossover_hz": 10000,
+      "distance_parameter": 4,
+      "old_high_gain_db": -2.0,
+      "new_high_gain_db": -2.0,
+      "delta_db": 0.0
+    },
+    {
+      "effect_id": "{d1366e03-6e76-4569-8b6b-704ca49c622f}",
+      "curve_id": "{893ba020-96d5-4339-a931-30bbbcaec652}",
+      "high_crossover_hz": 10000,
+      "distance_parameter": 8,
+      "old_high_gain_db": -16.0,
+      "new_high_gain_db": -5.0,
+      "delta_db": 11.0
+    },
+    {
+      "effect_id": "{d1366e03-6e76-4569-8b6b-704ca49c622f}",
+      "curve_id": "{893ba020-96d5-4339-a931-30bbbcaec652}",
+      "high_crossover_hz": 10000,
+      "distance_parameter": 16,
+      "old_high_gain_db": -20.0,
+      "new_high_gain_db": -7.0,
+      "delta_db": 13.0
+    },
+    {
+      "effect_id": "{d1366e03-6e76-4569-8b6b-704ca49c622f}",
+      "curve_id": "{893ba020-96d5-4339-a931-30bbbcaec652}",
+      "high_crossover_hz": 10000,
+      "distance_parameter": 32,
+      "old_high_gain_db": -23.999998,
+      "new_high_gain_db": -10.0,
+      "delta_db": 14.0
+    },
+    {
+      "effect_id": "{d1366e03-6e76-4569-8b6b-704ca49c622f}",
+      "curve_id": "{893ba020-96d5-4339-a931-30bbbcaec652}",
+      "high_crossover_hz": 10000,
+      "distance_parameter": 64,
+      "old_high_gain_db": -28.0,
+      "new_high_gain_db": -14.0,
+      "delta_db": 14.0
+    },
+    {
+      "effect_id": "{d1366e03-6e76-4569-8b6b-704ca49c622f}",
+      "curve_id": "{893ba020-96d5-4339-a931-30bbbcaec652}",
+      "high_crossover_hz": 10000,
+      "distance_parameter": 128,
+      "old_high_gain_db": -32.0,
+      "new_high_gain_db": -19.0,
+      "delta_db": 13.0
+    },
+    {
+      "effect_id": "{d1366e03-6e76-4569-8b6b-704ca49c622f}",
+      "curve_id": "{893ba020-96d5-4339-a931-30bbbcaec652}",
+      "high_crossover_hz": 10000,
+      "distance_parameter": 256,
+      "old_high_gain_db": -36.0,
+      "new_high_gain_db": -25.0,
+      "delta_db": 11.0
+    },
+    {
+      "effect_id": "{d1366e03-6e76-4569-8b6b-704ca49c622f}",
+      "curve_id": "{893ba020-96d5-4339-a931-30bbbcaec652}",
+      "high_crossover_hz": 10000,
+      "distance_parameter": 400,
+      "old_high_gain_db": -36.0,
+      "new_high_gain_db": -25.0,
+      "delta_db": 11.0
+    }
+  ],
+  "eq_curves": {
+    "2500": {
+      "effect_id": "{cdef9505-f789-4e98-9420-394ac35592c4}",
+      "curve_id": "{4b1732fb-b834-4a66-a081-88615a632769}",
+      "points": 9,
+      "old": {
+        "0": -0.5,
+        "4": -0.5,
+        "8": -3.0,
+        "16": -4.0,
+        "32": -5.0,
+        "64": -6.0,
+        "128": -7.0,
+        "256": -8.0,
+        "400": -8.0
+      },
+      "new": {
+        "0": -0.5,
+        "4": -0.5,
+        "8": -1.5,
+        "16": -2.5,
+        "32": -3.5,
+        "64": -4.5,
+        "128": -5.5,
+        "256": -7.0,
+        "400": -7.0
+      }
+    },
+    "5000": {
+      "effect_id": "{fcc8e792-bdf2-4500-bccd-fb27ea5f05eb}",
+      "curve_id": "{1484b73a-f29e-413b-ae30-f20583fa9505}",
+      "points": 9,
+      "old": {
+        "0": -1.0,
+        "4": -1.0,
+        "8": -8.0,
+        "16": -10.0,
+        "32": -12.0,
+        "64": -14.0,
+        "128": -16.0,
+        "256": -18.0,
+        "400": -18.0
+      },
+      "new": {
+        "0": -1.0,
+        "4": -1.0,
+        "8": -3.0,
+        "16": -4.5,
+        "32": -6.0,
+        "64": -8.0,
+        "128": -10.0,
+        "256": -12.0,
+        "400": -12.0
+      }
+    },
+    "10000": {
+      "effect_id": "{d1366e03-6e76-4569-8b6b-704ca49c622f}",
+      "curve_id": "{893ba020-96d5-4339-a931-30bbbcaec652}",
+      "points": 9,
+      "old": {
+        "0": -2.0,
+        "4": -2.0,
+        "8": -16.0,
+        "16": -20.0,
+        "32": -23.999998,
+        "64": -28.0,
+        "128": -32.0,
+        "256": -36.0,
+        "400": -36.0
+      },
+      "new": {
+        "0": -2.0,
+        "4": -2.0,
+        "8": -5.0,
+        "16": -7.0,
+        "32": -10.0,
+        "64": -14.0,
+        "128": -19.0,
+        "256": -25.0,
+        "400": -25.0
+      }
+    }
+  },
+  "cumulative_high_gain_above_10khz_db": {
+    "0": -3.5,
+    "4": -3.5,
+    "8": -9.5,
+    "16": -14.0,
+    "32": -19.5,
+    "64": -26.5,
+    "128": -34.5,
+    "256": -44.0,
+    "400": -44.0
+  },
+  "cumulative_delta_vs_v4_db": {
+    "0": 0.0,
+    "4": 0.0,
+    "8": 17.5,
+    "16": 20.0,
+    "32": 21.5,
+    "64": 21.5,
+    "128": 20.5,
+    "256": 18.0,
+    "400": 18.0
+  },
+  "preserved": [
+    "all V4 WAV assets and loop edits",
+    "engine_int curves and cdel/cgt parameter routing",
+    "engine_ext RPM layer volume curves and +3 dB high-RPM gain shaping",
+    "backfire/gearbox event assets, routing, probability, and event gain",
+    "engine_ext EventAutomatableProperties 6..400 and Spatializer overrideRange=false",
+    "engine_ext lowGain/midGain/crossover settings and all non-target effect objects",
+    "transmission and internal cockpit mix changes from V4"
+  ],
+  "notes": [
+    "The three serial ThreeEQ high-band curves were reducing gain above 10 kHz by a cumulative -27 dB at engine_distance 8, -41 dB at 32, and -62 dB at 256 in V4.",
+    "V5 softens high-band attenuation while retaining progressively stronger attenuation with distance.",
+    "Distance coordinates are FMOD automation parameter values, not independently verified metres.",
+    "This is an offline metadata correction; runtime loudness, tonal balance, and distance mapping require in-game A/B measurement."
+  ]
+}
