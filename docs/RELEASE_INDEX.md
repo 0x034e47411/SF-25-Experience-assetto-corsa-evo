@@ -5,3 +5,4 @@ All versions except V11.2 are pre-releases. V11.2 is the current formal release.
 | Release tag | Notes |
 |---|---|
 | V1 | GitHub release notes |
+| V2 | GitHub release notes |
