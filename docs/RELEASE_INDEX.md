@@ -6,3 +6,4 @@
 | V2 | GitHub release notes |
 | V3 | GitHub release notes |
 | V4 | GitHub release notes |
+| V5 | GitHub release notes |
