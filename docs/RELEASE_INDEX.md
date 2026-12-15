@@ -1,10 +1,6 @@
 # SF25 Experience release index
 
+All versions except V11.2 are pre-releases. V11.2 is the current formal release.
+
 | Release tag | Notes |
 |---|---|
-| V1 | GitHub release notes |
-| V2 | GitHub release notes |
-| V3 | GitHub release notes |
-| V4 | GitHub release notes |
-| V5 | GitHub release notes |
-| V6 | GitHub release notes |
