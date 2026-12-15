@@ -25,3 +25,4 @@ All versions except V11.2 are pre-releases. V11.2 is the current formal release.
 | V7.6 | GitHub release notes |
 | V7.7 | GitHub release notes |
 | V7.7-special | GitHub release notes |
+| V7.8 | GitHub release notes |
